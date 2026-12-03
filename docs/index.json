@@ -1,8 +1,457 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-11-26T07:09:45+08:00",
+  "updatedAt": "2026-12-03T06:47:23.681Z",
   "days": [
+    {
+      "date": "2026-12-03",
+      "intro": "本期从体验研究、市场入口与能力评测三个层面观察 Agent 产品：研究对象要从单一界面扩展到委托、监督和恢复的完整周期；产品信息要同时对人和代人决策的 Agent 清晰可读；开放式生成任务需要同时评价结果质量、过程方法、可编辑交付物与人类偏好。",
+      "path": "archive/2026/12/2026-12-03.json",
+      "revision": "2026-12-03T06:47:23.681Z",
+      "articles": [
+        {
+          "id": "https://www.usehubble.io/blog/ux-research-opportunity-ai-agents",
+          "title": "Agent 用户研究：不要只测任务完成，还要测人能否正确监督",
+          "originalTitle": "AI Agents Need UX Researchers: The Agentic Research Opportunity in 2026",
+          "url": "https://www.usehubble.io/blog/ux-research-opportunity-ai-agents",
+          "topic": "Agent UX、用户研究与信任校准",
+          "source": "Hubble",
+          "author": "Brian Byun",
+          "publishedAt": "2026-12-01",
+          "readingMinutes": 9,
+          "summary": "文章基于 2026 年 10 月对 120 名至少具有三年经验的 UX 研究者的调查，指出 Agent 体验研究的对象已经从页面和固定任务流转向被委托的目标、系统行动、交接、确认、干预与恢复。72% 的受访者已经被要求研究 Agent，但主流方法仍以访谈和问卷为主，仅 6% 主要审查 Agent 日志与轨迹。文章建议把用户的主观理解与系统真实行动并列观察，并通过重复会话、日记研究和高风险情境测试信任如何形成或破裂。",
+          "keyPoints": [
+            "Agent 研究的最小单位应是一次目标委托及其行动链，而不只是一个界面或单次任务。",
+            "评价重点要从用户能否完成任务，转向用户能否理解、监督、干预并恢复。",
+            "访谈与可用性观察应和工具调用、确认、交接及行动日志结合。",
+            "需要用重复会话和日记研究观察信任校准，而不是把首次满意度当作长期信任。",
+            "自报告样本规模有限，调查数据更适合识别研究缺口，而不是证明某种方法必然有效。"
+          ],
+          "whyRead": "文章把 Human-in-the-loop 从一个确认按钮扩展成可研究的监督体验。对 Agent 产品团队，它提供了可以直接写进研究计划的对象、证据和时间尺度，也提醒团队区分“用户觉得系统做了什么”和“系统实际上做了什么”。"
+        },
+        {
+          "id": "https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy",
+          "title": "当 Agent 开始替用户选择和购买，产品需要新的可读性",
+          "originalTitle": "Welcome to the B2A Economy: How Agents Buy",
+          "url": "https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/",
+          "topic": "Agent 分发、产品策略与机器可读体验",
+          "source": "Andreessen Horowitz（a16z）",
+          "author": "Olivia Moore、Justine Moore",
+          "publishedAt": "2026-11-23",
+          "readingMinutes": 14,
+          "summary": "文章联合 The Prompting Company，对 1,270 个提示进行了 11,307 次个人 Agent 运行，并结合额外购物测试与消费数据，观察不同 Agent 如何发现、比较和购买商品或软件。结果显示，Agent 的候选集常比想象中窄，价格、评论、完整成本、退换政策、可信度、API 或 MCP 可用性都会显著影响选择。文章由此提出 B2A 视角：产品页面不仅要说服人，还要让 Agent 能准确读取功能、价格、限制、库存、证据和交易路径。",
+          "keyPoints": [
+            "四类个人 Agent 的推荐存在明显重叠，一个 Agent 选择的产品有 73% 概率也被至少一个其他 Agent 选择。",
+            "更具体的使用情境能够改变默认推荐，说明差异化必须写成可验证的适用条件。",
+            "Agent 会综合价格、退换政策、信任和自动化接口，而不是只读品牌宣传。",
+            "不同 Agent 的搜索入口、证据偏好、零售渠道和执行能力不同，不能只做单一平台优化。",
+            "样本受具体模型版本、产品目录、阻拦策略和测试时段影响，不能直接外推为整个市场份额。"
+          ],
+          "whyRead": "这篇提供了少见的大样本 Agent 购买行为数据，把“面向 Agent 做产品”从概念推进到产品信息、定价、渠道、接口和交易体验。对产品策略最有价值的提醒是：未来的第一位读者可能不是人，机器可读性会成为发现、比较和执行的新漏斗。"
+        },
+        {
+          "id": "https://arxiv.org/abs/2611.32321",
+          "title": "FigmaEval：开放式设计 Agent 不能只看截图像不像",
+          "originalTitle": "FigmaEval: A Benchmark for Evaluating AI Agents in Professional UI Design",
+          "url": "https://arxiv.org/abs/2611.32321",
+          "topic": "设计 Agent、开放式任务评测与交付质量",
+          "source": "arXiv",
+          "author": "Xinyue Huang、Yongyong Gao、Zhengyuan Pan、Zheng Wei、Xinya Liu、Duanyi Yan、Zhiyu Hang、Zheng Ma、Lewei Lu",
+          "publishedAt": "2026-11-24",
+          "readingMinutes": 20,
+          "summary": "论文提出 FigmaEval，用 84 个设计任务、783 个界面和 22 条专家量规评估 11 个模型通过 Figma MCP 创建原生、可编辑界面的能力。它采用“约束规格、开放方案”：固定需求、内容和资源，但允许布局与视觉方案不同；评价同时覆盖可用性、信息组织、布局、一致性、视觉呈现和交付物结构，并用专业设计师盲选校准模型裁判。完整量规与人类偏好在模型排名上的 Kendall τb 为 0.764，单次比较一致率为 76.58%。",
+          "keyPoints": [
+            "开放式生成任务应固定目标和资源，但允许多种有效解法，避免用单一参考答案压缩设计空间。",
+            "评价对象既包括渲染结果，也包括图层命名、层级、组件、Auto Layout 和可编辑性。",
+            "22 条细粒度量规比整体印象评分更接近专业设计师偏好。",
+            "领先 Agent 会先检查设计系统并复用组件，说明过程习惯与交付质量相关。",
+            "模型裁判仍需人工校准，任务范围、审美偏好与工具环境也限制结论外推。"
+          ],
+          "whyRead": "这篇给出了评测开放式 Agent 的可迁移范式：约束输入、允许多解、建立细粒度量规、观察工具轨迹、检查原生交付物，再用人类偏好校准自动评分。它不仅适用于设计 Agent，也适用于文档、演示、代码和其他不存在唯一正确答案的生成任务。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "intro": "本期从领域专家赋能、多 Agent 架构取舍和 Agent 安全三个层面展开：AI 工具不应要求专家变成程序员，而应把专家的教学、审查与证据判断变成产品能力；多 Agent 不是默认升级，只有清晰的职责边界、可检查交接和任务级评测才能证明额外复杂度值得；安全也不能寄托于模型永不受骗，而应通过最小工具、资源级权限、代码约束和可恢复机制限制最坏结果。",
+      "path": "archive/2026/12/2026-12-02.json",
+      "revision": "2026-12-03T06:47:23.681Z",
+      "articles": [
+        {
+          "id": "https://www.agentexperiences.com/blog/designing-for-expert-non-engineers",
+          "title": "为不写代码的领域专家设计 AI 工具",
+          "originalTitle": "Designing AI Tools for Experts Who Don't Write Code",
+          "url": "https://www.agentexperiences.com/blog/designing-for-expert-non-engineers",
+          "topic": "领域专家、AI 应用构建与企业落地",
+          "source": "Agent Experiences",
+          "author": "Alan Weibel",
+          "publishedAt": "2026-12-01",
+          "readingMinutes": 8,
+          "summary": "文章基于 Anthropic 对 58 家美国企业的 66 次访谈，讨论会计、运营和质量管理等非技术专家如何借助编码 Agent 制作内部工具，以及这些原型为何常在数据来源、维护、权限、质量验证和生产交接处停滞。作者建议不要把专家设计成临时程序员，而应让其以业务语言教学、提供带理由的评分、检查数据来源，并通过标准化交接将有效原型安全移交给技术与治理体系。",
+          "keyPoints": [
+            "领域专家最稀缺的贡献是判定标准、例外和风险知识，而不是代码。",
+            "专家反馈应记录错误原因、期望结果和适用条件，而不只是赞踩。",
+            "关键数字需要展示来源、日期、版本与计算依据。",
+            "AI Builder 应提供包含数据、权限、成本、用户和负责人的生产交接包。",
+            "工具价值应看进入稳定生产的比例与维护成本，而不只看创建数量。"
+          ],
+          "whyRead": "它把无代码 AI 产品从“任何人都能生成应用”的演示推进到企业真正困难的生产阶段。对 AI 产品经理，文章给出一条清晰路线：把专家判断做成可编辑规则和评测资产，同时为个人原型建立权限、维护、上线和责任通道。"
+        },
+        {
+          "id": "https://www.rifty.ai/labs/langflow-multi-agent-orchestration",
+          "title": "先完成一个任务，再决定是否需要两个 Agent",
+          "originalTitle": "Langflow multi agent orchestration: build one task and decide if you need two agents",
+          "url": "https://www.rifty.ai/labs/langflow-multi-agent-orchestration",
+          "topic": "多 Agent 编排、职责边界与评测",
+          "source": "Rifty Lab Notes",
+          "author": "Zeeshan Shahid",
+          "publishedAt": "2026-11-29",
+          "readingMinutes": 11,
+          "summary": "文章用 Langflow 中主 Agent 将次级 Agent 作为工具的具体例子，比较单一提示、固定提示链和可选 Agent 委托。它强调连接第二个 Agent 不会自动产生有效分工；只有次级职责独立、交接输入充分、输出可验收、调用路由可评测，并且相对简单方案带来可测净收益时，额外复杂度才值得。调试时应分别检查工具选择、交接输入、原始输出和最终采纳。",
+          "keyPoints": [
+            "多 Agent 不是成熟度更高的默认架构，最简单的合格方案通常更好。",
+            "必须执行的检查更适合固定链路，可选专家判断才适合动态委托。",
+            "角色应由独立问题、最小工具集和验收标准定义，而非名称。",
+            "需要评测漏调用、误调用、交接完整性与调用后的净收益。",
+            "最终总结之外，还应保存调用理由、输入、原始输出与采纳记录。"
+          ],
+          "whyRead": "它为多 Agent 产品提供了少见的反炒作判断框架。产品团队可以直接复用其比较方法，在同一任务上测单提示、固定链和动态委托，用质量、延迟、成本及故障定位能力决定是否真的需要第二个 Agent。"
+        },
+        {
+          "id": "https://www.theagenticcpo.ai/essays/assume-the-agent-will-be-tricked/",
+          "title": "假设 Agent 一定会被骗：安全首先是产品边界设计",
+          "originalTitle": "Assume the agent will be tricked",
+          "url": "https://www.theagenticcpo.ai/essays/assume-the-agent-will-be-tricked/",
+          "topic": "Agent 安全、最小权限与发布治理",
+          "source": "The Agentic CPO",
+          "author": "Jason Palmer",
+          "publishedAt": "2026-11-25",
+          "readingMinutes": 14,
+          "summary": "文章主张把“模型可能被误导”作为安全设计前提，用 Agent 能读什么、能做什么、能与谁通信三个问题识别主要风险。真正稳健的控制不是无限加长系统提示，而是删除不必要工具、限制资源与参数范围、将确定性规则下沉到代码、拆分草稿与承诺动作，并为红队发现建立设计修复、回归评测和线上监控。文章还用 NIST 与 OWASP 框架组织负责人、测试、熔断和事故计划。",
+          "keyPoints": [
+            "提示注入无法保证归零，产品必须限制被误导后的最大影响。",
+            "读取不可信内容、访问私密数据和任意外发能力的组合风险最高。",
+            "可以确定性执行的范围、额度、收件人与停止规则应写进工具和代码。",
+            "红队每个成功攻击都应产生设计修复、回归样例与线上检测。",
+            "安全评审应在规格阶段与发布前各进行一次，并准备熔断和恢复。"
+          ],
+          "whyRead": "它把安全从模型团队的抽象问题转成产品经理可以直接决定的工具、权限与工作流边界。文章的三个问题和一页式风险评审适合进入 Agent PRD 与发布门槛，帮助团队从追求“模型不犯错”转向构建即使犯错也可控、可追溯、可恢复的系统。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "intro": "本期从组织责任、Agent 交互与模型选型三个层面展开：当文档生产被自动化，产品经理应如何用问题所有权和结果证明价值；当 Agent 持续在后台行动，界面如何帮助人设定目标、理解权限并在关键时刻接管；当小模型看起来更便宜，团队如何以具体步骤、工具轨迹和完整工作流成本验证它是否真的适合。",
+      "path": "archive/2026/12/2026-12-01.json",
+      "revision": "2026-12-03T06:47:23.681Z",
+      "articles": [
+        {
+          "id": "https://www.theagenticcpo.ai/essays/climb-by-the-problem-you-own/",
+          "title": "当 AI 接管文档产出，产品经理要按“所负责的问题”成长",
+          "originalTitle": "Climb by the problem you own",
+          "url": "https://www.theagenticcpo.ai/essays/climb-by-the-problem-you-own/",
+          "topic": "AI 产品管理、组织能力与职业成长",
+          "source": "The Agentic CPO",
+          "author": "Jason Palmer",
+          "publishedAt": "2026-11-28",
+          "readingMinutes": 12,
+          "summary": "文章指出，当 Agent 能迅速生成规格、任务和状态更新后，文档数量、待办规模和功能产出不再能可靠证明产品判断力。更稳健的成长与评价标尺是所负责问题的范围、设定的质量门槛、留下的可重复系统，以及上线后实际改变的结果。它把产品工作从“产出所有权”推进到“问题所有权”，并建议用结果、决策、质量和系统四类证据替代活动量。",
+          "keyPoints": [
+            "用所负责问题的范围，而不是文档或待办数量衡量产品责任。",
+            "把评测、发布门槛和结果复盘纳入产品经理的质量责任。",
+            "可复用的评测集、上下文资料和决策机制比一次性 AI 产出更有价值。",
+            "可以把生成和整理委托给 Agent，但目标、取舍与问责必须明确到人。"
+          ],
+          "whyRead": "它避开“AI 会不会取代产品经理”的空泛讨论，直接回答产出变便宜后什么能力仍稀缺。文章提供了一套可用于职业阶梯、季度复盘和团队运行机制的框架，尤其适合检查团队是否仍在奖励文档数量，而不是结果、质量和可复用判断基础设施。"
+        },
+        {
+          "id": "https://www.designwhine.com/chris-noessel-ai-agent-ux-beyond-chat/",
+          "title": "Agent UX 不是聊天框：要为持续委托设计目标、权限与接管",
+          "originalTitle": "Chris Noessel: AI Agents Have a UX Problem Chat Can’t Solve",
+          "url": "https://www.designwhine.com/chris-noessel-ai-agent-ux-beyond-chat/",
+          "topic": "Agent UX、持续委托与用户控制",
+          "source": "DesignWhine",
+          "author": "DesignWhine Editorial Team（采访 Christopher Noessel）",
+          "publishedAt": "2026-11-30",
+          "readingMinutes": 13,
+          "summary": "访谈区分技术编排意义上的 agentic 与用户关系意义上的 agentive：聊天适合表达意图，却不足以治理会持续监控、触发和执行的系统。成熟的 Agent UX 应让人看见并管理长期目标、权限范围、触发条件、行动计划、执行状态和恢复方式。用户需要的是可核验的计划与后果，不是对隐藏推理过程的表演。",
+          "keyPoints": [
+            "聊天可以作为意图入口，但不能代替持续委托的结构化控制面。",
+            "长期目标、权限、触发、计划、执行和恢复应分别可见并可管理。",
+            "行动前应展示影响对象、范围、副作用和可撤销性，而非暴露冗长推理。",
+            "暂停、停止、撤销和接管必须连接真实后台执行，而不是界面装饰。"
+          ],
+          "whyRead": "很多 Agent 产品把主要精力放在工具和编排，却仍用聊天记录承担全部控制。这篇文章把持续性带来的 UX 问题说得非常清楚，并能直接转化为设计评审清单：人能否预测下一步、理解权限、发现异常，并在关键时刻真正停止与恢复。"
+        },
+        {
+          "id": "https://www.rifty.ai/labs/small-language-models-future-of-agentic",
+          "title": "小模型是否适合 Agent：先把主张变成可测试的步骤",
+          "originalTitle": "Small language models are the future of agentic AI: a claim to test",
+          "url": "https://www.rifty.ai/labs/small-language-models-future-of-agentic",
+          "topic": "模型选型、Agent 评测与工作流成本",
+          "source": "Rifty Lab Notes",
+          "author": "Zeeshan Shahid",
+          "publishedAt": "2026-11-22",
+          "readingMinutes": 9,
+          "summary": "文章把“小模型更适合 Agent”从架构口号改写成任务级资格测试。团队应先找到重复、边界清楚、可定义成功条件的步骤，再比较候选模型；固定步骤看输入输出和中间检查，自主工具步骤还要检查调用、参数、顺序与状态变化。选型成本必须覆盖模型、工具、检索、容器、重试、人工审查和错误恢复，而不只是 Token 单价。",
+          "keyPoints": [
+            "按具体步骤而不是整个产品选择模型。",
+            "固定工作流与模型自主工具调用需要不同评测边界。",
+            "最终回答正确不足以证明过程可靠，必须记录工具轨迹与状态变化。",
+            "用重复试验和每次成功完成的总成本比较候选方案。",
+            "开放权重、低单价与任务适配性是三个不同问题。"
+          ],
+          "whyRead": "它提供了一种不受模型榜单和供应商叙事牵引的选型方法。对需要平衡质量、延迟和毛利的 Agent 产品，文章给出的资格记录可以直接用于模型路由、版本升级和架构评审，也能防止在没有基线时盲目引入多模型或多 Agent。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "intro": "本期从 Agent 作为客户入口、专业领域的委托边界与远程工具基础设施三个方向展开，讨论当 Agent 不只生成答案、而是代表人比较、判断和行动时，产品应如何同时设计可读性、责任边界与可验证的执行链路。",
+      "path": "archive/2026/11/2026-11-30.json",
+      "revision": "2026-12-03T06:47:23.681Z",
+      "articles": [
+        {
+          "id": "2026-11-30-agent-ready-commerce",
+          "title": "当下一位客户是 Agent：产品需要一套“机器可读的交易界面”",
+          "url": "https://www.theagenticcpo.ai/essays/your-next-customer-may-be-an-agent/",
+          "topic": "Agent Commerce 与产品策略",
+          "source": "The Agentic CPO",
+          "author": "Jason Palmer",
+          "publishedAt": "2026-11-29",
+          "readingMinutes": 12,
+          "summary": "文章讨论消费者把比较、预约和购买委托给个人 Agent 后，产品入口会发生的变化：服务信息需要结构化、可验证和可比较；外部 Agent 需要一个范围收敛的 API 或 MCP 入口；委托身份、权限上限、人工确认与操作收据必须随请求传递。作者提出把工具分为读取、修改和承诺三类，并用转化率、Agent 发起占比与履约率观察这一渠道。文章的案例和部分数字为示意，方法论比预测规模更可靠。",
+          "keyPoints": [
+            "产品不仅要对人有吸引力，也要让外部 Agent 读懂价格、库存、条款与差异",
+            "外部 Agent 的入口应采用窄工具菜单，并区分读取、修改和不可逆承诺",
+            "委托范围、确认条件和可验证收据应成为端到端交易协议的一部分"
+          ],
+          "whyRead": "它把 Agent Commerce 从“聊天里可以买东西”推进到产品设计问题：哪些信息必须结构化、外部 Agent 可以做到哪一步、如何证明代表真实用户，以及怎样避免渠道增长掩盖错误授权。"
+        },
+        {
+          "id": "2026-11-30-scientists-agent-boundaries",
+          "title": "科学家如何划定 AI Agent 的委托边界",
+          "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+          "topic": "专业 Agent、参与式设计与责任",
+          "source": "Ai2 / Hugging Face",
+          "author": "Kyle Wiggers",
+          "publishedAt": "2026-11-25",
+          "readingMinutes": null,
+          "summary": "Ai2 基于对 17 名美国自然科学、应用科学和社会科学研究者的访谈，归纳出科学 Agent 的五个信任维度：验证、隐私、客观性、问责与透明度。受访者希望自动化数据处理、代码与行政工作，但对研究构想、未公开同行评议、敏感数据和能力养成持有不同边界。文章主张让领域专家参与定义任务、限制和评测，并把来源遗漏、方法偏离、越权访问及可复现性纳入基准，而非只看最终答案是否正确。",
+          "keyPoints": [
+            "技术上能完成的任务，不等于专业共同体愿意或应该委托的任务",
+            "专业 Agent 的评测应覆盖方法、来源、权限、可复现性和责任，而不只覆盖答案",
+            "委托边界随经验水平、数据敏感性和领域规范变化，需要参与式而非统一式设计"
+          ],
+          "whyRead": "它提供了从通用 Agent 走向垂直专业产品的重要方法：先研究领域责任如何形成，再让专家共同定义可接受行为、证据标准和保留给人的判断。"
+        },
+        {
+          "id": "2026-11-30-remote-mcp-boundaries",
+          "title": "远程 MCP 服务的关键不是连通，而是分清每一道边界",
+          "url": "https://www.rifty.ai/labs/build-secure-scalable-remote-mcp-servers",
+          "topic": "Agent 工具架构、授权与可观测性",
+          "source": "Rifty Lab Notes",
+          "author": "Zeeshan Shahid",
+          "publishedAt": "2026-11-27",
+          "readingMinutes": 10,
+          "summary": "文章沿一条远程 MCP 工具请求拆解连接、能力发现、HTTP 消息、授权检查、工具执行和结果返回，强调“连接成功”不能证明调用拥有正确权限。作者结合 Streamable HTTP、Cloudflare Workers 与 Cloud Run 的公开资料，说明协议层、传输层、客户端审批和服务端授权分别解决什么，并提醒公共示例项目不等于生产级身份与权限方案。文章还区分客户端工具定义带来的上下文成本与服务器容量、计费之间的不同问题。",
+          "keyPoints": [
+            "连接、能力发现、授权、执行和结果应被视为不同事件并分别观测",
+            "客户端允许使用某工具，不等于服务端已验证资源所有者与请求范围",
+            "公共无鉴权示例只能证明协议路径，不能直接承担私有数据与写操作"
+          ],
+          "whyRead": "它适合把“接一个 MCP”转化为可评审的产品与架构清单，尤其有助于定义身份、范围、错误语义、审批、日志和成本指标，避免把工具可用误判为系统可上线。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "intro": "本期从 Agent 交互、设计系统约束和产品决策三个层面，观察同一个变化：AI 降低了执行成本，却把“如何让人正确判断、如何给机器提供可执行边界、如何更快做出有证据的选择”推到了产品工作的中心。",
+      "path": "archive/2026/11/2026-11-29.json",
+      "revision": "2026-12-03T06:47:23.681Z",
+      "articles": [
+        {
+          "id": "2026-11-29-agent-ux-calibrated-trust",
+          "title": "Agent UX 的核心不是减少打断，而是校准信任",
+          "url": "https://sunilsivadas.github.io/human-interface.html",
+          "topic": "Agent 产品与用户体验",
+          "source": "The Human Interface",
+          "author": "Sunil Sivadas",
+          "publishedAt": "2026-11-26",
+          "readingMinutes": 21,
+          "summary": "文章把 Agent UX 定义为“信任校准工程”：界面不仅要帮助使用者表达目标和权限，还要让人能够判断 Agent 做了什么、遗漏了什么，以及是否值得放行。作者综合同行评审研究、预印本和厂商实验，指出人工介入最有价值的角色常常是引导者与收尾者，而不是天然可靠的错误过滤器；审批次数、人工覆盖率等表面指标容易制造安全感。更有意义的度量是错误发现率、误报率、每项任务的人工时间，以及人在环情况下的端到端残余风险。",
+          "keyPoints": [
+            "Agent 扩大了“系统做了什么”与“人能理解什么”之间的判断鸿沟",
+            "人工审批不等于有效监督，提示疲劳会让危险操作被放行",
+            "应同时度量错误发现率、误报率和人工成本，并按证据强弱解读结论"
+          ],
+          "whyRead": "它把“人在环”从架构图上的一个方框，拆成可设计、可测试、可量化的产品界面问题，尤其适合思考 Agent 的权限、审批、解释和异常恢复。"
+        },
+        {
+          "id": "2026-11-29-agents-md-design-system",
+          "title": "设计系统需要成为编码 Agent 可执行的约束",
+          "url": "https://www.supernova.io/blog/agents-md-design-system",
+          "topic": "AI 应用设计与设计系统",
+          "source": "Supernova",
+          "author": "Nezar Mansour",
+          "publishedAt": "2026-11-17",
+          "readingMinutes": 7,
+          "summary": "文章检查了 30 个公开设计系统仓库：16 个存在面向 Agent 的指令文件，但没有一个主要为“使用该设计系统构建产品”的团队编写。作者主张把组件来源、令牌规则、弃用项和缺失能力时的停机条件写成短小、稳定的仓库级约束；易变化的大量事实则交给可查询、可更新的权威来源。关键不在于写一份更长的提示词，而在于区分稳定规则与动态知识，让 Agent 在不知道时停止猜测。",
+          "keyPoints": [
+            "现有 Agent 指令多服务于设计系统维护者，消费侧产品团队存在明显上下文缺口",
+            "稳定规则应进入短指令文件，动态令牌、组件和版本信息应从权威来源查询",
+            "必须明确缺失组件或令牌时的停止与询问条件，防止 Agent 自行发明"
+          ],
+          "whyRead": "它给出了从“AI 会写界面”走向“AI 能遵守产品规范”的具体方法，也说明了上下文工程为什么既包含提示词，又包含可解析的事实源和失败策略。"
+        },
+        {
+          "id": "2026-11-29-shipping-faster-deciding-slower",
+          "title": "AI 让交付更快之后，产品瓶颈转移到了决策",
+          "url": "https://www.theagenticcpo.ai/essays/shipping-got-faster-deciding-didnt/",
+          "topic": "AI 产品策略与决策机制",
+          "source": "The Agentic CPO",
+          "author": "Jason Palmer",
+          "publishedAt": "2026-11-20",
+          "readingMinutes": 10,
+          "summary": "文章基于一项覆盖 1,000 名产品从业者的厂商调查提出：AI 提高了交付速度，但客户价值并未同步更快出现，真正的约束转向证据分散、优先级冲突和决策等待。作者建议把决策周期像开发周期一样计时，用统一计划、战略权重、可追溯证据页和决策记录缩短等待，并为 AI 辅助产物设置进入协作前的质量门槛。文章同时承认数据来自厂商调查，反映的是受访者意见而非因果结果。",
+          "keyPoints": [
+            "80% 的受访者认为 AI 帮助更快交付，但客户未必更快感知价值",
+            "决策证据常被分散在多种工具中，只有少数团队能把每项路线选择追溯到客户证据",
+            "应度量决策周期，并按投入规模匹配不同强度的决策流程"
+          ],
+          "whyRead": "它提醒产品团队不要把生成速度误当成价值速度，并提供了一套可立即实施的决策运营方法：计时、追溯、分级、记录和复盘。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "intro": "本期从多 Agent 协作训练、高风险行动权限、组织级生产力测量三个方向展开，讨论如何证明协作有效、控制 Agent 的执行边界，并识别自动化带来的真实结果。",
+      "path": "archive/2026/11/2026-11-28.json",
+      "revision": "2026-12-03T06:47:23.681Z",
+      "articles": [
+        {
+          "id": "https://huggingface.co/blog/training-swarms",
+          "title": "蜂群、鸟群与团队：如何构建、训练和评估多 Agent 系统",
+          "url": "https://huggingface.co/blog/training-swarms",
+          "topic": "多 Agent 架构与协作训练",
+          "source": "Hugging Face",
+          "author": "Ben Burtenshaw、Kashif Rasul",
+          "publishedAt": "2026-11-26",
+          "readingMinutes": null,
+          "summary": "文章用四个共享 Qwen3-0.6B 策略、拥有独立上下文和私人信息的逻辑 Agent，演示如何通过团队奖励训练通信。它强调多 Agent 得分更高可能只是更多并行尝试，公平评估必须控制总 Token、时延或成本。实验中训练成功率从 6.6% 升至 82.3%，团队 Token 降低 37.4%，但任务本身强制依赖通信，尚不能证明开放任务中的多 Agent 优势。",
+          "keyPoints": [
+            "Agent 数量增加不是能力提升的证据，必须与等预算单 Agent 和独立多次采样比较。",
+            "多 Agent 训练面临非平稳性、团队信用分配和通信策略学习三类问题。",
+            "75 次更新后成功率显著提升、Token 降低，但更多 Agent 开始用广播共享必要信息。",
+            "产品评估应同时报告任务结果、总成本、通信结构、失败相关性和角色级诊断。"
+          ],
+          "whyRead": "它提供了判断多 Agent 是否真正产生协作价值的实验基线，帮助产品团队区分协作、并行采样和单纯增加算力。"
+        },
+        {
+          "id": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+          "title": "让 Agent 在明确边界内分析数据和移动资金",
+          "originalTitle": "Give your agents controlled access to analyze your data and move funds",
+          "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+          "topic": "Agent 权限与高风险行动",
+          "source": "Stripe",
+          "author": "Meredith Neyrand",
+          "publishedAt": "2026-11-19",
+          "readingMinutes": null,
+          "summary": "文章介绍 Stripe Treasury 如何让 Agent 在可配置规则下读取金融数据、转账、兑换货币和准备付款。产品提供两种授权模式：通过 OAuth 继承当前用户权限并逐次确认，或给后台 Agent 独立身份、长期凭证、到期与轮换策略。默认高风险动作需要人工批准，企业可按金额和动作设置规则。文章虽为产品发布，仍清楚展示了执行型 Agent 所需的身份、最小权限、审批和审计结构。",
+          "keyPoints": [
+            "人在场的代操作与持续运行的后台 Agent，需要不同身份和责任模型。",
+            "权限不能只有读写开关，还应包含对象、额度、频率、审批条件和生命周期。",
+            "观察、建议、准备和执行应分级，不是所有流程都需要完全自动化。",
+            "有效审批应展示依据、差异和影响，并允许局部修改，而不只是确认按钮。"
+          ],
+          "whyRead": "它把执行型 Agent 的安全问题落到可产品化的授权机制，对任何涉及付款、退款、账户管理或外部状态改变的产品都有参考价值。"
+        },
+        {
+          "id": "https://openai.com/index/research-acceleration-jagged-frontier/",
+          "title": "研究加速的锯齿形前沿",
+          "originalTitle": "Research acceleration: The jagged frontier",
+          "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+          "topic": "Agent 生产力与组织重构",
+          "source": "OpenAI",
+          "author": "OpenAI",
+          "publishedAt": "2026-11-18",
+          "readingMinutes": null,
+          "summary": "OpenAI 通过内部使用、任务成功率、研究人员调查、代码改动、实验量和内部能力指数，分析 Agent 如何改变研究工作。两到四小时任务的零干预成功率从 23% 升至 46%，但不同任务差异巨大：监控训练运行达到 79%，编写推理和服务栈代码只有 25%。报告强调能力提升呈锯齿形，使用量和产出量不能直接证明真实研究进步，组织必须按任务类别重构委托、校准和测量方式。",
+          "keyPoints": [
+            "任务类型比预估耗时更能决定 Agent 是否适合独立执行。",
+            "每位研究人员的 Agent 运行量和并发数大幅提高，人的注意力与调度成为新瓶颈。",
+            "首例人工校准后再批量执行，是当前较稳妥的人机协作模式。",
+            "输入、过程、产出和结果应分层测量，避免用 Token、代码或实验数量替代真实价值。"
+          ],
+          "whyRead": "它提供了少见的组织级 Agent 使用数据，并提醒产品经理将能力分层、任务重构和结果测量放在“节省工时”的简单叙事之前。"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "intro": "本期从 Agent 端到端评测、真实世界语音行动能力、AI 时代产品经理工作方法三个方向展开，讨论如何把“能做”推进到“稳定完成并形成可验证决策”。",
+      "path": "archive/2026/11/2026-11-27.json",
+      "revision": "2026-12-03T06:47:23.681Z",
+      "articles": [
+        {
+          "id": "https://vercel.com/blog/agent-evals",
+          "title": "Agent 也是用户，所以软件需要面向 Agent 的评测",
+          "originalTitle": "Agents are users, so your software needs evals",
+          "url": "https://vercel.com/blog/agent-evals",
+          "topic": "Agent 评测与可靠性",
+          "source": "Vercel",
+          "author": "George Fahmy、Yury Selivanov",
+          "publishedAt": "2026-11-16",
+          "readingMinutes": 14,
+          "summary": "文章把 Agent 视为 API、CLI、MCP Server 和 SDK 的直接用户，指出接口成功并不等于用户目标成功。作者用确定性测试、单轮 Eval、端到端 Eval 构成测试金字塔，并通过咖啡下单案例区分 Pass@k 的“有能力做到”和 Pass^k 的“连续可靠”。文章进一步给出任务、可复现环境、验证器、变体、试验和轨迹的构造方法，强调高风险、不可逆任务必须按失败代价选择指标，并覆盖正确答案是不行动的场景。",
+          "keyPoints": [
+            "工具调用和接口返回全部成功时，Agent 仍可能违反用户的预算、时间或规格约束。",
+            "确定性测试负责软件正确性，单轮 Eval 检查局部判断，端到端 Eval 验证最终状态。",
+            "Pass@k 衡量至少一次成功的能力，Pass^k 衡量连续成功的可靠性，适用于不同失败代价。",
+            "任务集应包含常见情况、边界情况和不应行动的情况，验证器需防止奖励黑客。"
+          ],
+          "whyRead": "它把 Agent Eval 从抽象原则落到产品目标、测试分层、指标选择和任务结构，适合用于建立任何执行型 Agent 的上线门槛与回归体系。"
+        },
+        {
+          "id": "https://www.research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+          "title": "Google Duplex 如何演进为 Gemini 中的真实世界行动能力",
+          "originalTitle": "How Google Duplex evolved to also call businesses for you in Gemini",
+          "url": "https://www.research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+          "topic": "语音 Agent 与真实世界行动",
+          "source": "Google Research",
+          "author": "Yossi Matias、Yaniv Leviathan、Janet Zhou",
+          "publishedAt": "2026-11-20",
+          "readingMinutes": null,
+          "summary": "文章回顾 Duplex 从封闭领域专用模型、早期生成模型与确定性状态机的混合架构，演进到由 Gemini 统一理解、规划和对话生成的开放任务栈。它说明电话为何能在缺乏 API 的现实服务中成为 Agent 的行动工具，同时揭示低延迟、噪声、轮次判断、语用理解和历史交互数据的重要性。文章还强调双边体验：通话必须披露自动系统身份、允许商户退出、避免重复打扰。",
+          "keyPoints": [
+            "真实世界没有标准 API 时，电话可成为 Agent 闭环任务的通用行动通道。",
+            "架构演进不是简单用大模型替换规则，而是逐步扩大生成能力并保留状态、策略和专用基础设施。",
+            "目标、约束、环境和结果均有标签的真实任务轨迹，比单纯通话文本更有产品价值。",
+            "Agent 的质量必须同时考虑委托者和被交互方的知情、控制与打扰成本。"
+          ],
+          "whyRead": "它提供了少见的十年产品演进样本，帮助理解开放式语音 Agent 为什么需要模型能力、真实数据、低延迟工程和双边治理共同成立。"
+        },
+        {
+          "id": "https://www.productmap.io/blog/ai-product-management-agentic-era",
+          "title": "Agent 时代的 AI 产品管理：产品经理开始亲手构建",
+          "originalTitle": "AI product management in the agentic era: PMs build now",
+          "url": "https://www.productmap.io/blog/ai-product-management-agentic-era",
+          "topic": "AI 产品管理方法",
+          "source": "Product Map Blog",
+          "author": "Product Map",
+          "publishedAt": "2026-11-16",
+          "readingMinutes": 9,
+          "summary": "文章主张产品经理利用 Agent 完成研究、原型、战略挑战、竞品跟踪和分析的第一轮，但每项工作必须以可验证的决定结束。合成访谈只用于排练，原型先验证再形成规格，竞品任务输出变化差异，数据分析必须绑定决策。文章引用调查指出个人生产力提升与产品结果改善之间存在差距，并建议通过决策日志、统一上下文和明确责任避免产出增加却没有更好结果。",
+          "keyPoints": [
+            "AI 降低首轮产出成本，但不会自动提升判断、取舍和业务结果。",
+            "合成访谈用于发现诱导问题和形成假设，不能替代真实用户证据。",
+            "原型应是可执行假设，测试后形成保留、修改和删除清单，再进入工程化。",
+            "研究、竞品和数据任务都应以一条可追溯的产品决定结束。"
+          ],
+          "whyRead": "它给出一套适合产品经理重构日常工作的方法，同时提醒读者把 AI 产出与真实证据、决策记录和责任归属连接起来，而不是追求材料数量。"
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "intro": "本期从 Agent 记忆的共同治理、主观叙述下的社交推理，以及自动化后的人工审查三个层面，讨论当 Agent 越来越自主时，怎样让用户持续看见依据、形成判断并局部纠正。",
@@ -155,15 +604,15 @@
           "author": "Bret Taylor、Clay Bavor",
           "publishedAt": "2026-11-13",
           "readingMinutes": null,
-          "summary": "Poppy 1.0 把 Personal Agent 与企业服务之间长期缺失的关系层单独标准化：Agent 先发现企业支持的网站、API或企业 Agent，表明自己受谁委托，再通过 OAuth 等机制取得范围受限且可撤销的权限。协议不替代 MCP、OpenAPI 或 UCP，而是补足 Agent 身份、用户授权、跨渠道会话和高风险动作确认。Sierra称该版本经过一百多家设计伙伴约五周的真实系统测试，并展示了 Mercury、Turkish Airlines 与 Shopify 的分级授权案例。对手机 EVA 等跨端 Agent，文章启发在于先建立 Principal、Purpose、Scope、Duration、Approval、Evidence 与 Revocation 组成的委托任务契约。",
+          "summary": "Poppy 1.0 把 Personal Agent 与企业服务之间长期缺失的关系层单独标准化：Agent 先发现企业支持的网站、API或企业 Agent，表明自己受谁委托，再通过 OAuth 等机制取得范围受限且可撤销的权限。协议不替代 MCP、OpenAPI 或 UCP，而是补足 Agent 身份、用户授权、跨渠道会话和高风险动作确认。Sierra称该版本经过一百多家设计伙伴约五周的真实系统测试，并展示了 Mercury、Turkish Airlines 与 Shopify 的分级授权案例。对跨设备助手，文章启发在于先建立 Principal、Purpose、Scope、Duration、Approval、Evidence 与 Revocation 组成的委托任务契约。",
           "keyPoints": [
             "Personal Agent 需要的不只是工具接口，还需要企业可识别的委托身份、权限范围和持续会话。",
             "Poppy 位于任务规划与具体执行之间，补足 OAuth 授权、Agent 发现、跨渠道连续性和企业约束。",
             "查询、建议、发起交易与最终付款应分级授权，把确认放在改变资金、权利或承诺的节点。",
-            "跨手机、车机和眼镜执行时，账号一致不等于交互端等价，确认界面必须明确展示代理者、目的、数据与可撤销性。",
+            "跨设备执行时，账号一致不等于交互端等价，确认界面必须明确展示代理者、目的、数据与可撤销性。",
             "合作伙伴数量只能证明推动力度，真实采用还需看互操作、授权成功、越权和任务完成等指标。"
           ],
-          "whyRead": "它把 Personal Agent 从聊天体验和工具连接推进到真正进入外部服务时的身份、授权与责任问题。对规划手机 EVA、人车家跨端 Agent、交易或账户类能力的产品经理，最值得迁移的是一套委托任务契约：谁委托、为什么、能做什么、持续多久、何时确认、留下什么证据以及如何撤回。"
+          "whyRead": "它把 Personal Agent 从聊天体验和工具连接推进到真正进入外部服务时的身份、授权与责任问题。对设计交易或账户类 Agent 能力的产品经理，最值得迁移的是一套委托任务契约：谁委托、为什么、能做什么、持续多久、何时确认、留下什么证据以及如何撤回。"
         },
         {
           "id": "https://lethain.com/passing-100-prs-in-a-week",
@@ -203,7 +652,7 @@
             "任何角色都能生成原型后，团队更需要明确质量标准、研究方法和生产门槛。",
             "第一个原型应可丢弃，并在进入生产前审计错误状态、假数据、组件来源和过度权限。"
           ],
-          "whyRead": "它不是简单鼓励 PM 写代码，而是重新定义原型、用户研究和 PRD 的关系。对使用 AI 原型工具规划手机 EVA、眼镜或 Agent 产品的团队，可直接采用“原型提出问题—少量用户持续测试—规格记录决策—Eval 定义门槛”的周循环，既提高速度又避免把漂亮 Demo 当成已验证产品。"
+          "whyRead": "它不是简单鼓励 PM 写代码，而是重新定义原型、用户研究和 PRD 的关系。对使用 AI 原型工具规划 Agent 产品的团队，可直接采用“原型提出问题—少量用户持续测试—规格记录决策—Eval 定义门槛”的周循环，既提高速度又避免把漂亮 Demo 当成已验证产品。"
         }
       ]
     },
@@ -231,7 +680,7 @@
             "历史交互应转化为任务可行性先验和程序性知识，但每次执行仍要保留目标、约束、协商空间、证据与升级条件。",
             "文章主要提供架构演进和规模线索，没有公开开放任务 Agent 的关键质量与安全指标。"
           ],
-          "whyRead": "它展示了语音 Agent 如何跨越窄域状态机与开放式模型，同时不放弃专用低延迟能力、披露与拒绝权。对车载 EVA、手机 Personal Agent 和 AI 眼镜，文章可直接转化为电话工具的任务契约、双边体验和路径级 Eval 清单。"
+          "whyRead": "它展示了语音 Agent 如何跨越窄域状态机与开放式模型，同时不放弃专用低延迟能力、披露与拒绝权。对具备语音行动能力的智能助手，文章可直接转化为电话工具的任务契约、双边体验和路径级 Eval 清单。"
         },
         {
           "id": "https://www.bighuman.com/blog/generative-ui",
@@ -251,7 +700,7 @@
             "金融、医疗和车控等高风险场景倾向受控模式，数据探索适合声明式，第三方工具表面才可能需要开放式沙箱。",
             "文章属于服务商经验总结，缺少任务成功率、无障碍、安全事件、维护成本和用户研究数据。"
           ],
-          "whyRead": "它把生成式 UI 从视觉新奇感推进到产品边界：模型能决定什么、组件如何约束、用户怎样编辑和恢复、不同终端允许多大自由。对车、手机、眼镜三端以及 Agent 工具 UI，这是一张实用的架构与体验选择地图。"
+          "whyRead": "它把生成式 UI 从视觉新奇感推进到产品边界：模型能决定什么、组件如何约束、用户怎样编辑和恢复、不同终端允许多大自由。对跨设备应用和 Agent 工具界面，这是一张实用的架构与体验选择地图。"
         },
         {
           "id": "https://autonomyai.io/blog/the-bottleneck-moved",
@@ -339,7 +788,7 @@
             "Roleplayer 在对话前冻结隐性需求，Judge 只看对话和工作区的可观察证据，并逐条判断标准。",
             "Benchmark 尚未验证代码能否真实运行、产品推荐是否正确或代码能否长期维护，且存在厂商自测自家 Plugin 的覆盖偏差。"
           ],
-          "whyRead": "它提供了可直接迁移到 MaaS、车控、客服与企业 Agent 的 Eval 方法：真实业务场景、冻结隐性需求、MUST/SHOULD、严格通过率、逐项证据和成本时延联合评估。它尤其能避免用平均分掩盖高风险门槛失败。"
+          "whyRead": "它提供了可直接迁移到 模型服务、客服与企业 Agent 的 Eval 方法：真实业务场景、冻结隐性需求、MUST/SHOULD、严格通过率、逐项证据和成本时延联合评估。它尤其能避免用平均分掩盖高风险门槛失败。"
         }
       ]
     },
@@ -521,7 +970,7 @@
             "强模型可能绕过错误文档和 API 缺陷，因此只测最强模型会掩盖产品可访问性问题。",
             "文档、错误信息、示例代码和 Skill 应像代码一样版本化、回归测试并持续监测失效。"
           ],
-          "whyRead": "这篇提供了一个可以直接迁移到 MaaS、车控平台和第三方 Agent 工具生态的 Eval 闭环：真实任务、隔离运行、完整轨迹、失败归因、最小修复和回归验证。其价值不在供应商公布的 97.2%，而在如何用 Eval 发现并修复平台产品本身。"
+          "whyRead": "这篇提供了一个可以直接迁移到 模型服务和第三方 Agent 工具生态的 Eval 闭环：真实任务、隔离运行、完整轨迹、失败归因、最小修复和回归验证。其价值不在供应商公布的 97.2%，而在如何用 Eval 发现并修复平台产品本身。"
         },
         {
           "id": "https://arxiv.org/abs/2611.20378",
@@ -567,7 +1016,7 @@
             "Skill 是连接产品策略、工具顺序、权限边界、错误恢复和 Eval 的行为规范，不是提示词附件。",
             "API、业务数据与网站通常比平台包装格式更耐久；平台上架必须用发现、授权、调用、任务完成和留存漏斗验证。"
           ],
-          "whyRead": "它为 AI 产品经理提供了一棵可直接用于路线图评审的决策树，能避免为每个平台重复建设薄而脆的外壳，也能提醒团队先补齐 API、权限、数据质量和工作流等基础能力。对车、手机、眼镜等多端产品尤其有启发：真正应复用的是能力、状态和委托规则，而不是同一种聊天界面。"
+          "whyRead": "它为 AI 产品经理提供了一棵可直接用于路线图评审的决策树，能避免为每个平台重复建设薄而脆的外壳，也能提醒团队先补齐 API、权限、数据质量和工作流等基础能力。对多设备产品尤其有启发：真正应复用的是能力、状态和委托规则，而不是同一种聊天界面。"
         },
         {
           "id": "https://www.theagenticcpo.ai/essays/ready-is-a-number/",
@@ -632,7 +1081,7 @@
             "自治应是一条随风险、可逆性、场景与用户偏好变化的连续谱。",
             "暂停、纠正、撤销和人工接管应是主流程能力，并尽量保留 Agent 已完成的有效工作。"
           ],
-          "whyRead": "它能直接转成车端、手机端、眼镜和多 Agent 工作台的 UX 评审清单，帮助团队决定每个场景采用何种模态、展示多少状态、哪些动作可自动执行，以及用户怎样无损接管。"
+          "whyRead": "它能直接转成跨设备助手和多 Agent 工作台的 UX 评审清单，帮助团队决定每个场景采用何种模态、展示多少状态、哪些动作可自动执行，以及用户怎样无损接管。"
         },
         {
           "id": "https://nngroup.com/articles/research-in-the-loop",
@@ -670,7 +1119,7 @@
             "词表要有专家审核、来源、版本、负责人、刷新机制和按需检索能力。",
             "词表既能提供上下文，也能约束生成、检查内部黑话和构造术语歧义 Eval。"
           ],
-          "whyRead": "它为 MaaS 和跨端 Agent 平台提供了低成本的 Context Layer 起点：把车控、座舱、售后和研发术语变成可审阅、可分域、可版本化的资产，并连接 PRD、接口、文案和 Eval。"
+          "whyRead": "它为 Agent 平台提供了低成本的上下文层起点：把产品、客服和研发术语变成可审阅、可分域、可版本化的资产，并连接 PRD、接口、文案和 Eval。"
         }
       ]
     },
@@ -892,7 +1341,7 @@
             "产品应根据任务结构与风险选择文本、比较卡、表单、计划编辑器或确认界面，而不是默认所有结果都走聊天。",
             "生成式 UI 的验证重点应是组件、数据、权限、状态与任务结果，不能只做像素级截图对比。"
           ],
-          "whyRead": "对车机、手机和眼镜三端助手尤其有启发：统一体验未必来自同一个聊天框，而可能来自共享的任务和界面协议。文章帮助产品经理明确 Agent、协议、组件目录与宿主应用各自负责什么，并提醒生成界面不能绕过业务权限、确认和执行状态。它可以直接转化为跨端 Surface 选择策略、车控确认卡、降级路径和生成式 UI 评测清单。"
+          "whyRead": "对跨设备助手尤其有启发：统一体验未必来自同一个聊天框，而可能来自共享的任务和界面协议。文章帮助产品经理明确 Agent、协议、组件目录与宿主应用各自负责什么，并提醒生成界面不能绕过业务权限、确认和执行状态。它可以直接转化为终端界面选择策略、操作确认卡、降级路径和生成式 UI 评测清单。"
         },
         {
           "id": "https://www.theagenticcpo.ai/essays/design-the-people-in-the-loop/",
@@ -1158,7 +1607,7 @@
             "灰盒行为测试覆盖真实逻辑并用 fixture 隔离网络，视觉与真机验证保留在更薄的顶部层",
             "同一受控 State/Action 表面既服务测试，也服务产品内 Agent，统一了可测试性与可操作性"
           ],
-          "whyRead": "文章不是泛谈 AI 编程，而是回答 Agent 时代的软件架构应该怎样变化。对跨手机、车机和眼镜的产品尤其有启发：各端可以保留原生实现，但应共享稳定、可验证的行为契约，并把失败证据返回速度作为平台能力。需注意其性能数据来自 Shopify 自身环境，且逻辑测试不能替代视觉、无障碍与真机验证。"
+          "whyRead": "文章不是泛谈 AI 编程，而是回答 Agent 时代的软件架构应该怎样变化。对跨设备产品尤其有启发：各端可以保留原生实现，但应共享稳定、可验证的行为契约，并把失败证据返回速度作为平台能力。需注意其性能数据来自 Shopify 自身环境，且逻辑测试不能替代视觉、无障碍与真机验证。"
         },
         {
           "id": "https://blog.duolingo.com/ai-bug-fixing-agent",
@@ -1266,7 +1715,7 @@
             "会话级版本归因支持精准撤销，并保护后来的人或 Agent 修改",
             "执行环境、延迟预热、权限、可观测性和恢复共同构成 Agent 产品"
           ],
-          "whyRead": "它是一个少见的完整可执行 Agent 产品案例，同时覆盖沙箱、工具、凭证、权限、协议、交互、性能和撤销。对 EVA 的车端、手机端、眼镜端协同尤其有启发：模型与 harness 可以替换，但身份、资源范围、事件同步、冲突恢复和责任证据必须由外部系统掌握。作为厂商发布文章，它缺少用户效果和安全测试数据。"
+          "whyRead": "它是一个少见的完整可执行 Agent 产品案例，同时覆盖沙箱、工具、凭证、权限、协议、交互、性能和撤销。对跨设备助手的协同尤其有启发：模型与 harness 可以替换，但身份、资源范围、事件同步、冲突恢复和责任证据必须由外部系统掌握。作为厂商发布文章，它缺少用户效果和安全测试数据。"
         }
       ]
     },
@@ -1498,7 +1947,7 @@
             "执行成功需要外部状态证据，Agent 的自然语言总结只能解释，不能证明自己完成了动作。",
             "长任务应增加进展可证明机制，权限系统应分别评测 under-escalation 与 over-escalation。"
           ],
-          "whyRead": "它把模糊的“Agent 会犯错”变成可进入故障库、埋点和 Eval 的 23 类产品问题。对跨车机、手机和眼镜 Agent，最有价值的是补上高后果、低可见的安静失败，以及结果正确但过程越权的评测维度。"
+          "whyRead": "它把模糊的“Agent 会犯错”变成可进入故障库、埋点和 Eval 的 23 类产品问题。对跨设备 Agent，最有价值的是补上高后果、低可见的安静失败，以及结果正确但过程越权的评测维度。"
         },
         {
           "id": "https://elma.sh/blog/ai-executive-assistant-design",
@@ -1518,7 +1967,7 @@
             "本地优先与只读权限都不是安全保证，读取的数据仍可能携带提示注入并流向其他工具。",
             "自治应按动作逐级授予，记忆应拆成可见、可编辑、可撤销和可过期的声明。"
           ],
-          "whyRead": "它把掌控感落实为批准界面、承诺账本、任务级权限阶梯、可见记忆和数据流边界，可直接转化为手机 EVA、车端与眼镜主动式能力的 PRD 与评测指标。"
+          "whyRead": "它把掌控感落实为批准界面、承诺账本、任务级权限阶梯、可见记忆和数据流边界，可直接转化为主动式助手的产品需求与评测指标。"
         },
         {
           "id": "https://uxdesign.cc/the-people-using-ai-should-set-its-strategy-473c7f2ebb94",
@@ -1584,7 +2033,7 @@
             "有用性评分、协作过程与情绪信号可能按不同速度变化，不能压成一个平均满意度。",
             "长期评测应检查提示补偿、任务回避和人工复核，避免把用户适应误认为模型进步。"
           ],
-          "whyRead": "它为主动式 AI、长期记忆和数字同事补上了常被忽略的时间维度。对跨车机、手机和眼镜的 EVA 产品，可直接启发长期可用性研究：几周后用户如何改变委派、表达、接管与主动提醒偏好。"
+          "whyRead": "它为主动式 AI、长期记忆和数字同事补上了常被忽略的时间维度。对跨设备助手，可直接启发长期可用性研究：几周后用户如何改变委派、表达、接管与主动提醒偏好。"
         },
         {
           "id": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
@@ -1717,7 +2166,7 @@
             "需求进入高速生成链路前，应提供用户问题、证据、规模、成功指标和替代方案。",
             "研究资产机器可读时必须保留样本、来源、日期、适用范围、置信度和失效机制。"
           ],
-          "whyRead": "它能帮助正在引入编码 Agent 的产品经理区分生产速度与产品质量：实现成本下降后，问题准入和独立评估反而更重要。对跨车机、手机和眼镜的 EVA 产品，也能提醒团队验证用户何时触发、如何接管、记忆与权限怎样延续，而不只验证链路是否技术可运行。"
+          "whyRead": "它能帮助正在引入编码 Agent 的产品经理区分生产速度与产品质量：实现成本下降后，问题准入和独立评估反而更重要。对跨设备助手，也能提醒团队验证用户何时触发、如何接管、记忆与权限怎样延续，而不只验证链路是否技术可运行。"
         },
         {
           "id": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
@@ -1940,7 +2389,7 @@
             "预热环境以基础设施成本换低等待，应联合衡量时延、利用率和成功任务成本。",
             "Skill 应与状态明确、可轮询、结构化和幂等的工具配合。"
           ],
-          "whyRead": "它展示了怎样把代码 Agent 变成可运行、可证明、可协作的移动工作台，对手机、车机和 AI 眼镜多端开发尤其相关。局限是成功案例兼招聘文章，6% 到 61% 是采用占比而非净生产率，且远程 Mac 和预热池依赖大规模平台投入。最值得迁移的是环境即能力、证据即交付、预览即协作。"
+          "whyRead": "它展示了怎样把代码 Agent 变成可运行、可证明、可协作的移动工作台，对多设备应用开发尤其相关。局限是成功案例兼招聘文章，6% 到 61% 是采用占比而非净生产率，且远程 Mac 和预热池依赖大规模平台投入。最值得迁移的是环境即能力、证据即交付、预览即协作。"
         }
       ]
     },
@@ -2137,7 +2586,7 @@
             "稳定组件与状态机应承载动态内容，尤其保留一致的取消、撤销、审批和错误处理。",
             "受约束 DSL 减少任意代码生成的安全面与调试预算，但不能保证数据与分析结论本身正确。"
           ],
-          "whyRead": "它提供了比“让模型生成整个页面”更成熟的技术范式。对对话界面、数据产品、Agent 工作台、车机和 AI 眼镜团队而言，可直接借鉴这种开放语义层与确定执行层的分离方式。"
+          "whyRead": "它提供了比“让模型生成整个页面”更成熟的技术范式。对对话界面、数据产品、Agent 工作台和智能终端团队而言，可直接借鉴这种开放语义层与确定执行层的分离方式。"
         }
       ]
     },
