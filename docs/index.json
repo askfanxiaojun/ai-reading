@@ -1,8 +1,73 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-05T07:02:04+08:00",
+  "updatedAt": "2026-12-06T07:06:24+08:00",
   "days": [
+    {
+      "date": "2026-12-06",
+      "intro": "本期从组织、模型和交互三个层面展开：企业应允许一线人员低成本试验 Agent，再依据真实采用与业务价值筛选少数能力进入治理化规模；推理模型可以通过按样本难度放大训练信号，在缺少标注思维链时跨过冷启动并兼顾抗噪；执行型 Agent 对付款、签约和永久删除等不可逆动作，则需要由目标、限制、具体确认与行动收据构成完整授权链。",
+      "path": "archive/2026/12/2026-12-06.json",
+      "revision": "2026-12-06T07:06:24+08:00",
+      "articles": [
+        {
+          "id": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa",
+          "title": "员工造了数千个 Agent，企业为什么只规模化其中极少数",
+          "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/",
+          "topic": "企业 Agent 策略、草根创新与规模化治理",
+          "source": "Microsoft Cloud Blog",
+          "author": "Kalees Meckling",
+          "publishedAt": "2026-12-03",
+          "readingMinutes": 7,
+          "summary": "文章通过 BDO USA 的公开案例，展示企业如何把一线员工变成需求发现者：提供工具、培训、试验时间、数据规则和人工责任，让员工低成本构建个人 Agent；再依据真实复用、任务量和业务价值，由业务负责人挑选值得扩大者，交给 IT 补齐测试、权限与审批。90 天内，8,269 人使用了员工构建的 6,500 多个 Agent 和自动化，但只有接近 10 个进入正式规模化路径。关键不是创建数量，而是建立从个人试验到可治理公共能力的晋级漏斗。",
+          "keyPoints": [
+            "大量个人 Agent 的价值是低成本发现需求，不是把所有原型都变成永久维护的企业系统",
+            "案例以工具、AI Champions、每天试验时间、安全规则和采用仪表盘组成草根创新环境",
+            "90 天内 8,269 人使用 6,500 多个 Agent 和自动化，但只有接近 10 个进入 IT 规模化路径",
+            "真实复用可以作为需求证据，生产化仍需权限、评测、版本、监控和责任机制",
+            "平台应衡量任务、复用、单位价值和故障，而不只衡量创建数、许可数或登录数"
+          ],
+          "whyRead": "它提供了一套介于中央 AI 项目制与完全自由创建之间的组织机制：让业务专家负责发现问题，让自然采用帮助筛选，让正式团队承担规模化后果。对企业 Agent 平台、内部创新和 AI 能力治理都有直接参考价值。"
+        },
+        {
+          "id": "https://www.research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+          "title": "没有标注思维链，推理模型怎样跨过冷启动",
+          "url": "https://www.research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+          "topic": "模型后训练、推理能力落地与结果型数据",
+          "source": "Google Research",
+          "author": "Chu-Cheng Lin、Eugene Ie",
+          "publishedAt": "2026-12-04",
+          "readingMinutes": null,
+          "summary": "文章用 commitment 参数把监督微调与可验证奖励强化学习放在一条连续轴上：高 commitment 能放大模型几乎不会的样本，快速跨过冷启动，却更容易记忆错误标签；低 commitment 更抗噪，却可能因为正向信号过少而完全学不动。GARL 从问题—答案对和模型自行采样的轨迹学习，不要求人工标注推理链。在三个模型、三个文本问答基准中，方法呈现明确启动阈值；FinQA 注入 20% 错误答案后，q=1 的 pass@1 相对下降 29%，q=0.75 的各指标下降不超过 3%。",
+          "keyPoints": [
+            "传统先 SFT 后 RL 的顺序，可理解为先用强监督跨过冷启动，再用较弱且抗噪的奖励优化",
+            "commitment 按单个样本的当前成功概率放大梯度，不等同于提高全局学习率",
+            "普通 GRPO 在无任务提示和无推理链的冷启动实验中准确率为零，GARL 跨过模型和任务相关阈值后才开始学习",
+            "20% 标签噪声下，q=1 的 pass@1 相对下降 29%，q=0.75 的各项下降不超过 3%",
+            "产品侧更应重视可验证结果、约束和状态变化，而不是默认必须人工编写完整思维链"
+          ],
+          "whyRead": "它把模型后训练中的冷启动与标签噪声解释成一组可权衡的机制，也为难以标注中间推理的 Agent、工具操作和跨模态任务提供了新的数据思路。AI 产品经理可以由此重新审视业务结果、验证器和约束标签的价值。"
+        },
+        {
+          "id": "https://www.agentexperiences.com/blog/irreversible-agent-actions",
+          "title": "Agent 做了无法撤销的事，怎样证明用户真的同意",
+          "url": "https://www.agentexperiences.com/blog/irreversible-agent-actions",
+          "topic": "Agent 授权、不可逆行动与交互设计",
+          "source": "Agent Experiences",
+          "author": "Alan Weibel",
+          "publishedAt": "2026-12-03",
+          "readingMinutes": 8,
+          "summary": "文章指出，用户批准“帮我找便宜机票”之类的目标，并不等于批准 Agent 最终选择的具体航班、价格和不可退款条款。对于付款、签约、永久删除和对外发送等行动，产品需要保存目标与限制，在执行前展示具体对象、金额、收款方、关键条款和偏离条件，优先采用可撤销版本，并在执行后生成能关联原始授权的行动收据。文章结合美国电子交易规则和 Agent Payments Protocol 说明，授权应具体到足以处理错误与争议。",
+          "keyPoints": [
+            "宽泛目标与具体承诺之间存在授权缺口，确认页不能只重复用户最初的自然语言请求",
+            "高影响行动应形成目标、限制、具体确认和行动收据组成的授权链",
+            "确认内容要突出对象、总价、收款方、退款或续费条款、数据接收者和可撤销窗口",
+            "应按影响分级，只对不可逆、高成本或超出原授权的动作打断用户",
+            "能保留、回收、定时或撤销时，应让 Agent 默认选择更软的执行方式"
+          ],
+          "whyRead": "它把“高风险动作前二次确认”扩展成一套端到端授权基础设施，能直接转化为执行型 Agent 的 PRD 字段、工具风险等级和审计要求。对于支付、消息发送、账户修改和企业流程尤其有启发。"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "intro": "本期从组织责任、长任务监督与设计系统工程化三个层面展开：AI 产品岗位应按负责的结果和风险划分，而不是按热门技术名词命名；长任务 Agent 的界面不应只展示活动日志，而要帮助返回的用户理解成果、理由、变化与证据；设计系统也需要把规则放进 Agent 必读的上下文和机器校验链路，并让产品侧发现的问题持续回流。",
