@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-08T07:07:12+08:00",
+  "updatedAt": "2026-12-09T07:08:59+08:00",
   "days": [
+    {
+      "date": "2026-12-09",
+      "intro": "本期从实证研究、产品架构和设计组织三个层面讨论同一个问题：获得 AI 工具或更强模型不会自动带来更好结果。随机实验显示 Coding Agent 增加了项目启动，却未在六个月内增加成稿；多模型编排需要按回合分配模型、推理强度和复核资源；设计团队则应把成熟度建立在证据与验证能力上，而不是生成数量上。",
+      "path": "archive/2026/12/2026-12-09.json",
+      "revision": "2026-12-09T07:08:59+08:00",
+      "articles": [
+        {
+          "id": "https://www.anthropic.com/research/social-science-rct",
+          "title": "给研究者 Coding Agent，为什么只增加开题，没有增加成稿",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "topic": "AI 生产率与工作流",
+          "source": "Anthropic Institute",
+          "author": "Thomas Lyttelton、Maxim Massenkoff、Nathan Wilmers",
+          "publishedAt": "2026-12-07",
+          "readingMinutes": null,
+          "summary": "研究将 400 名此前没有固定使用 Coding Agent 的社会科学家随机分到工具组，并与 560 名对照参与者及 248 名既有早期采用者比较。六个月后，工具组启动的实证项目多 14%，但论文公开或投稿数量没有显著增加，自动质量和工作量评分也没有可检测提升。工具主要加速数据清理、分析编码和稳健性检查，却没有覆盖数据获取、写作等其余瓶颈。研究说明采用率、续费、任务启动和最终产出是不同层级，AI 产品应评估完整工作流而不只评估局部活动量。",
+          "keyPoints": [
+            "随机获得 Coding Agent 使项目启动增加 14%，但六个月内没有显著增加公开或投稿论文",
+            "试用结束后工具组的固定使用率为 46%，对照组为 27%，感知价值与最终生产率并不相同",
+            "工具组主要增加数据清理、分析编码和稳健性检查中的 AI 使用，没有覆盖数据获取等主要瓶颈",
+            "早期采用者表现更好但并非随机产生，适合用于发现工作方法，不能直接作为因果证据"
+          ],
+          "whyRead": "它用持续六个月的随机实验揭示 AI 产品价值链中的多道断点：更多使用和更多任务启动不等于更多完整成果。产品经理可以据此重新设计指标层级、结果窗口和工作流研究。"
+        },
+        {
+          "id": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "title": "Copilot Fusion：把模型选择变成逐回合的产品策略",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "topic": "多模型编排与单位经济性",
+          "source": "GitHub Blog",
+          "author": "GitHub Staff",
+          "publishedAt": "2026-12-07",
+          "readingMinutes": 9,
+          "summary": "Copilot Fusion 将模型、推理强度和协作结构的选择从用户的一次性决定改为逐回合路由，并用 Standard、High、Max 三种努力等级表达预算与结果偏好。系统在单模型、低成本模型加裁判的级联，以及多批评者审查三种模式中选择，同时通过固定根模型与谨慎切换维持提示词缓存。GitHub 报告 Fusion Max 在相关编码 Agent 指数中得分 60、单任务成本 4.13 美元，并在 Terminal-Bench 4.1 达到 71.2%。其产品启发是按任务难度分配能力，只在复核能改变结果时付费，并以完整任务核算成本。",
+          "keyPoints": [
+            "系统按回合选择模型、推理强度和单模型、级联或批评工作流，使用者只需选择努力等级",
+            "多模型并非普遍更好，长而可验证的任务更容易获益，多轮开放对话常适合单模型",
+            "固定根模型并默认保持工作流，把根模型变更比例从 52% 降至 37%，降低缓存切换代价",
+            "评估应覆盖完整任务成功率、总成本、缓存命中、升级比例和人工接管，而非只看调用单价"
+          ],
+          "whyRead": "它把多模型编排落成可理解的产品选项、明确的升级机制和可实验的路由策略，对 Agent 的模型选择、成本控制和质量门槛具有很强的迁移价值。"
+        },
+        {
+          "id": "https://www.uxmatters.com/mt/archives/2026/12/when-the-tools-arrive-before-the-strategy-navigating-ai-adoption-for-a-ux-team.php",
+          "title": "工具先于策略到来：UX 团队如何建立 AI 成熟度",
+          "url": "https://www.uxmatters.com/mt/archives/2026/12/when-the-tools-arrive-before-the-strategy-navigating-ai-adoption-for-a-ux-team.php",
+          "topic": "AI 设计组织与验证",
+          "source": "UXmatters",
+          "author": "Vijay Shankar Balijaypalli",
+          "publishedAt": "2026-12-07",
+          "readingMinutes": null,
+          "summary": "文章观察到，企业先采购 AI 工具、后补策略时，设计团队容易把成熟度误解为生成更多线框、文案和视觉稿，而这些产物可能脱离真实用户证据。作者提出观察、反思、制作三阶段 UX Loop，在每个阶段同时配置生成与验证能力，并用 30 天小规模计划建立稳定实践。成熟度应看研究证据是否保留、缺失场景是否被发现、验证是否改变方案，以及返工与遗漏是否下降，而不是工具采用率或生成数量。",
+          "keyPoints": [
+            "设计团队若只学习生成能力，可能以更快速度生产未经用户研究验证的产物",
+            "观察、反思和制作三个阶段都应同时配置生成动作与验证动作",
+            "团队通过 30 天计划优先建立少量可证明的小成果，而不是一次性全面转型",
+            "AI 设计成熟度更适合用证据追溯、验证覆盖、方案改变、遗漏和返工衡量"
+          ],
+          "whyRead": "它把设计团队的 AI 采用从工具培训推进到组织能力设计，适合用于建立生成与验证成对流程、团队指标和渐进式推广方法。"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "intro": "本期从交互设计、产品度量和知识落地三个层面展开：生成式产品需要把空白提示框背后的隐形需求工作转化为可检查的任务状态；AI 功能需要用业务结果、用户价值、质量、速度成本与安全信任五层指标证明价值；知识型 Agent 则要把来源、版本、权限、缺失处理与内容维护纳入产品设计。",
