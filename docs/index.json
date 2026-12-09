@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-09T07:08:59+08:00",
+  "updatedAt": "2026-12-10T07:02:29+08:00",
   "days": [
+    {
+      "date": "2026-12-10",
+      "intro": "本期从产品发现、Agent 能力沉淀和输出体验三个环节讨论 AI 产品的完整价值链：聚合指标需要回到单个使用者的端到端工作流解释；重复有效的方法应封装为可路由、可测试、可维护的 Skill；高速生成的结果则需要按决策结构、证据来源和未确认事项组织，降低人工判断负担。",
+      "path": "archive/2026/12/2026-12-10.json",
+      "revision": "2026-12-10T07:02:29+08:00",
+      "articles": [
+        {
+          "id": "https://engineering.japan-ai.co.jp/en/blog/advent-20261208-beyond-metrics-one-person-workflow",
+          "title": "从指标回到一个人的工作流",
+          "url": "https://engineering.japan-ai.co.jp/en/blog/advent-20261208-beyond-metrics-one-person-workflow",
+          "topic": "AI 产品发现与端到端价值",
+          "source": "JAPAN AI Engineering",
+          "author": "Shumpei Yanagihara",
+          "publishedAt": "2026-12-08",
+          "readingMinutes": 12,
+          "summary": "作者复盘了一次聊天界面改版：团队投入约一个月工程资源改善可读性和易用性，却没有看到目标留存指标的清晰变化。通过让具体使用者共享屏幕并走查任务前后步骤，作者发现真正摩擦发生在能力发现、输入准备和结果落地：使用者不知道已有连接能力，反复导出与上传资料，或在 AI 返回结果后继续手工整理格式。文章提出用聚合数据定位问题人群，再用具体工作流解释原因，并把端到端完成率、人工尾工和重复委托纳入指标。",
+          "keyPoints": [
+            "模型返回答案不等于使用者完成工作，输入准备与输出落地可能仍有大量人工环节",
+            "聚合指标适合定位停滞人群，具体工作流走查用于解释为什么停滞",
+            "通用 AI 产品需要同时解决可委托性发现、信息进入和最终交付物落地",
+            "需求验证应从真实任务的起点走到最终成果，而不是只观察聊天界面"
+          ],
+          "whyRead": "它用一次未带来目标指标变化的真实改版，展示了怎样避免把“难用”过早翻译成界面问题。其数据定位、现场走查和端到端验证方法适合用于 AI 产品发现与留存诊断。"
+        },
+        {
+          "id": "https://www.theagenticcpo.ai/essays/anatomy-of-a-skill-md/",
+          "title": "拆解 SKILL.md：把团队方法变成可调用能力",
+          "url": "https://www.theagenticcpo.ai/essays/anatomy-of-a-skill-md/",
+          "topic": "Agent Skill 与能力治理",
+          "source": "The Agentic CPO",
+          "author": "Jason Palmer",
+          "publishedAt": "2026-12-02",
+          "readingMinutes": 15,
+          "summary": "文章把 Skill 定义为 Agent 可拾取并执行的最小团队工作方法，而非一段更长的提示词。名称和描述承担路由，正文规定输入、步骤、陷阱、输出契约与停止条件，参考资料、模板和脚本按需加载，评测验证是否正确触发、结果是否正确以及重复运行是否一致。作者还强调把语义判断留给模型，把计数和固定校验交给代码；共享 Skill 应拥有单一来源、个人所有者、版本、变更审查与退役机制。",
+          "keyPoints": [
+            "Skill 的描述是路由规则，需要用应触发和近似但不应触发的真实表达测试",
+            "任务主体应包含输入、顺序步骤、真实失败沉淀的陷阱、输出契约和停止条件",
+            "判断可交给模型，计数、格式校验和固定转换应由确定性脚本执行",
+            "共享 Skill 要像代码一样测试、审查、版本化、指定所有者并及时退役"
+          ],
+          "whyRead": "它把 Agent Skill 从文件格式推进到完整的产品对象，覆盖发现、执行、评测、权限和生命周期。适合用于设计可复用的 Agent 能力目录及其治理机制。"
+        },
+        {
+          "id": "https://engineering.japan-ai.co.jp/en/blog/advent-20261209-visualizing-ai-output-cognitive-load",
+          "title": "AI 输出越快，越需要为判断而设计",
+          "url": "https://engineering.japan-ai.co.jp/en/blog/advent-20261209-visualizing-ai-output-cognitive-load",
+          "topic": "AI 输出体验与认知负荷",
+          "source": "JAPAN AI Engineering",
+          "author": "Akito Shoji",
+          "publishedAt": "2026-12-09",
+          "readingMinutes": 15,
+          "summary": "文章认为 AI 输出的主要挑战不只是单份报告过长，而是输出速度和并行数量使人必须持续做更多判断。作者提出按内容形态选择流程图、架构图或图表，并固定“结论—机制—例外与边界—下一次决策所需信息”的顺序；同时把一手验证、其他 Agent 意见、自动检查与未核实推测分开呈现，关键事实附可访问来源。视觉化应使用真实对象名称，并在最终发布载体中检查，而不是把未经核实内容画得更可信。",
+          "keyPoints": [
+            "压缩单份报告不能解决高速并行生成带来的总决策负担",
+            "图形只有在减少结构重建和信息搜索时才优于文字，精确条件与逐步论证仍适合文本",
+            "一手验证、其他 Agent 反馈、程序检查和未核实推测不应混在同一表格或图中",
+            "视觉产物必须服务具体决策、保留证据入口，并在真实屏幕中验证可读性"
+          ],
+          "whyRead": "它把 AI 回答之后的人类判断成本纳入产品设计，提供固定决策结构、证据分层和关键事实核验等可落地方法，适合研究 Agent、分析助手和报告生成产品。"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "intro": "本期从实证研究、产品架构和设计组织三个层面讨论同一个问题：获得 AI 工具或更强模型不会自动带来更好结果。随机实验显示 Coding Agent 增加了项目启动，却未在六个月内增加成稿；多模型编排需要按回合分配模型、推理强度和复核资源；设计团队则应把成熟度建立在证据与验证能力上，而不是生成数量上。",
