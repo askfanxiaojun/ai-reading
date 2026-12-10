@@ -1,8 +1,75 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-10T07:02:29+08:00",
+  "updatedAt": "2026-12-11T07:09:41+08:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "intro": "本期从三个层面审视 Agent 产品的可靠落地：用可审计的评测避免“裁判一致但共同判错”，按工作流证据决定自治升级与回退，并把设计规则写成 Agent 能稳定读取、执行和维护的上下文。",
+      "path": "archive/2026/12/2026-12-11.json",
+      "revision": "2026-12-11T07:09:41+08:00",
+      "articles": [
+        {
+          "id": "https://bitandbeing.com/essays/ai-judges-agreed-were-both-wrong",
+          "title": "AI 裁判意见一致，却一起判错",
+          "originalTitle": "The AI Judges Agreed. They Were Both Wrong.",
+          "url": "https://bitandbeing.com/essays/ai-judges-agreed-were-both-wrong/",
+          "topic": "Agent 评测与 LLM-as-a-Judge",
+          "source": "Bit & Being",
+          "author": "Robert Encarnação",
+          "publishedAt": "2026-12-09",
+          "readingMinutes": 10,
+          "summary": "文章以一支由八个 AI Agent 组成的小型在线业务团队为对象，展示活动量与工作质量之间的断裂：两周内产生 1,009 个完成事项、1,091 次提交和 99,279 条交互记录，但初始评测把正常扩展、等待审批和无关缺陷误判为返工、提前停止与逃逸缺陷。重定义事件并抽样复核后，表观返工率从 41.6% 降至约 1.8%，说明测量定义本身会改变结论。更关键的是，两位 AI 裁判在 20 个双评案例上高度一致，却漏掉全部 5 个预埋失败，因为证据包没有包含任务完成后的回滚与缺陷。作者据此提出可审计的混合评测：确定性代码计算比率和门槛，模型只解释需要语境的个案，同时用已知失败、独立复核、反方角色和可被记录的裁判故障来评估评测者。",
+          "keyPoints": [
+            "高裁判一致率只能说明判断相似，不能证明证据完整或结论有效。",
+            "Agent 评测需要把任务完成后的投诉、回滚、人工修正等纳入结果窗口。",
+            "把确定性计算与模型解释分离，并用已知失败和反方审查检验评测者。",
+            "评测界面应展示样本、证据缺口、裁判差异和无法判断项，而非只给总分。"
+          ],
+          "whyRead": "适合正在设计 Agent 评测、上线门禁、自动审核和质量仪表盘的产品与工程团队。它用具体失败证明，LLM-as-a-Judge 的首要问题不是换更强模型，而是定义正确的事件、准备完整证据并让裁判本身可被审计。"
+        },
+        {
+          "id": "https://theagenticcpo.ai/essays/every-workflow-climbs-its-own-ladder",
+          "title": "每条工作流都攀登自己的阶梯",
+          "originalTitle": "Every workflow climbs its own ladder",
+          "url": "https://theagenticcpo.ai/essays/every-workflow-climbs-its-own-ladder/",
+          "topic": "Agent 产品策略与人机协作成熟度",
+          "source": "The Agentic CPO",
+          "author": "Jason Palmer",
+          "publishedAt": "2026-12-09",
+          "readingMinutes": 17,
+          "summary": "文章把 AI 成熟度的评估单位从公司改为具体工作流，并用 Explore、Assist、Delegate、Supervise、Orchestrate 五级阶梯描述谁做工作、谁检查以及检查粒度。最难的一步是 Delegate 到 Supervise：人从逐项批准转向抽样和异常处理，因此必须先具备持续通过率、结果级可观测性、异常队列、经过测试的停止开关与自动降级规则。作者还强调每条工作流都应有负责人、自治上限和下一等级证据；涉及高风险或不可逆决策的工作流可以永远停在较低等级。采用进展应报告升级后保持时间、回退与业务结果，而不是席位和提示词数量。",
+          "keyPoints": [
+            "一家组织可以同时拥有处于不同自治等级的工作流，不能用一个成熟度标签概括。",
+            "Delegate 到 Supervise 的难点是停止逐项检查，需要可观测性、异常队列、抽样和停止开关。",
+            "升级必须由预先写下的证据触发，指标恶化时工作流应自动降级。",
+            "每条工作流应设置自治上限；模型变强不自动扩大授权边界。",
+            "采用指标应从登录和席位转向等级保持、回退、业务结果与监督成本。"
+          ],
+          "whyRead": "这是一套可直接用于 Agent 路线图、试点复盘和上线门禁的治理框架。它帮助产品经理把“我们是否准备好自治”拆成当前等级、升级证据、风险上限和回退条件，避免把购买平台或关闭确认框误当成成熟度提升。"
+        },
+        {
+          "id": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
+          "title": "如何让设计系统文档为 AI 做好准备",
+          "originalTitle": "How To Make Your Design System Documentation AI-Ready",
+          "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "topic": "AI 应用设计与机器可读文档",
+          "source": "Smashing Magazine",
+          "author": "Luke Murphy",
+          "publishedAt": "2026-12-08",
+          "readingMinutes": 11,
+          "summary": "文章基于约 1,000 次 Agent 运行，检验 AI 对数百个设计系统公开文档的读取表现。主要失败并非缺少 MCP 或新的上下文管道，而是文档没有明确写出组件属性、键盘行为、规则强度和禁止组合。测试把失败分为知识缺口、重复运行答案不一致的歧义，以及无法指向来源的幻觉风险；在试点中，四个成熟系统有三个无法完整回答属性问题，长回答多次运行的词语重合度仅 28%—61%。作者建议先补齐答案，再重构格式：把 API 作为文本数据、区分 must 与 should、列出负面规则和精确键盘行为，并在设计与代码冲突时让自动化停止和报告漂移。",
+          "keyPoints": [
+            "上下文管道能传输文档，但不能补出从未写下的产品规则。",
+            "组件属性、默认值、token 和键盘行为应以可复制文本或结构化数据呈现。",
+            "必须明确规则强度和禁止组合，避免 Agent 从模糊语气中猜测。",
+            "同一问题要重复测试，稳定性应成为文档可用性的指标。",
+            "设计、代码与文档冲突时应阻断生成并暴露漂移，而不是自动选择一边。"
+          ],
+          "whyRead": "文章把“AI-ready 文档”落到可操作的页面检查和维护机制，适用于设计系统、工具说明、知识库与 Agent 技能文档。它提醒 AI 应用设计者，可靠上下文首先是内容设计问题，其次才是基础设施问题。"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "intro": "本期从产品发现、Agent 能力沉淀和输出体验三个环节讨论 AI 产品的完整价值链：聚合指标需要回到单个使用者的端到端工作流解释；重复有效的方法应封装为可路由、可测试、可维护的 Skill；高速生成的结果则需要按决策结构、证据来源和未确认事项组织，降低人工判断负担。",
