@@ -1,8 +1,76 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-11T07:09:41+08:00",
+  "updatedAt": "2026-12-12T07:01:25+08:00",
   "days": [
+    {
+      "date": "2026-12-12",
+      "intro": "本期从责任分配、运行可靠性和知识复利三个层面讨论 Agent 产品：自动化首先要回答失败成本由谁承担；实时与长任务需要独立的生命周期、排空和恢复机制；一次性项目经验则要经过来源记录、反复验证和反馈回写，才能升级为可靠的 Playbook 与 Agent Skill。",
+      "path": "archive/2026/12/2026-12-12.json",
+      "revision": "2026-12-12T07:01:25+08:00",
+      "articles": [
+        {
+          "id": "https://uxmag.com/articles/product-design-and-the-art-of-negotiation",
+          "title": "产品设计与协商的艺术",
+          "originalTitle": "Product Design and the Art of Negotiation",
+          "url": "https://uxmag.com/articles/product-design-and-the-art-of-negotiation",
+          "topic": "产品策略、Agent 自治与责任分配",
+          "source": "UX Magazine",
+          "author": "Pavel Bukengolts",
+          "publishedAt": "2026-12-10",
+          "readingMinutes": 13,
+          "summary": "文章认为产品设计很少真正消除摩擦，更多是在用户、业务、客服、运营和工程之间重新分配成本。Agent 起草邮件与自动发送邮件可以使用相同模型，却因执行权限不同而产生完全不同的责任：前者的错误可在发送前修正，后者可能造成关系修复、投诉和信任损失。作者据此提出有界自治：低影响、可逆且有明显撤销入口的动作可以自动执行；高影响动作需要预览、审批、干预和恢复。产品评审还应明确各方真实需求、不可交换的底线、成功指标旁的损害护栏，以及方案完全按设计运行时最终由谁承担代价。",
+          "keyPoints": [
+            "产品摩擦通常不会消失，而是被转移给用户、业务、客服、运营或工程。",
+            "相同模型在起草与自动执行场景中的产品责任不同，自治边界应由影响和可逆性决定。",
+            "合理交易必须让参与者看懂付出与回报，隐藏代价属于操纵而非协商。",
+            "成功指标需要撤销、申诉、修复时间和信任等损害护栏。",
+            "安全、同意和可访问性等底线需要正式治理和升级渠道。"
+          ],
+          "whyRead": "适合需要决定 Agent 哪些动作可以静默执行、哪些必须确认的产品团队。文章提供了比“减少步骤”更成熟的评审视角：先绘制失败成本与责任分配，再设计自治、恢复和治理机制。"
+        },
+        {
+          "id": "https://engineering.japan-ai.co.jp/en/blog/advent-20261211-livekit-cloud-run-worker-lifespan",
+          "title": "给语音 AI Worker 一个寿命：让部署不再切断通话",
+          "originalTitle": "Giving Voice AI Workers a Lifespan: Running LiveKit Agents on Cloud Run So Deploys Never Cut a Call",
+          "url": "https://engineering.japan-ai.co.jp/en/blog/advent-20261211-livekit-cloud-run-worker-lifespan",
+          "topic": "实时 Agent 架构、可靠性与体验",
+          "source": "JAPAN AI Engineering",
+          "author": "Raghavendran Chandran",
+          "publishedAt": "2026-12-11",
+          "readingMinutes": 14,
+          "summary": "文章研究如何在 Cloud Run 的十秒关闭窗口下运行可能持续半小时以上的实时语音 Agent。单通话单 Job 的初版出现冷启动慢、通话被路由到错误实例和错误名称静默成功等问题。改进方案使用固定寿命的 Worker 池：Worker 到期后停止接单、等待现有通话完成再退出，独立扩缩器维持空闲容量。预发布测试中，Worker 到期后继续等待约 446 秒或 342 秒完成通话而没有切断；承载四场通话的实例被强制终止后，备用 Worker 在 1—7 秒内接管。真实云环境还显示八场并发令 2 vCPU 实例达到约 95% CPU 中位数，本地资源数据不能直接用于生产配置。",
+          "keyPoints": [
+            "十秒实例关闭窗口在实时语音场景会直接表现为用户通话中断。",
+            "固定寿命 Worker 池通过主动退休与排空避免平台在活跃通话中强制终止。",
+            "请求成功、Agent 加入和 Agent 真正开始工作是三个不同健康状态。",
+            "突发流量的体验主要受冷启动和预留容量影响，扩缩算法不能消除镜像启动时间。",
+            "需要在真实平台注入部署、崩溃、错误路由和资源饱和，验证恢复体验。"
+          ],
+          "whyRead": "文章把长任务 Agent 的基础设施问题翻译成连续任务体验，并公开失败尝试、连接时间、并发 CPU 与故障接管数据。适合语音、会议、浏览器操作和其他有状态长任务 Agent 的产品与工程团队。"
+        },
+        {
+          "id": "https://posthog.com/blog/what-fde-teams-get-wrong",
+          "title": "多数前线工程团队做错了什么：如何让知识持续复利",
+          "originalTitle": "What most FDE teams get wrong (and how we're fixing it)",
+          "url": "https://posthog.com/blog/what-fde-teams-get-wrong",
+          "topic": "Agent 知识管理、组织学习与 Skill 产品化",
+          "source": "PostHog",
+          "author": "Jon Su",
+          "publishedAt": "2026-12-10",
+          "readingMinutes": null,
+          "summary": "文章针对项目每次从零开始、知识散落在文档与个人经验中的问题，介绍一个由结构化 Markdown 组成、同时供人与 Agent 读写的共享知识库。知识沿五级阶梯成熟：具体问题先变成参考，重复使用后提炼为经验，多条经验形成团队 Playbook，Playbook 在多个项目验证后才升级为 Agent Skill。一次数据审计从零构建并封装为 Skill 后，第二次用于 12 个项目的速度约为第一次的三倍，还发现五个新边缘情况并回写 Skill。团队还把固定状态问题改为确定性查询，并要求每次交付列出 Skill、文档和产品缺口。",
+          "keyPoints": [
+            "具体案例、通用参考、经验、Playbook 和 Agent Skill 应具有不同成熟度与可信度。",
+            "一次性经验不应立即固化成全局规则，需要跨项目复用和验证。",
+            "固定状态问题优先使用确定性查询，可减少答案差异和模型成本。",
+            "每次交付都应输出知识、工具和产品缺口，并形成后续修复。",
+            "共享知识需要来源、适用范围、权限、版本、晋升与退役治理。"
+          ],
+          "whyRead": "很多 Agent 知识系统停留在把资料放进向量库，这篇文章提供了一条从项目事实到可靠行动能力的生产线。对需要建设组织记忆、知识型 Agent 或共享 Skill 目录的团队具有直接方法价值。"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "intro": "本期从三个层面审视 Agent 产品的可靠落地：用可审计的评测避免“裁判一致但共同判错”，按工作流证据决定自治升级与回退，并把设计规则写成 Agent 能稳定读取、执行和维护的上下文。",
