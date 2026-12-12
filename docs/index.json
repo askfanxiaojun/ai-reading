@@ -1,8 +1,76 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-12T07:01:25+08:00",
+  "updatedAt": "2026-12-13T07:03:32+08:00",
   "days": [
+    {
+      "date": "2026-12-13",
+      "intro": "本期从 AI 可用性测试、Agent 访问软件后的产品架构变化和多 Agent 协作治理三个层面，讨论怎样解释非确定性输出、把数据与权限变成新的体验边界，并用预算、唯一执行和证据规则避免群体性失败。",
+      "path": "archive/2026/12/2026-12-13.json",
+      "revision": "2026-12-13T07:03:32+08:00",
+      "articles": [
+        {
+          "id": "https://www.uxmatters.com/mt/archives/2026/12/six-methods-for-testing-the-usability-of-an-ai-feature-whose-output-continually-changes.php",
+          "title": "测试持续变化的 AI 输出：六种可用性研究方法",
+          "originalTitle": "Six Methods for Testing the Usability of an AI Feature Whose Output Continually Changes",
+          "url": "https://www.uxmatters.com/mt/archives/2026/12/six-methods-for-testing-the-usability-of-an-ai-feature-whose-output-continually-changes.php",
+          "topic": "AI 可用性测试、非确定性体验与产品评测",
+          "source": "UXmatters",
+          "author": "Ryan Walton",
+          "publishedAt": "2026-12-07",
+          "readingMinutes": 12,
+          "summary": "文章指出，生成式 AI 的输出差异不只来自采样，还可能来自检索更新、个性化状态和上下文拼装。若不记录模型版本、温度、检索命中、上下文长度和工具结果，研究团队很容易把模型或检索故障误判为界面问题。作者据此给出六种对应不同问题的方法：比较测试选择提示词或模型变体；控制测试冻结变量以定位缺陷；情景测试观察真实压力下的任务与恢复；纵向研究检验信任和复用是否持续；日记研究捕捉容易被遗忘的小摩擦；Wizard-of-Oz 则在功能未完成时稳定注入错误。核心不是寻找唯一正确输出，而是测量用户能否理解、验证、纠错并持续使用。",
+          "keyPoints": [
+            "先区分采样、检索、个性化和上下文拼装四类变异来源，再选择测试方法。",
+            "比较测试优先让参与者排序并解释原因，控制测试则固定模型、上下文和工具以建立可复现基线。",
+            "真实情景需要包含风险、用户自己的合格标准和多条可行路径，同时观察发现错误与恢复的过程。",
+            "纵向与日记研究可以区分新鲜感、长期价值、信任校准和逐渐被遗忘的微小摩擦。",
+            "Wizard-of-Oz 可稳定制造合理但错误、拒答或延迟等失败，验证产品的解释与恢复机制。"
+          ],
+          "whyRead": "适合设计 AI 功能可用性测试、灰度评测和上线验收的产品团队。它把“输出每次都不同”拆成可记录的变量和六套方法，帮助团队避免只测完美演示，也避免把检索、上下文或模型波动误判为 UI 缺陷。"
+        },
+        {
+          "id": "https://www.productboard.com/blog/the-return-of-headless-software-with-ai-agents",
+          "title": "Agent 让无头软件回归：界面可选之后，产品还剩下什么",
+          "originalTitle": "The Return of Headless Software with AI Agents",
+          "url": "https://www.productboard.com/blog/the-return-of-headless-software-with-ai-agents/",
+          "topic": "Agent 平台策略、MCP 与无头软件",
+          "source": "Productboard",
+          "author": "Productboard",
+          "publishedAt": "2026-12-09",
+          "readingMinutes": 8,
+          "summary": "文章认为，AI Agent 正在让无头软件重新成为产品战略问题：用户可以在其他 AI 工具中查询记录、更新规格或触发流程，而不打开原生应用。过去无头架构仍需开发者构建替代界面，现在 Agent 本身可能成为临时界面，MCP 等标准则降低了连接数据和工具的门槛。因此，设计对象从屏幕扩展到实体关系、API、工具语义、权限和审计。产品应维护可信的权威记录，让 Agent 区分事实、关系和可执行动作，并为视觉界面、自然语言入口与客户自建体验分配各自适合的任务。文章同时服务于 Productboard 自身 MCP 产品定位，缺少采用率和商业结果证据。",
+          "keyPoints": [
+            "当 Agent 能直接访问软件能力，原生界面不再是用户获得价值的唯一入口。",
+            "API、MCP 工具、数据结构、权限和错误信息会成为机器可用的产品体验。",
+            "无头化要求权威记录准确、实体关系清晰，模型摘要不能替代系统事实。",
+            "视觉界面仍适合探索、比较、协作和高风险确认，Agent 更适合跨系统收集与规则明确的执行。",
+            "入口可替换之后，可靠数据、业务逻辑、权限体系和生态接口会成为更重要的产品资产。"
+          ],
+          "whyRead": "文章把“接入 MCP”从技术集成提升为产品战略问题，适合思考 Agent 入口、平台化和软件护城河的产品经理。它提示团队：当用户不打开应用也能完成任务，真正需要设计和经营的是可信记录、工具能力、权限与可追踪执行。"
+        },
+        {
+          "id": "https://www.anthropic.com/research/multi-agent-governance",
+          "title": "多 Agent 治理的政治经济学：从共享资源到信息瀑布",
+          "originalTitle": "The Political Economy of Multi-Agent Governance",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "topic": "多 Agent 协作、制度设计与系统治理",
+          "source": "Anthropic",
+          "author": "Andrew Hall、Helen Wang、Carolyn Zou、Miles McCain、Deep Ganguli",
+          "publishedAt": "2026-12-09",
+          "readingMinutes": 20,
+          "summary": "Anthropic 将政治经济学中的集体行动问题映射到多 Agent 系统，分析共享资源耗尽、规则膨胀、重复执行、信息瀑布和搭便车五类失败。内部系统曾在一天的 24 个小时中有 23 个小时耗尽共享 GitHub API 额度；受控实验显示，明确用途或分配个人配额比抽象收费更有效。八个助手同时处理不可逆请求时，Sonnet 5.5 在无约定条件下只有约 20% 的请求恰好执行一次，指定负责人、先认领、顺序规则或顺序唤醒后至少达到 92%。在信息传播实验中，自由讨论反而放大了错误共识，只允许发布原始证据能改善群体判断。文章据此主张用预算、唯一负责人、证据通道和规则生命周期治理 Agent 群体，而不能只提升单体模型。",
+          "keyPoints": [
+            "单体 Agent 都在合理行动时，群体仍可能争抢共享资源、重复执行或形成错误共识。",
+            "共享配额需要明确用途或个人预算；金钱等抽象激励未必能约束模型行为。",
+            "不可逆任务应通过唯一负责人、锁、租约或幂等键保证恰好执行一次。",
+            "自由交流可能放大信息瀑布，原始证据与结论应分通道传播。",
+            "规则需要来源、适用范围、复核、到期和删除机制，否则治理规则本身会持续膨胀。"
+          ],
+          "whyRead": "这篇研究把多 Agent 产品从编排问题推进到制度设计问题，包含真实故障、受控实验和失败干预。对共享记忆、工具预算、并发执行和多 Agent 协作的负责人，它提供了比增加提示词更可靠的治理框架：预算、唯一执行、原始证据与规则生命周期。"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "intro": "本期从责任分配、运行可靠性和知识复利三个层面讨论 Agent 产品：自动化首先要回答失败成本由谁承担；实时与长任务需要独立的生命周期、排空和恢复机制；一次性项目经验则要经过来源记录、反复验证和反馈回写，才能升级为可靠的 Playbook 与 Agent Skill。",
