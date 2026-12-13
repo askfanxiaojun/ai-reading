@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-13T07:03:32+08:00",
+  "updatedAt": "2026-12-14T07:02:08+08:00",
   "days": [
+    {
+      "date": "2026-12-14",
+      "intro": "本期从三个互补层次理解 Agent 产品走向生产：体验层设计权限、边界与可撤回性；运行层把隔离、凭证、网络和验收变成可执行约束；治理层按结果明确负责人、决策权和停止机制。",
+      "path": "archive/2026/12/2026-12-14.json",
+      "revision": "2026-12-14T07:02:08+08:00",
+      "articles": [
+        {
+          "id": "https://uxmag.com/articles/the-machine-we-chose-to-build",
+          "title": "我们选择建造的机器",
+          "originalTitle": "The Machine We Chose to Build",
+          "url": "https://uxmag.com/articles/the-machine-we-chose-to-build",
+          "topic": "Agent 体验与可控性",
+          "source": "UX Magazine",
+          "author": "Tushar Deshmukh",
+          "publishedAt": "2026-12-08",
+          "readingMinutes": 7,
+          "summary": "当软件从等待点击转向自主规划和行动，UX 的设计对象便从界面扩展到系统可以做什么、何时必须询问、如何解释行为，以及用户能否暂停、纠正和撤回。文章以自我效能感和校准信任为核心，主张把行动权限、行为可见性和干预路径同时纳入体验设计。它也提醒，国家级投入、行业统计与案例只能提供方向，具体产品仍需定义风险等级、解释深度和真实可恢复的撤销机制。",
+          "keyPoints": [
+            "Agent UX 的核心不只是对话界面，而是行动权限、行为可见性和用户接管能力。",
+            "体验目标应从最大化自动化转向校准信任，让用户准确理解系统能力与自身控制范围。",
+            "失败路径需要与成功路径同等精细的暂停、撤销、申诉和恢复设计。"
+          ],
+          "whyRead": "这篇短文能帮助 AI 产品团队把体验评审从界面易用性提升到行为边界与可治理性，适合用于主动式助手、跨工具 Agent 和任何能替用户执行任务的产品。"
+        },
+        {
+          "id": "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+          "title": "用 AX 一次声明 Agent 工作负载，从笔记本运行到 Kubernetes",
+          "originalTitle": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+          "url": "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+          "topic": "Agent 运行时与生产化",
+          "source": "Google Developers Blog",
+          "author": "Ivan Nardini、Drake Williams",
+          "publishedAt": "2026-12-10",
+          "readingMinutes": 13,
+          "summary": "文章把 Agent 生产化拆成四类基础设施：隔离沙箱、预置工作环境、网络与凭证控制、任务生命周期。AX 用 Workspace、Gateway 和 Task 三类声明把这些边界编码进运行时，使同一任务可从本地 Kubernetes 迁移到 GKE。示例显示真实密钥由沙箱外的出口代理注入，未授权域名被阻断，任务副本彼此隔离，最终结果由测试而非模型自述决定。文章同时明确其 v0.4 预览阶段、恢复幂等性和 Kubernetes 运维成本等边界。",
+          "keyPoints": [
+            "Agent 的能力边界应由运行时权限和网络策略执行，而不是只写在提示词中。",
+            "真实凭证留在沙箱之外，按目标域名和工具授予最小权限，并可单独撤销与计量。",
+            "任务成功应由外部测试、状态或人工签核验证，本地与生产环境最好复用同一声明。"
+          ],
+          "whyRead": "它提供了少见的端到端 Agent 运行时案例，可帮助产品和工程团队检查环境可重现性、密钥隔离、权限执行、结果验收和试点转生产的真实缺口。"
+        },
+        {
+          "id": "https://www.theagenticcpo.ai/essays/chief-ai-officer-or-cpo/",
+          "title": "首席 AI 官还是首席产品官？按结果划分职责",
+          "originalTitle": "Chief AI Officer or CPO? Split it by the outcome",
+          "url": "https://www.theagenticcpo.ai/essays/chief-ai-officer-or-cpo/",
+          "topic": "AI 产品战略与治理",
+          "source": "The Agentic CPO",
+          "author": "Jason Palmer",
+          "publishedAt": "2026-12-09",
+          "readingMinutes": 14,
+          "summary": "文章主张按结果而非技术头衔划分 AI 责任：公司级 AI 负责人关注治理、投资组合、平台、数据、安全、采用和企业回报；产品负责人拥有客户结果、Agent 自主边界、定价与上线效果；技术负责人负责安全、稳定和成本。真正的治理基础是一个结果一个负责人、一份统一计划和一页书面决策权，明确谁出资、批准、暂停和停止。是否新增职位，应由跨业务复杂度、风险集中度和决策空白决定，而不是跟随头衔潮流。",
+          "keyPoints": [
+            "组织首先要覆盖战略、运营、用例组合、治理、平台、安全、采用和衡量八类责任。",
+            "治理应成为风险分级、预批准模式和平台控制组成的产品层，而非发布末端的会议门。",
+            "共享指标应连接客户结果与结果成本，调用量、席位数和 Agent 数只能说明活动。"
+          ],
+          "whyRead": "文章把抽象治理转成责任表、资产清单、决策权和停止条件，适合检查 AI 试点规模化时是否真正有人对客户结果、权限和退出负责。"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "intro": "本期从 AI 可用性测试、Agent 访问软件后的产品架构变化和多 Agent 协作治理三个层面，讨论怎样解释非确定性输出、把数据与权限变成新的体验边界，并用预算、唯一执行和证据规则避免群体性失败。",
