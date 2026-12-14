@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-14T07:02:08+08:00",
+  "updatedAt": "2026-12-15T07:09:35.429+08:00",
   "days": [
+    {
+      "date": "2026-12-15",
+      "intro": "本期从三个互补层次观察 Agent 产品：推荐入口改变信息与商业激励，实时音视频交互要求新的时序和状态架构，团队则需要从任务选择到质量验证的完整 AI 工作方法。三篇共同说明，可靠性存在于模型之外的证据、执行和责任系统中。",
+      "path": "archive/2026/12/2026-12-15.json",
+      "revision": "2026-12-15T07:09:35.429+08:00",
+      "articles": [
+        {
+          "id": "time-ai-shopping-trust-2026-12-14",
+          "title": "可以信任 AI 帮忙购物吗？",
+          "originalTitle": "Can You Trust AI for Your Holiday Shopping?",
+          "url": "https://time.com/article/2026/12/14/ai-shopping-holidays-2026/",
+          "topic": "Agent 商业生态与推荐信任",
+          "source": "TIME",
+          "author": "Andrew R. Chow",
+          "publishedAt": "2026-12-14",
+          "readingMinutes": 8,
+          "summary": "对话式推荐压缩了用户核验信息的路径，放大进入推荐名单者的优势，也让品牌自有榜单、低质量生成式引擎优化内容和商业利益关系更难被察觉。文章结合 Adobe、Shopify、Ahrefs 的公开数据与一个枫糖浆品牌案例，说明 AI 购物入口增长很快但尚未取代传统搜索。对产品而言，可靠推荐需要区分第一方事实、独立测评和用户评价，披露商业关系，并用购买后满意度、退货和改选衡量推荐质量。",
+          "keyPoints": [
+            "对话式推荐把检索、比较和排序隐藏在流畅结论之后，降低核验摩擦的同时也提高了操纵风险。",
+            "来源身份、证据独立性和商业利益应成为推荐排序与解释的一部分。",
+            "结构化商品事实有真实价值，但品牌自有评价不能伪装成第三方共识。"
+          ],
+          "whyRead": "适合 AI 产品经理重新审视购物、旅行、本地服务等推荐型 Agent：真正的产品壁垒不只是生成更顺滑的答案，而是建立来源追溯、利益披露和购买后结果反馈，让用户知道为什么推荐、证据来自哪里，以及推荐是否经得起真实使用。"
+        },
+        {
+          "id": "google-live-multimodal-agent-architecture-2026-12-11",
+          "title": "面向生产环境的实时多模态 Agent 参考架构",
+          "originalTitle": "Build production-grade voice and video agents with Gemini with this reference architecture",
+          "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents",
+          "topic": "实时多模态 Agent 架构",
+          "source": "Google Cloud Blog",
+          "author": "Kartik Chaudhary",
+          "publishedAt": "2026-12-11",
+          "readingMinutes": 8,
+          "summary": "实时音视频数据以约 20–40 毫秒的节奏连续到达，而工具调用、数据库和安全检查可能耗时数秒。文章提出把实时媒体网关、带状态的会话编排器和异步遥测拆成三条路径，并通过非阻塞工具调用、会话状态压缩、短期令牌和时间对齐的多模态评测维持体验。核心启发是：实时 Agent 的难点不只是模型推理，而是打断、延迟、状态、隐私和外部副作用之间的协调。",
+          "keyPoints": [
+            "实时媒体、慢速工具调用和异步评测应走不同路径，避免后台任务阻塞对话。",
+            "打断需要协调播放、生成、工具、子 Agent 和外部副作用，不是一个简单的停止按钮。",
+            "纯文本日志不足以解释多模态失败，评测必须对齐音频、视频、工具事件和时间线。"
+          ],
+          "whyRead": "适合正在评估语音、视频、可穿戴设备或通用智能设备 Agent 的产品与技术团队。文章把用户感知到的延迟、打断和连续性问题映射到系统组件，有助于在原型阶段就定义状态机、权限、降级策略和可观测性，而不是上线后再被动补救。"
+        },
+        {
+          "id": "nng-ai-ux-six-proficiencies-2026-12-11",
+          "title": "AI × UX 入门：六项核心能力",
+          "originalTitle": "AI for UX: Getting Started with 6 Core Proficiencies",
+          "url": "https://www.nngroup.com/articles/ai-ux-getting-started/",
+          "topic": "AI 工作流与 Agent 委托",
+          "source": "Nielsen Norman Group",
+          "author": "Tanner Kohler",
+          "publishedAt": "2026-12-11",
+          "readingMinutes": 11,
+          "summary": "高频使用 AI 不等于真正掌握 AI。文章给出六步能力路径：识别合适任务、选择工具、提供上下文、向 Agent 委托、配置 Agent，以及检查结果。作者用频率与精度矩阵筛选任务，强调把即时提示、长期背景和任务材料分层管理，用可复用 Skill 固化流程，并通过最小权限和自动检查降低委托风险。最终指标不是单次生成速度，而是获得合格结果的总成本。",
+          "keyPoints": [
+            "从真实任务而不是工具出发，用频率、精度、风险和可逆性筛选自动化机会。",
+            "即时提示与长期、任务上下文应分开管理；更多上下文不一定带来更好结果。",
+            "委托最终状态不等于完全自治，只有在质量标准和检查机制稳定后才能逐步降低人工复核。"
+          ],
+          "whyRead": "适合 AI 产品、设计和研究团队把零散的工具使用转化为可复用工作能力。它提供了一套容易落地的训练顺序，也提醒团队把上下文、权限和验收标准当作产品设计对象，从而降低返工和人工复核成本。"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "intro": "本期从三个互补层次理解 Agent 产品走向生产：体验层设计权限、边界与可撤回性；运行层把隔离、凭证、网络和验收变成可执行约束；治理层按结果明确负责人、决策权和停止机制。",
