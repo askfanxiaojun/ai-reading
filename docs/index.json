@@ -1,8 +1,73 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-15T07:09:35.429+08:00",
+  "updatedAt": "2026-12-16T07:01:32.890+08:00",
   "days": [
+    {
+      "date": "2026-12-16",
+      "intro": "本期从三个互补层次观察 Agent 规模化：多 Agent 团队的并行收益取决于任务可分解性；长任务的状态保存必须配合来源核验；企业落地则需要围绕业务结果明确上下文、责任边界和每任务成本。",
+      "path": "archive/2026/12/2026-12-16.json",
+      "revision": "2026-12-16T07:01:32.890+08:00",
+      "articles": [
+        {
+          "id": "anthropic-scaling-agents-2026-12-15",
+          "title": "扩展 Agent 团队的真实证据",
+          "originalTitle": "Evidence from scaling agents at Anthropic",
+          "url": "https://www.anthropic.com/institute/scaling-agents",
+          "topic": "多 Agent 扩展与组织生产力",
+          "source": "The Anthropic Institute",
+          "author": "Zhengdong Wang、Marina Favaro、Jack Clark",
+          "publishedAt": "2026-12-15",
+          "readingMinutes": 18,
+          "summary": "Anthropic 结合内部使用数据和受控实验研究增加 Agent 数量的收益。报告显示，多 Agent 团队的主要价值通常是更快到达结果，而不是按人数线性提高最终质量；14 项内部测试的团队扩展因子在 0.38—0.91 之间。大团队在初始化阶段优势有限，进入可并行探索后才可能以略高计算成本显著缩短时间。同时，重复工作、权限风暴、共享资源和监督过载会随规模放大，因此产品需要任务分解、共享队列、预算、幂等控制和基于证据的异常监督。",
+          "keyPoints": [
+            "增加 Agent 是否有效主要取决于任务能否拆成相互独立、可统一验收的子问题。",
+            "应同时衡量到达目标的时间、计算成本和最终质量，不能用 Agent 数量、消息量或代码量代替生产力。",
+            "启动期与并行探索期具有不同扩展规律，调度策略应随任务阶段动态改变。",
+            "规模化监督应从逐条阅读转向身份、权限、证据、异常队列和关键决策。"
+          ],
+          "whyRead": "这篇报告少见地把真实组织数据、受控实验、成本曲线和失败案例放在一起，能帮助 AI 产品经理把“多 Agent 是否更强”转化为可测试的调度问题，并识别并行收益、计算预算与监督负担之间的真实权衡。"
+        },
+        {
+          "id": "remembering-is-not-being-right-2612-11030",
+          "title": "记住不等于正确",
+          "originalTitle": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+          "url": "https://arxiv.org/abs/2612.11030",
+          "topic": "长任务 Agent 的状态正确性与记忆评测",
+          "source": "arXiv",
+          "author": "Haoyu Wang、Zhiyu Yang、Zhen Wang、Hanqing Wang、Kaichen Huang、Shuo Wang、Bo An",
+          "publishedAt": "2026-12-07",
+          "readingMinutes": 20,
+          "summary": "论文构建 14 天供应商入驻测试环境，把长任务的状态问题拆成是否保留待办、是否正确携带历史字段、是否选择正确动作和是否正确执行四个环节。四个模型与四个 Harness 的 48 次运行覆盖 22,448 个必需动作，同一弱模型在单规则测试中能完成 120 条规则中的 119 条，长运行准确率却降至约 30%—51%。上下文压缩能修复遗忘型失败，却不能纠正错误记录；被悄悄修改的 Agent 自有记录在 77% 的相关案例中影响下一步行动，说明保存状态必须配合来源追溯、重新核验和事件重建。",
+          "keyPoints": [
+            "记忆存在与记忆正确是两个独立问题，成功召回并不能证明状态可信。",
+            "Keep、Carry、Decide、Emit 四环节可分别定位遗忘、状态漂移、决策和执行错误。",
+            "可靠性属于模型、Harness 与任务的组合，同一模型在不同运行环境中的结果可能显著不同。",
+            "关键动作前应从权威来源重新核验，而不是把 Agent 自写文件当作最终事实。"
+          ],
+          "whyRead": "这篇论文把 Agent 记忆讨论从“怎样保存更多”推进到“怎样证明保存的状态仍然正确”。固定事件流、逐动作评分和状态重建方法对长期任务、跨会话工作流和企业流程 Agent 都具有直接的评测与架构参考价值。"
+        },
+        {
+          "id": "thoughtworks-beyond-copilots-enterprise-agents-2026-12-11",
+          "title": "从 Copilot 到企业 Agent",
+          "originalTitle": "Beyond copilots: what it takes to run agents across the enterprise",
+          "url": "https://www.thoughtworks.com/en-in/insights/articles/beyond-copilots-what-it-takes-to-run-agents-across-the-enterprise",
+          "topic": "企业 Agent 产品策略与组合治理",
+          "source": "Thoughtworks",
+          "author": "Mike Sutcliff",
+          "publishedAt": "2026-12-11",
+          "readingMinutes": 8,
+          "summary": "文章将企业 Agent 落地归纳为六个问题：围绕业务结果设计、决定不做什么、建立受控上下文层、提前设计失败、从试点转向产品组合，以及按每个合格任务的总成本而非 Token 单价衡量。它区分规则明确的合规执行与答案开放的编排优化，主张根据错误代价安排人工介入，并把身份、权限、历史决定、可信上下文、接口漂移、循环调用和责任人纳入运行系统。文章来自咨询公司并涉及自有平台，适合作为决策清单而非独立行业基准。",
+          "keyPoints": [
+            "自动化边界应由业务结果和失败代价决定，而不是给所有场景套用统一准确率。",
+            "上下文层应同时管理身份、权限、权威记录、历史决定和可信边界。",
+            "模型选择要比较完成合格任务的总成本，纳入重试、工具、人工复核、返工和恢复。",
+            "每个 Agent 上线前都应有明确的业务负责人、停止条件和错误承担机制。"
+          ],
+          "whyRead": "这篇文章把企业 Agent 从技术演示拉回产品经营，提供了一套从试点走向组合管理的简洁框架。对需要规划多个 Agent 工作流的产品团队，它能帮助统一讨论业务结果、上下文治理、持续评测、成本和责任。"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "intro": "本期从三个互补层次观察 Agent 产品：推荐入口改变信息与商业激励，实时音视频交互要求新的时序和状态架构，团队则需要从任务选择到质量验证的完整 AI 工作方法。三篇共同说明，可靠性存在于模型之外的证据、执行和责任系统中。",
