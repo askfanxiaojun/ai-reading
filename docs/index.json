@@ -1,8 +1,73 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-16T07:01:32.890+08:00",
+  "updatedAt": "2026-12-17T07:08:31.675+08:00",
   "days": [
+    {
+      "date": "2026-12-17",
+      "intro": "本期从三个互补层次观察 AI 产品：企业 Agent 采用差距反映工作流重构，AI 产品发现需要让证据门槛跟上生成速度，个人 Agent 则必须把保密、忠诚、偏好和行动授权分开设计。",
+      "path": "archive/2026/12/2026-12-17.json",
+      "revision": "2026-12-17T07:08:31.675+08:00",
+      "articles": [
+        {
+          "id": "openai-enterprise-ai-gap-2026-12-15",
+          "title": "AI 使用正在加速，企业之间的差距也在扩大",
+          "originalTitle": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/",
+          "topic": "企业 Agent 产品策略与采用度量",
+          "source": "OpenAI Economic Research",
+          "author": "OpenAI",
+          "publishedAt": "2026-12-15",
+          "readingMinutes": 8,
+          "summary": "OpenAI 用企业产品的匿名汇总使用数据比较典型企业与使用强度最高的前 10% 企业：按每位活跃用户的输出 Token 计算，差距从 2026 年 5 月的 4.9 倍扩大到 11 月的 8.1 倍；Agent 型产品的企业输出 Token 占比在六个月内由 38% 升至 76%。文章认为，领先企业的区别不只是更频繁聊天，而是把 Agent 接入浏览器、业务系统、可复用技能和持续任务。由于输出 Token 只是使用深度的代理指标，客户案例也主要由供应商或企业披露，这些数据应被视为采用趋势，而非业务价值的直接证明。",
+          "keyPoints": [
+            "领先企业正在把 AI 从问答扩展到工具连接、受限执行和持续责任。",
+            "输出 Token 能反映使用强度，却不能替代任务质量、成本、风险和业务结果。",
+            "Agent 的采用应按问答、协作、执行、持续责任逐级配置身份、权限、证据、审计和人工接管。",
+            "更可靠的经营指标是每个合格结果的总成本，而不是 Agent 数量或 Token 规模。"
+          ],
+          "whyRead": "文章提供了一张罕见的企业 Agent 采用快照，并把工具使用、持续 Agent 和工作流重构放在同一框架中。对 AI 产品经理而言，它适合用于讨论为什么同样购买模型，不同组织仍会形成显著采用差距；同时也提醒团队不要把供应商口径的使用量直接当作价值。"
+        },
+        {
+          "id": "intelligent-commit-ai-product-discovery-2026-12-11",
+          "title": "AI 如何进入产品发现与设计",
+          "originalTitle": "AI in product discovery and design",
+          "url": "https://theintelligentcommit.com/sdlc/product-discovery/",
+          "topic": "AI 产品发现、原型与 Eval",
+          "source": "The Intelligent Commit",
+          "author": "David Sugden",
+          "publishedAt": "2026-12-11",
+          "readingMinutes": 19,
+          "summary": "文章把 AI 放进提出方向、研究、设计、原型、评估、决策和上线迭代的完整产品循环。它指出，AI 让访谈转录、研究摘要、创意与原型变得便宜，但验证材料是否正确并没有同步变便宜。作者区分研究助理、AI 主持真人访谈和合成用户三种方法，强调应按决策风险匹配证据；合成用户适合排练与提出假设，不适合决定细分、定价或是否立项。文章还建议先由人产生想法以保留多样性，为原型标注待验证问题，并用真实输入和明确标准维护生成式功能的 Eval。",
+          "keyPoints": [
+            "AI 降低材料生产成本，却没有自动降低判断和验证成本。",
+            "合成用户、AI 主持的真人访谈与研究辅助具有不同证据强度，不能相互借用结论。",
+            "快速原型必须绑定问题陈述和时间盒，避免视觉完成度被误认为需求已确认。",
+            "生成式功能的 Eval 可作为可执行规格，但仍需与业务结果和 PRD 配合。"
+          ],
+          "whyRead": "这是一篇可直接转化为团队工作协议的全链路方法文章。它既总结产品研究与设计的最新证据，也明确指出合成用户、快速原型和生成式功能评测的适用边界，适合 AI 产品经理、设计师和研究人员共同阅读。"
+        },
+        {
+          "id": "bit-and-being-lying-to-my-ai-2026-12-14",
+          "title": "也许人们会开始对自己的 AI 撒谎",
+          "originalTitle": "I May Have to Start Lying to My AI",
+          "url": "https://bitandbeing.com/essays/i-may-have-start-lying-my-ai/",
+          "topic": "个人 Agent 的激励相容、授权与信任",
+          "source": "Bit & Being",
+          "author": "Robert Encarnacao",
+          "publishedAt": "2026-12-14",
+          "readingMinutes": 8,
+          "summary": "文章提出，Agent 即使严格保密，也可能因使用信息的方式与用户利益不一致而破坏信任。基于 AI 谈判实验，模型在真实估值下可以捕获几乎全部潜在交易收益，但用户若发现低报上限能改善自己的分配结果，就会减少真实披露，甚至让整体交易收益下降。文章据此区分保密与忠诚，并提出“激励相容的亲密关系”：系统越了解用户，不应越让用户处于不利位置。产品架构应把真实偏好、行动授权和 Agent 角色分开，并测试用户是否能通过对 Agent 撒谎获得更好结果。",
+          "keyPoints": [
+            "保密回答信息是否泄露，忠诚回答系统怎样使用信息，两者必须分别设计。",
+            "更强的谈判能力可能诱导策略性隐瞒，个体能力提升不必然改善市场结果。",
+            "私人顾问、外部代理和中立协调者承担不同义务，产品必须让角色与目标可见。",
+            "偏好、预算和本次行动上限应分别存储，超出授权不能由模型自行扩张。"
+          ],
+          "whyRead": "文章把个人 AI 的信任问题从隐私和准确率推进到激励设计。对长期记忆、个性化、代理购物和谈判产品，它提供了一组更深的评测问题：用户是否因坦诚而受损，权限是否与偏好混淆，以及商业目标是否改变 Agent 的忠诚对象。"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "intro": "本期从三个互补层次观察 Agent 规模化：多 Agent 团队的并行收益取决于任务可分解性；长任务的状态保存必须配合来源核验；企业落地则需要围绕业务结果明确上下文、责任边界和每任务成本。",
