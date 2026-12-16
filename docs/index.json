@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-17T07:08:31.675+08:00",
+  "updatedAt": "2026-12-17T07:10:05.954+08:00",
   "days": [
     {
       "date": "2026-12-17",
       "intro": "本期从三个互补层次观察 AI 产品：企业 Agent 采用差距反映工作流重构，AI 产品发现需要让证据门槛跟上生成速度，个人 Agent 则必须把保密、忠诚、偏好和行动授权分开设计。",
       "path": "archive/2026/12/2026-12-17.json",
-      "revision": "2026-12-17T07:08:31.675+08:00",
+      "revision": "2026-12-17T07:10:05.954+08:00",
       "articles": [
         {
           "id": "openai-enterprise-ai-gap-2026-12-15",
