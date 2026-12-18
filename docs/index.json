@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-18T07:10:50+08:00",
+  "updatedAt": "2026-12-19T07:07:35+08:00",
   "days": [
+    {
+      "date": "2026-12-19",
+      "intro": "本期从三个不同层面观察 AI 产品：生成式界面怎样平衡表达力、速度与安全，领域 Agent 怎样把模型适配变成带方法门禁的可审计流程，以及企业怎样用独立证据评估 AI Agent 的真实价值。",
+      "path": "archive/2026/12/2026-12-19.json",
+      "revision": "2026-12-19T07:07:35+08:00",
+      "articles": [
+        {
+          "id": "https://openai.com/index/how-we-built-intelligent-ui/",
+          "title": "ChatGPT 的 Intelligent UI 是怎样构建的",
+          "originalTitle": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+          "topic": "AI 应用设计",
+          "source": "OpenAI",
+          "author": "Andrew Chen、Ethan Kay",
+          "publishedAt": "2026-12-18",
+          "readingMinutes": 16,
+          "summary": "文章解释 ChatGPT 如何从 Markdown、预制卡片和自由 HTML 的局限出发，设计一种由 Markdown、受约束 JSX 组件与 JavaScript 组成的新响应格式。服务器端编译器、沙箱化客户端运行时和平台原生渲染器共同让模型生成的界面能够流式显示、保持交互状态并跨平台呈现。真正重要的产品原则是用组件默认值和确定性运行时减少模型必须做对的决定，让模型专注于信息结构与任务特有的交互。",
+          "keyPoints": [
+            "生成式界面的关键不是让模型输出完整网页，而是让模型、设计系统和运行时分别负责结构选择、体验下限与安全状态。",
+            "自动补齐、局部交互提前可用和状态持久，把流式生成从等待过程变成可操作过程。",
+            "丰富界面必须有任务收益；文本足够时，额外控件反而增加模型决策与测试成本。"
+          ],
+          "whyRead": "文章提供了少见的模型输出协议与产品平台视角，适合用来判断哪些界面决策交给模型、哪些固化为默认值、哪些必须由确定性系统兜底。"
+        },
+        {
+          "id": "https://www.research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+          "title": "突破工程瓶颈：用 Model Specializer 快速验证领域模型",
+          "originalTitle": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+          "url": "https://www.research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+          "topic": "Agent 工作流",
+          "source": "Google Research",
+          "author": "Peggy Bui、Andy Gao",
+          "publishedAt": "2026-12-18",
+          "readingMinutes": 15,
+          "summary": "Model Specializer 让领域专家用自然语言目标和自有数据启动模型原型流程，系统自动完成数据检查、策略选择、提示优化或微调、评测与审计。研究的核心不只是自动化调参，而是把数据泄漏、类别不平衡、错误指标和虚假收益变成工作流中的硬门禁。独立 Auditor Agent 会用沙箱执行凭证核验每项收益，并在证据不足时否决运行。",
+          "keyPoints": [
+            "在 13 个数据集的模拟评测中，系统平均约五轮对话、少于 1.5 小时完成端到端流程，并在 98% 的情况下完成合适的问题定义、数据准备和策略推荐。",
+            "确定性门禁与独立审计把 150 次压力测试中的总体失败率从 14.7% 降到 5.3%。",
+            "可扩展的自助式 AI 产品应让常见方法错误更难发生，并在调优无益时保留基线。"
+          ],
+          "whyRead": "它给出了领域 Agent 可复用的系统骨架：自然语言目标、数据诊断、策略路由、隔离执行、独立审计、失败否决和基线保留，并清楚区分原型验证与生产落地。"
+        },
+        {
+          "id": "https://learn.g2.com/how-buyers-evaluate-and-compare-ai-software",
+          "title": "企业如何评估和比较 AI 软件",
+          "originalTitle": "How Buyers Evaluate and Compare AI Software in 2026: A Framework for AI Agent Sellers",
+          "url": "https://learn.g2.com/how-buyers-evaluate-and-compare-ai-software",
+          "topic": "AI 产品策略",
+          "source": "G2",
+          "author": "Sidharth Yadav",
+          "publishedAt": "2026-12-11",
+          "readingMinutes": 18,
+          "summary": "文章用“验证鸿沟”描述供应商声称的 Agent 能力与购买方可独立核验的证据之间的距离，并把企业选型归纳为技术栈适配、真实案例表现、解释、数据控制、自治调节、同规模价值实现速度和单位结果成本七项标准。基于 22,304 条产品评价和相关买方调查，文章说明独立测试、边界案例、审计记录与现有流程基线正取代单纯的功能清单。",
+          "keyPoints": [
+            "73% 的购买方最信任开放研究或独立测试机构，只有 11% 最信任供应商自行发布的测试。",
+            "16.9% 的评价者给结果解释打出 3 分或以下，低评分比例约为准确率的两倍。",
+            "Agent 的主要竞争对象经常不是另一款 Agent，而是企业已经使用的软件和人工流程。"
+          ],
+          "whyRead": "它把企业信任拆成可设计和可交付的产品要素，提醒团队用客户真实任务、边界案例、权限、解释、实施周期和单位结果成本来构建证据包。"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "intro": "本期从组织与评测、Agent 治理、AI 应用设计三个方向，讨论模型能力普及后更难复制的产品能力：定义正确、分配责任、设置可逆边界，以及把设计意图沉淀为机器可读取的上下文。",
