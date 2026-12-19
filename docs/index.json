@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-19T07:07:35+08:00",
+  "updatedAt": "2026-12-20T07:06:55+08:00",
   "days": [
+    {
+      "date": "2026-12-20",
+      "intro": "本期聚焦 Agent 监督、多 Agent 科研发现与 AI 原生研发流程：当模型能力与产出速度快速提升，产品价值越来越取决于决策可见性、证据验证、活的规格和低成本纠错。",
+      "path": "archive/2026/12/2026-12-20.json",
+      "revision": "2026-12-20T07:06:55+08:00",
+      "articles": [
+        {
+          "id": "openai-human-oversight-agent-mediated-ai-research-2026-12-18",
+          "title": "Agent 替人做决定后，人还知道发生了什么吗？",
+          "originalTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "topic": "Agent 监督与决策可见性",
+          "source": "OpenAI",
+          "author": "OpenAI",
+          "publishedAt": "2026-12-18",
+          "readingMinutes": 16,
+          "summary": "OpenAI 通过约 15 万个内部上下文窗口、理解测试与访谈，研究 Agent 参与科研决策后人类是否仍真正理解过程。结果显示，Agent 驱动的设计决定增长快于整体使用量，重要决定的披露与人工理解仍有明显缺口，而且主观掌控感不能可靠预测真实理解。文章的产品价值在于把“人在回路”拆成决定披露、理解、异议延迟和纠错成本等可测量问题。",
+          "keyPoints": [
+            "Agent 监督需要围绕决定及其后果设计，而非堆叠工具调用日志",
+            "自我感知的掌控与实际理解可能脱节，需要独立的理解度和校准指标",
+            "高影响决定应获得更强的解释、确认、回滚和事后审计能力"
+          ],
+          "whyRead": "它为 Agent 产品提供了一套比任务成功率更完整的监督框架，帮助产品经理思考用户是否看见、理解并能及时纠正系统的重要决定。"
+        },
+        {
+          "id": "anthropic-claude-conjectures-2026-12-17",
+          "title": "当科学假设变得廉价：Claude Conjectures 的多 Agent 发现流水线",
+          "originalTitle": "Introducing Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "topic": "多 Agent 科研发现与验证",
+          "source": "Anthropic",
+          "author": "Anthropic Science",
+          "publishedAt": "2026-12-17",
+          "readingMinutes": 15,
+          "summary": "Anthropic 介绍了由数千个 Agent 组成的科研发现系统：它们在公开生物数据上并行生成数万个候选假设，再经过查新、批评、计算复现、评分与人工整理形成数百条 conjecture。案例揭示，当想法生产成本快速下降时，稀缺资源会转向验证能力、优先级判断和责任归属；多 Agent 产品真正需要建设的是证据链与否证流程，而不只是增加并发生成量。",
+          "keyPoints": [
+            "多 Agent 规模化必须配套清晰分工、共享工件与互相否证机制",
+            "高不确定性任务的输出应是包含主张、证据、反证和复现步骤的可检验包",
+            "生成成本下降会产生验证债务，路线图应显式建设查重、复现与实验容量"
+          ],
+          "whyRead": "它展示了 Agent 工厂从候选生成到人工验证的完整结构，能帮助产品设计者识别规模化之后真正昂贵的验证瓶颈。"
+        },
+        {
+          "id": "thoughtworks-spec-driven-development-ai-coding-2026-12-17",
+          "title": "AI 写代码越来越快，产品团队为什么更需要“活的规格”",
+          "originalTitle": "Spec-driven development with AWS: Turning AI coding speed into business value",
+          "url": "https://www.thoughtworks.com/insights/blog/machine-learning-and-ai/spec-driven-development-with-aws--turning-ai-coming-speed-into-b",
+          "topic": "AI 原生研发流程与产品协作",
+          "source": "Thoughtworks",
+          "author": "Tom Holbourn",
+          "publishedAt": "2026-12-17",
+          "readingMinutes": 11,
+          "summary": "文章认为 AI 编码虽然能提高实现速度，却不会自动解决目标模糊、验收缺失、测试和集成能力不足等端到端瓶颈。规格驱动开发把意图、约束、接口和验收标准组织成持续演进的共享工件，使模型、产品和工程团队围绕同一上下文协作。真正的收益应通过前置时间、返工、质量和反馈速度衡量，而不是只看代码生成量。",
+          "keyPoints": [
+            "规格应是小步演进的共享工件，而不是一次性的大型静态文档",
+            "AI 提速后，测试、评审、集成和发布能力可能成为新的系统瓶颈",
+            "Agent 权限应随着可验证性、回滚能力和历史可靠性逐步扩大"
+          ],
+          "whyRead": "它把 AI 编码讨论从局部生成速度拉回端到端产品价值，并提供了将需求、上下文、测试与治理连接起来的实用框架。"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "intro": "本期从三个不同层面观察 AI 产品：生成式界面怎样平衡表达力、速度与安全，领域 Agent 怎样把模型适配变成带方法门禁的可审计流程，以及企业怎样用独立证据评估 AI Agent 的真实价值。",
