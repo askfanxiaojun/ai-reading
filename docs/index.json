@@ -1,8 +1,73 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-20T07:06:55+08:00",
+  "updatedAt": "2026-12-21T07:00:23+08:00",
   "days": [
+    {
+      "date": "2026-12-21",
+      "intro": "本期从 Agent 评测闭环、意图与认知脚手架、AI 弹性备用产能三个方向，讨论怎样把用户要求转成持续证据，并在任务表现、系统容量和长期用户结果之间做出更完整的产品判断。",
+      "path": "archive/2026/12/2026-12-21.json",
+      "revision": "2026-12-21T07:00:23+08:00",
+      "articles": [
+        {
+          "id": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+          "title": "Agent 评测不该是上线前的一次考试，而是一条持续生产线",
+          "originalTitle": "Evaluation of Agentic Products Powered by LangSmith at Expedia Group",
+          "url": "https://www.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+          "topic": "Agent 评测与生产闭环",
+          "source": "LangChain Blog、Expedia Group",
+          "author": "Rajesh Kumar Gupta Lakshminarayan Gupta、Niloofar Safi Samghabadi、Danny Godbout、Mani Najmabadi",
+          "publishedAt": "2026-12-11",
+          "readingMinutes": 11,
+          "summary": "Expedia Group 将 Agent Eval 从中央评测服务重构为各产品团队代码仓库中的日常能力，用统一契约而不是统一业务指标协调多个 Agent。七步生命周期把产品失败模式、分层数据集、评测器、开发迭代、CI 门禁、线上抽样和生产失败回流连成闭环；LLM Judge 负责语义标注，确定性代码负责统计和阈值，使离线与线上分数保持可审计、可追溯的共同含义。",
+          "keyPoints": [
+            "把 PRD 中的失败模式直接转成数据集、评测器和发布门禁",
+            "业务团队拥有具体指标与阈值，平台团队维护评测契约、模板和校准标准",
+            "LLM Judge 负责需要判断的标签，确定性代码负责聚合、计数和阈值比较",
+            "人工确认的生产失败应回流开发集，形成受控而非自动污染的学习循环"
+          ],
+          "whyRead": "它提供了从产品要求到生产监控的完整 Agent Eval 操作系统，适合用于设计研发流程、质量所有权和线上反馈闭环，而不只是选择某个评测工具。"
+        },
+        {
+          "id": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf",
+          "title": "用户说不清完整需求时，AI 界面应该怎样帮助他形成意图",
+          "originalTitle": "Microsoft New Future of Work Report 2026: AI tools that help people express evolving intents improve collaboration",
+          "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf#page=14",
+          "topic": "AI 交互、意图脚手架与认知监督",
+          "source": "Microsoft Research",
+          "author": "Gaia Molinaro、Lev Tankelevitch、Sunnie S. Y. Kim 等",
+          "publishedAt": "2026-12-17",
+          "readingMinutes": 14,
+          "summary": "Microsoft New Future of Work Report 汇总多项研究，说明复杂任务中的用户意图通常在协作中逐步形成，而非预先存在一份完整提示词。动态目标、约束和任务分解界面能够提高输出质量与控制感，适度的元认知摩擦还能减少过度依赖；相反，展示冗长模型推理可能只提高信任而不改善判断。产品应把意图、假设和变更设计为可编辑对象，并分别评测任务完成与信任校准。",
+          "keyPoints": [
+            "用户的意图会在结果、方案和约束中持续演化，Agent 需要区分替换、扩展和保留",
+            "自然语言适合表达模糊目标，结构化界面适合检查边界、假设和变更",
+            "展示模型推理不等于提高人的判断力，关键节点的认知脚手架可能更有效",
+            "任务成功率、过度依赖、控制感和额外交互负担需要分别测量"
+          ],
+          "whyRead": "它把提示词问题重新定义为意图形成与变更管理问题，为 Agent 的对话、画布、计划、记忆和评测提供了统一的交互设计框架。"
+        },
+        {
+          "id": "https://academic.oup.com/pnasnexus/article/5/12/pgag371/9231789",
+          "title": "单次表现不如人，AI 为什么仍可能创造更大系统价值",
+          "originalTitle": "Generative AI as backup production under labor constraints: System-level gains despite inferior task performance",
+          "url": "https://academic.oup.com/pnasnexus/article/5/12/pgag371/9231789",
+          "topic": "AI 经营策略与人机产能配置",
+          "source": "PNAS Nexus",
+          "author": "Li Liao、Chen Lin、Peng Shen、Xincheng Wang、Yucheng Wang、Lai Wei、Mingxing Huang、Fupo Wang",
+          "publishedAt": "2026-12-15",
+          "readingMinutes": 20,
+          "summary": "一项基于 98,340 通真实服务电话的研究发现，AI 客服单次成功率只有人工约 65%，交易价值更低且退款率更高，却能在人工繁忙的周末和节假日提供更快、更稳定的备用产能。根据不同回访延迟构造的反事实情景，AI 在产能约束较强时可能提高总处理量和收入。研究提示，AI 产品价值应同时评估任务表现、系统时效与容量、用户长期结果，而不能只做平均单次能力比较。",
+          "keyPoints": [
+            "AI 的首个生产角色可以是覆盖无人处理的溢出需求，而不是替代最佳人工",
+            "单次成功率、总吞吐、等待损失和长期用户结果可能给出不同结论",
+            "人机路由应结合队列、复杂度、风险、时效和置信度动态决定",
+            "收入与容量提升不能掩盖更高退款率、产品匹配和用户理解问题"
+          ],
+          "whyRead": "它用真实运营数据纠正局部最优思维，帮助产品经理从系统瓶颈寻找 AI 价值，同时把企业收益与用户结果的潜在冲突纳入路线图和指标体系。"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "intro": "本期聚焦 Agent 监督、多 Agent 科研发现与 AI 原生研发流程：当模型能力与产出速度快速提升，产品价值越来越取决于决策可见性、证据验证、活的规格和低成本纠错。",
