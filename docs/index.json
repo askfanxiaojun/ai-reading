@@ -1,8 +1,73 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-21T07:00:23+08:00",
+  "updatedAt": "2026-12-22T07:07:20+08:00",
   "days": [
+    {
+      "date": "2026-12-22",
+      "intro": "本期从交易型 Agent 的授权与恢复、超越聊天框的关系设计、长时间运行 Agent 的可执行监督三个方向，讨论如何把持续委托变成可约束、可观察、可核验并可恢复的产品关系。",
+      "path": "archive/2026/12/2026-12-22.json",
+      "revision": "2026-12-22T07:07:20+08:00",
+      "articles": [
+        {
+          "id": "https://arxiv.org/abs/2612.30153",
+          "title": "Agent 能花钱之后，授权、扣款与退款到底由谁负责",
+          "originalTitle": "Who Holds the Wallet? A Multivocal Review of Authorization and Recovery Disclosures in Transactional AI Agents",
+          "url": "https://arxiv.org/abs/2612.30153",
+          "topic": "交易型 Agent 的授权与恢复",
+          "source": "arXiv、Information and Software Technology",
+          "author": "Apurba Bose、Sandip Nandi、Aishwarya Bose、Soovadeep Bakshi",
+          "publishedAt": "2026-12-18",
+          "readingMinutes": 20,
+          "summary": "研究通过学术数据库、arXiv 与限定公开资料审查支付、商业和旅行领域的 24 个交易型 Agent 工作流。13 个工作流披露执行前用户批准，但只有 4 个披露对拟执行动作的检查、1 个披露输入与输出检查，没有工作流说明不确定结果后的独立记录对账。38 条核心主张中 27 条仅为能力描述，没有任何具体交易结果得到独立验证。产品应把授权绑定到金额、收款方和商品，将额度与凭证限制放在模型之外，并分别设计请求、授权、执行、结算和恢复状态。",
+          "keyPoints": [
+            "一次确认不能代表用户授权后续所有条款变化，授权应绑定金额、收款方、商品和有效期",
+            "额度、凭证、网络出口和重复支付防护应在模型之外确定性执行",
+            "Agent 报告完成不能替代支付方、商家或承运方记录的独立核对",
+            "预防、遏制、恢复与对账是不同能力，都需要责任人和验证证据"
+          ],
+          "whyRead": "它提供了一套从权限范围、审批绑定、幂等执行到恢复对账的完整审查框架，能把交易型 Agent 的产品讨论从功能演示推进到真实授权、异常处理和证据质量。"
+        },
+        {
+          "id": "https://star.global/insights/articles/how-ai-is-changing-ux-design",
+          "title": "AI 交互正在从界面设计转向关系设计",
+          "originalTitle": "How AI is changing UX design: from interface design to relationship design",
+          "url": "https://star.global/insights/articles/how-ai-is-changing-ux-design/",
+          "topic": "Agent UX 与可控自治",
+          "source": "Star",
+          "author": "Dominik Witzke",
+          "publishedAt": "2026-12-17",
+          "readingMinutes": 8,
+          "summary": "文章认为，Agent 产品的设计对象正在从确定性界面扩展为人和概率系统之间的持续关系。聊天同时承担目标、上下文、约束、控制、反馈和修订，难以支撑多步骤行动。产品需要用意图预览、审批门、自治旋钮、置信信号、行动审计和撤销等结构化机制，让用户在行动前可预测、行动中可观察和引导、行动后可解释与恢复。治理决定系统允许做什么，体验则让这些边界对用户可见、可操作。",
+          "keyPoints": [
+            "意图脚手架应逐步帮助用户形成目标，而不是把提示词压缩工作全部交给用户",
+            "自治应按动作和风险分级配置，不应只有全自动与完全手动两个状态",
+            "可预测性、可观察性、可解释性和可引导性是四项独立的体验能力",
+            "权限、审批与责任规则必须在界面中可见，而不能只存在于后台政策"
+          ],
+          "whyRead": "它为聊天之外的 Agent UX 提供了可直接用于原型评审的词汇和模式，帮助团队把信任、透明、控制和治理转化为具体交互机制。"
+        },
+        {
+          "id": "https://www.thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking",
+          "title": "Agent 无人看管时在做什么：从日志堆积到可执行监督",
+          "originalTitle": "What agents do when you're not looking",
+          "url": "https://www.thoughtworks.com/insights/blog/generative-ai/what-agents-do-when-you-arent-looking",
+          "topic": "Agent Harness 与运行可观测性",
+          "source": "Thoughtworks",
+          "author": "Matias Vizcaino",
+          "publishedAt": "2026-12-15",
+          "readingMinutes": 18,
+          "summary": "作者基于约 25 个项目中的 644 个会话、10,490 个子 Agent、150 万条消息和至少 20 亿 Token，总结长时间运行 Coding Agent 的监督方法。Harness 应区分提供建议的指南、动作前强制限制的护栏、动作后验收结果的检查，以及持续观察成本和异常的传感器。书面规则通常只能软性约束，关键边界应转成代码；任务完成必须由 Agent 无法控制的外部记录和至少两个独立信号证明，并由具名责任人处理规则未覆盖的后果。",
+          "keyPoints": [
+            "指南、护栏、检查和传感器承担不同职责，不能用日志数量替代监督",
+            "简单书面规则也会因模糊、过时或上下文过长而失效，关键限制需要代码执行",
+            "Agent 自述不是完成证据，验收应检查最终共享状态并使用独立信号",
+            "长期自治需要具名后果所有者阅读异常证据并持续调整运行系统"
+          ],
+          "whyRead": "它提供了少见的长期多 Agent 运行数据和具体故障案例，把抽象的监督问题转化为 Harness、外部证据、行为分析和责任分配的可落地系统。"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "intro": "本期从 Agent 评测闭环、意图与认知脚手架、AI 弹性备用产能三个方向，讨论怎样把用户要求转成持续证据，并在任务表现、系统容量和长期用户结果之间做出更完整的产品判断。",
