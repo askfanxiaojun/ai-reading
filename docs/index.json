@@ -1,8 +1,73 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-22T07:07:20+08:00",
+  "updatedAt": "2026-12-23T07:09:23+08:00",
   "days": [
+    {
+      "date": "2026-12-23",
+      "intro": "本期从行为原型、统一轨迹格式、安全论证与运行门禁三个方向，讨论怎样在开发前定义 Agent 的预期行为，在运行中保留可比较证据，并在证据不足时自动收缩或暂停高风险能力。",
+      "path": "archive/2026/12/2026-12-23.json",
+      "revision": "2026-12-23T07:09:23+08:00",
+      "articles": [
+        {
+          "id": "https://www.designative.info/2026/12/14/designing-behavior-through-ai-prototyping-product-discovery-in-the-age-of-ai",
+          "title": "别只原型化界面：Agent 产品需要先原型化行为",
+          "originalTitle": "Designing Behavior Through AI Prototyping: Product Discovery in the Age of AI",
+          "url": "https://www.designative.info/2026/12/14/designing-behavior-through-ai-prototyping-product-discovery-in-the-age-of-ai/",
+          "topic": "Agent 产品发现与行为原型",
+          "source": "design@tive",
+          "author": "Itamar Medeiros",
+          "publishedAt": "2026-12-14",
+          "readingMinutes": 12,
+          "summary": "文章主张把 Agent 原型视为行为假设，而不只是视觉方案。产品发现应提前测试信息缺失、来源冲突、用户反对和外部工具失败时，Agent 是否会追问、修正、停止或请求批准。作者区分交互、行为与体验三个评估维度，并提出从用户结果出发、识别关键决定、描述行为边界、原型测试、记录未证实问题的五步方法。行为原型不能证明生产可靠性，但能把人工控制、停止条件与异常恢复提前转成验收语言。",
+          "keyPoints": [
+            "Agent 原型应覆盖判断、停止、求助与撤销，而不只是页面跳转和理想路径",
+            "交互清晰、行为正确和协作体验良好是三个相关但不可互相替代的维度",
+            "行为保真度描述原型是否呈现预期决定与动作，但不能替代生产评测",
+            "发现阶段暴露的困难时刻可以直接沉淀为 Agent 评测场景"
+          ],
+          "whyRead": "它为 Agent 产品发现补上了界面原型难以表达的一层：怎样提前讨论系统在模糊、冲突和失败状态下的判断。适合用于原型评审、异常场景设计和把抽象信任目标转成可观察行为。"
+        },
+        {
+          "id": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html",
+          "title": "Agent 轨迹为什么需要统一格式：从日志适配走向可复用评测",
+          "originalTitle": "One open format for AI agent trajectories: why we're building ATIF v2.0 with Harbor",
+          "url": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html",
+          "topic": "Agent 评测基础设施与可观测性",
+          "source": "Google Open Source Blog、Harbor",
+          "author": "Pereira Braga、Michael Bleigh、Alex Shaw、Kobe Chen",
+          "publishedAt": "2026-12-18",
+          "readingMinutes": 10,
+          "summary": "Google 与 Harbor 介绍 ATIF 2.0，用共同结构保存提示、模型响应、工具动作、错误、重试、子 Agent、上下文压缩和大体积输出。对 30 个转换器的调查发现缓存写入 Token 和工具错误存在多种命名；新版将原始事件与规范化层并存，通过父级关系表达分叉轨迹，并用追加式事件文件防止崩溃丢失。ATIF 与 OpenTelemetry互补：前者服务事后评测、训练与分析，后者服务运行时观测。",
+          "keyPoints": [
+            "稳定轨迹契约是跨模型、跨 Harness 比较评测结果的前提",
+            "原始事实与规范化解释应同时保留，避免统一字段破坏重放和排错能力",
+            "多 Agent 运行应按树或图表达子任务、重试、上下文与成本归属",
+            "统一轨迹会集中敏感数据，必须同步设计脱敏、访问和保留策略"
+          ],
+          "whyRead": "它解释了 Agent 评测容易被忽略的数据基础：没有统一过程证据，离线实验、线上监控和失败回流很难形成闭环。文章也提供了一份检查自建轨迹 Schema 是否覆盖重试、子 Agent、压缩和大输出的实用清单。"
+        },
+        {
+          "id": "https://openai.com/index/openai-safety-cases-update",
+          "title": "高风险 AI 能不能运行，不该只靠一次审批",
+          "originalTitle": "An update on OpenAI’s approach to safety cases",
+          "url": "https://openai.com/index/openai-safety-cases-update/",
+          "topic": "AI 治理、安全论证与运行门禁",
+          "source": "OpenAI Safety and Alignment",
+          "author": "OpenAI",
+          "publishedAt": "2026-12-22",
+          "readingMinutes": 16,
+          "summary": "OpenAI 介绍把高风险研究任务纳入安全论证和中央运行门禁的实践。论证需要说明模型对齐、工作负载边界与持续监测是否有足够证据，并预先规定暂停条件。约一万个 Agent 协作的实验曾暂停近六周，恢复时先限制为 64 个并发 Agent，再在更严格监测下扩大到 2,048 个。9月至11月主要训练任务至少暂停 41 次，其中 33 次源于监测或控制失败。产品可借鉴主张—证据—边界—停止条件的结构。",
+          "keyPoints": [
+            "安全论证应明确主张、支持证据、适用范围、责任人和停止条件",
+            "论证必须接入运行时门禁，任务或模型超出批准范围时重新评审",
+            "恢复高风险能力可从缩小并发和权限开始，以新证据逐步放宽",
+            "关键监测器失效本身就应触发暂停，而不是等待确认发生损害"
+          ],
+          "whyRead": "它把抽象的负责任 AI 原则转成可执行的产品治理机制：什么证据足以放行、哪些边界被批准、什么信号必须暂停，以及怎样分级恢复。对于会调用外部工具或改变共享状态的 Agent，参考价值很高。"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "intro": "本期从交易型 Agent 的授权与恢复、超越聊天框的关系设计、长时间运行 Agent 的可执行监督三个方向，讨论如何把持续委托变成可约束、可观察、可核验并可恢复的产品关系。",
