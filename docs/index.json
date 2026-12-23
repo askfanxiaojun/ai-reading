@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-23T07:09:23+08:00",
+  "updatedAt": "2026-12-24T07:03:10+08:00",
   "days": [
+    {
+      "date": "2026-12-24",
+      "intro": "从 Agent 记忆有效性、消费级 AI 能力可发现性和软件定价三个方向，讨论如何验证状态、交互与交付成本。",
+      "path": "archive/2026/12/2026-12-24.json",
+      "revision": "2026-12-24T07:03:10+08:00",
+      "articles": [
+        {
+          "id": "https://arxiv.org/abs/2612.34037",
+          "title": "Agent 记得旧信息，怎样知道它已经失效？",
+          "originalTitle": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+          "url": "https://arxiv.org/abs/2612.34037",
+          "topic": "长期记忆与证据检索",
+          "source": "arXiv",
+          "author": "Jinying Xiao、Bin Ji、Jianling Li、Xiaopeng Li、Shasha Li、Xiaodong Liu、Jun Ma、Luxiang Guo、Jie Yu",
+          "publishedAt": "2026-12-21",
+          "readingMinutes": 18,
+          "summary": "T-MEM 把从会话提取的事实组织成版本链，区分确认、并存和替代，并结合结构化与语义召回、原始事件及置信信号构造证据。作者在 LoCoMo 和 LongMemEval-S 报告最大相对增益 6.3% 和 18.9%，结论受预印本实验与自动判分条件限制。",
+          "keyPoints": [
+            "主题相关的记录可能已经失效",
+            "当前状态与历史查询需要不同的版本证据",
+            "评测应分开统计旧值误用和错误覆盖"
+          ],
+          "whyRead": "可据此把记忆验收拆成召回、版本判断、作用范围与证据不足时的处理。"
+        },
+        {
+          "id": "https://www.businessinsider.com/inside-googles-user-experience-team-gemini-agent-ai-app-intelligence-2026-12",
+          "title": "Agent 能做的事，用户怎样才能发现？",
+          "originalTitle": "Inside Google's bid to crack one of tech's trickiest design problems: what AI should feel like",
+          "url": "https://www.businessinsider.com/inside-googles-user-experience-team-gemini-agent-ai-app-intelligence-2026-12",
+          "topic": "消费级 AI 交互",
+          "source": "Business Insider",
+          "author": "Hugh Langley",
+          "publishedAt": "2026-12-22",
+          "readingMinutes": 8,
+          "summary": "报道采访 Gemini 团队，分析极简聊天入口如何隐藏可委托能力，以及状态反馈和带有后续选择的提醒如何引导使用。报道展示设计选择，但没有提供相较原有界面的用户行为对照数据。",
+          "keyPoints": [
+            "任务进度反馈也可以提示可委托能力",
+            "主动提醒可以附上下文与下一步选项",
+            "首次发现能力和发起后的完成情况适合分别测试"
+          ],
+          "whyRead": "帮助团队识别任务完成率统计之前的流失，并设计无提示可发现性测试。"
+        },
+        {
+          "id": "https://www.simon-kucher.com/en/insights/ai-pricing-dilemma-capturing-value-without-losing-control-costs",
+          "title": "AI 软件定价，先算清用量、价值和服务成本",
+          "originalTitle": "The AI pricing dilemma: Capturing value without losing control of costs",
+          "url": "https://www.simon-kucher.com/en/insights/ai-pricing-dilemma-capturing-value-without-losing-control-costs",
+          "topic": "商业化与套餐策略",
+          "source": "Simon-Kucher",
+          "author": "Sara Yamase、Lisa Neumeier",
+          "publishedAt": "2026-12-17",
+          "readingMinutes": 7,
+          "summary": "文章区分 AI 用量、客户价值和服务成本。调查中只有 23% 的软件高管能够在账户或事件层面计量服务成本。200 名买方的多选题中，51% 选择支出预警，48% 选择硬上限或预算限制。作者建议先计量，再逐步调整权益与计费；调查不足以预测具体套餐的利润效果。",
+          "keyPoints": [
+            "用量、客户价值、服务成本需分别度量",
+            "预算预警与硬上限适用于不同运行需求",
+            "计费试点应纳入重试、人工返工和额度中断"
+          ],
+          "whyRead": "把定价从账单层面延伸到权限、额度预警和任务连续性设计。"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "intro": "本期从行为原型、统一轨迹格式、安全论证与运行门禁三个方向，讨论怎样在开发前定义 Agent 的预期行为，在运行中保留可比较证据，并在证据不足时自动收缩或暂停高风险能力。",
