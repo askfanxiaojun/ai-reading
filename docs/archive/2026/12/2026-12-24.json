@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-24",
+  "intro": "从 Agent 记忆有效性、消费级 AI 能力可发现性和软件定价三个方向，讨论如何验证状态、交互与交付成本。",
+  "articles": [
+    {
+      "id": "https://arxiv.org/abs/2612.34037",
+      "title": "Agent 记得旧信息，怎样知道它已经失效？",
+      "originalTitle": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+      "url": "https://arxiv.org/abs/2612.34037",
+      "topic": "长期记忆与证据检索",
+      "source": "arXiv",
+      "author": "Jinying Xiao、Bin Ji、Jianling Li、Xiaopeng Li、Shasha Li、Xiaodong Liu、Jun Ma、Luxiang Guo、Jie Yu",
+      "publishedAt": "2026-12-21",
+      "readingMinutes": 18,
+      "summary": "T-MEM 把从会话提取的事实组织成版本链，区分确认、并存和替代，并结合结构化与语义召回、原始事件及置信信号构造证据。作者在 LoCoMo 和 LongMemEval-S 报告最大相对增益 6.3% 和 18.9%，结论受预印本实验与自动判分条件限制。",
+      "keyPoints": [
+        "主题相关的记录可能已经失效",
+        "当前状态与历史查询需要不同的版本证据",
+        "评测应分开统计旧值误用和错误覆盖"
+      ],
+      "whyRead": "可据此把记忆验收拆成召回、版本判断、作用范围与证据不足时的处理。"
+    },
+    {
+      "id": "https://www.businessinsider.com/inside-googles-user-experience-team-gemini-agent-ai-app-intelligence-2026-12",
+      "title": "Agent 能做的事，用户怎样才能发现？",
+      "originalTitle": "Inside Google's bid to crack one of tech's trickiest design problems: what AI should feel like",
+      "url": "https://www.businessinsider.com/inside-googles-user-experience-team-gemini-agent-ai-app-intelligence-2026-12",
+      "topic": "消费级 AI 交互",
+      "source": "Business Insider",
+      "author": "Hugh Langley",
+      "publishedAt": "2026-12-22",
+      "readingMinutes": 8,
+      "summary": "报道采访 Gemini 团队，分析极简聊天入口如何隐藏可委托能力，以及状态反馈和带有后续选择的提醒如何引导使用。报道展示设计选择，但没有提供相较原有界面的用户行为对照数据。",
+      "keyPoints": [
+        "任务进度反馈也可以提示可委托能力",
+        "主动提醒可以附上下文与下一步选项",
+        "首次发现能力和发起后的完成情况适合分别测试"
+      ],
+      "whyRead": "帮助团队识别任务完成率统计之前的流失，并设计无提示可发现性测试。"
+    },
+    {
+      "id": "https://www.simon-kucher.com/en/insights/ai-pricing-dilemma-capturing-value-without-losing-control-costs",
+      "title": "AI 软件定价，先算清用量、价值和服务成本",
+      "originalTitle": "The AI pricing dilemma: Capturing value without losing control of costs",
+      "url": "https://www.simon-kucher.com/en/insights/ai-pricing-dilemma-capturing-value-without-losing-control-costs",
+      "topic": "商业化与套餐策略",
+      "source": "Simon-Kucher",
+      "author": "Sara Yamase、Lisa Neumeier",
+      "publishedAt": "2026-12-17",
+      "readingMinutes": 7,
+      "summary": "文章区分 AI 用量、客户价值和服务成本。调查中只有 23% 的软件高管能够在账户或事件层面计量服务成本。200 名买方的多选题中，51% 选择支出预警，48% 选择硬上限或预算限制。作者建议先计量，再逐步调整权益与计费；调查不足以预测具体套餐的利润效果。",
+      "keyPoints": [
+        "用量、客户价值、服务成本需分别度量",
+        "预算预警与硬上限适用于不同运行需求",
+        "计费试点应纳入重试、人工返工和额度中断"
+      ],
+      "whyRead": "把定价从账单层面延伸到权限、额度预警和任务连续性设计。"
+    }
+  ],
+  "fullText": "# AI 阅读札记｜2026-12-24\n\n## 本期导读\n\n一个 AI 助手可以准确复述上周的安排，却仍然用错今天的安排。它能执行复杂任务，用户也未必知道从哪里开始。即使用户愿意持续使用，供应商还得知道每个合格结果花了多少钱。这三篇分别讨论记忆有效性、能力可发现性和 AI 定价。阅读时间按原文篇幅和建议阅读范围估算。\n\n| 文章 | 方向 | 发布日期 | 预计阅读 |\n|---|---|---|---|\n| [Agent 记得旧信息，怎样知道它已经失效？](https://arxiv.org/abs/2612.34037) | 长期记忆与证据检索 | 2026-12-21 | 18 分钟 |\n| [Agent 能做的事，用户怎样才能发现？](https://www.businessinsider.com/inside-googles-user-experience-team-gemini-agent-ai-app-intelligence-2026-12) | 消费级 AI 交互 | 2026-12-22 | 8 分钟 |\n| [AI 软件定价，先算清用量、价值和服务成本](https://www.simon-kucher.com/en/insights/ai-pricing-dilemma-capturing-value-without-losing-control-costs) | 商业化与套餐策略 | 2026-12-17 | 7 分钟 |\n\n## ① Agent 记得旧信息，怎样知道它已经失效？\n\nJinying Xiao、Bin Ji、Jianling Li、Xiaopeng Li、Shasha Li、Xiaodong Liu、Jun Ma、Luxiang Guo、Jie Yu｜arXiv 预印本｜2026-12-21｜约 18 分钟，建议读方法、主结果和消融实验。[T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory](https://arxiv.org/abs/2612.34037)\n\n### 核心观点与方法\n\n长期记忆的一个常见错误是召回了主题正确、状态过期的信息。论文用改约地点说明这一点：旧地点与新地点都和“在哪里见”高度相关，只有知道哪条记录替代了哪条，才能答对。反过来，用户问最初约在哪里时，被替代的记录仍有用。系统需要同时保存事件发生的时间与事实适用的范围。\n\nT-MEM 在写入时从对话事件提取事实并归一化，把相关记录编入版本链，区分确认、并存和替代。查询时结合结构化约束与语义召回，连同原始事件组装证据，并用置信信号提示资料不够或相互冲突。这样，模型可以追溯一条记忆从何而来，也能区分适用于当前问题的记录和查询历史时才需要的记录。\n\n### 数据与局限\n\n作者使用两种基础模型，在 LoCoMo 和 LongMemEval-S 上对比多种记忆方案，并用 GPT-4o 判定答案正确性。论文报告两个基准相对最强基线的最大提升分别为 6.3% 和 18.9%。例如在 LongMemEval-S 的 GPT-4o-mini 设置中，总分由最强对照的 66.60 提升至 79.20，相差 12.60 个百分点。该结果来自预印本的指定基准和自动判分，真实用户纠错、删除要求和生产延迟仍需单独验证。[论文正文与结果表](https://arxiv.org/html/2612.34037v1)\n\n### 为什么值得一读\n\n可以把“记忆准确率”拆成可验收的项目。以共享日历助手为假设案例，用户说“这周改成周五”，系统应更新本周安排，同时保留以后各周的默认安排。评测可依次检查是否召回正确事件、是否识别新旧版本、是否保留例外的作用范围，以及证据不足时是否请求澄清。将旧值误用率与错误覆盖率分开统计，才能看出该改检索、写入规则，还是最终回答。\n\n## ② Agent 能做的事，用户怎样才能发现？\n\nHugh Langley｜Business Insider｜2026-12-22｜约 8 分钟，参考页面标注的音频时长。[Inside Google's bid to crack one of tech's trickiest design problems: what AI should feel like](https://www.businessinsider.com/inside-googles-user-experience-team-gemini-agent-ai-app-intelligence-2026-12)\n\n### 核心观点与案例\n\n记者采访 Gemini 设计团队，讨论消费级 AI 的一个界面难题：模型已经能处理多步事务，很多用户仍沿用搜索习惯，把输入框理解为提问的地方。入口越简洁，用户越容易开始，也越少得到“这里还能做什么”的线索。设计团队尝试让运行反馈兼顾能力提示。例如，报道描述了 Gemini 在购物任务中随调用的服务改变图标，让正在发生的动作更容易被察觉。\n\n报道也谈到主动提醒。设计团队借鉴人类助理的工作方式，把提醒与下一步选择放在一起。以虚构的协作软件为例，发现会议材料尚未准备时，可以说明缺了哪份文件，并提供打开草稿或稍后提醒的操作。用户需要能辨认当前状态，并决定是否接受下一步帮助。\n\n### 证据与局限\n\n文章基于公开采访，提供的是设计取舍和产品案例。文中转述了 Gemini 超过 10 亿月活的规模数据，但没有给出相关界面改动前后的任务发现率、误解率或提醒关闭率，因此无法判断这些设计在多大程度上改变了行为。图标变化也需要文字或可访问提示配合，特别是在任务失败、等待授权或需要人工接手时。\n\n### 为什么值得一读\n\n“任务完成率”往往从用户已经发出任务时开始计算，漏掉了根本没发现能力的人。可以用无提示测试观察首次用户是否想到把任务交给系统、是否理解反馈，以及是否知道中断后从哪里继续。主动通知也值得单独跟踪，记录用户采取后续动作、推迟提醒和关闭提醒的比例。这样能区分提示找不到、状态看不懂、提醒时机不合适这三类问题。\n\n## ③ AI 软件定价，先算清用量、价值和服务成本\n\nSara Yamase、Lisa Neumeier｜Simon-Kucher｜2026-12-17｜约 7 分钟。[The AI pricing dilemma: Capturing value without losing control of costs](https://www.simon-kucher.com/en/insights/ai-pricing-dilemma-capturing-value-without-losing-control-costs)\n\n### 核心观点与数据\n\n文章区分三个容易混淆的量：客户消耗了多少 AI 资源、从中得到多少业务价值，以及供应商实际承担多少服务成本。两家客户即使买了相同的套餐，也可能分别只运行少量简单任务，或反复运行大量复杂任务。用量计量、套餐权益和超额策略需要一起设计。\n\n根据作者援引的 2026 年软件行业调查，94% 的软件高管已经调整或计划调整 AI 商业模式，只有 23% 能在账户或单次事件层面测量服务成本。另一项多选题覆盖 200 名软件买方，51% 表示支出预警会提高对可变计价的接受度，48% 选择硬上限或预算限制。预警和硬上限可以同时有需求，分别对应运行连续性与预算确定性。\n\n### 方法、案例与局限\n\n作者建议先建立账户级用量和成本观测，再试行包含额度、预警和上限的套餐，最后按业务价值选择计量单位。以虚构的文档处理助手为例，客户可以在额度内处理常规文件，接近上限时提前接到提示。达到硬上限后，已接收的任务和新增任务可以采用不同规则，并在选购套餐时清楚说明。\n\n文章来自咨询机构，调查反映受访者的能力与偏好，无法单独证明某种套餐能提高续费或毛利。按完成结果收费也需要约定合格标准、重试归属和跨期对账。试点时应同步观察任务完成率、账单争议、账户毛利和因额度中断的任务比例。\n\n### 为什么值得一读\n\nAI 定价会进入使用流程。额度界面什么时候提醒、自动化任务会在哪里暂停、谁能批准追加预算，都是产品决策。团队可以先为每个合格结果计算模型、工具调用、重试和人工返工的总成本，再选用客户能理解、也能验证的收费单位。\n\n## 三篇对照\n\n| 方向 | 容易漏掉的问题 | 可先验证的指标 |\n|---|---|---|\n| 记忆 | 找到的记录当前是否适用 | 旧值误用率、错误覆盖率 |\n| 交互 | 用户能否发现能力并看懂任务状态 | 无提示发现率、状态识别率、干预成功率 |\n| 定价 | 使用增加时，价值、成本和预算如何变化 | 每个合格结果的成本、账户毛利、额度中断率 |\n\n## 综合总结\n\n这三篇适合放进同一次产品评审。先选一个重复发生的任务，准备一条已经被更新的历史信息，观察助手采用哪条证据。再让首次用户在无提示下尝试发起并接手该任务。最后观察复杂输入和失败重试如何改变单次交付成本。三步分别暴露记忆错误、交互断点和经济性瓶颈，便于决定下一轮应该改哪一层。\n\n站内跨日期搜索范围为文章元数据和摘要，完整解读按日期加载。"
+}
