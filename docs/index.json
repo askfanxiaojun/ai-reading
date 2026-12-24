@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-24T07:03:10+08:00",
+  "updatedAt": "2026-12-25T07:06:58+08:00",
   "days": [
+    {
+      "date": "2026-12-25",
+      "intro": "从产品战略、设计交付和真实任务评测三个方向，讨论怎样收集证据、记录设计约束，并验证模型与运行框架的贡献。",
+      "path": "archive/2026/12/2026-12-25.json",
+      "revision": "2026-12-25T07:06:58+08:00",
+      "articles": [
+        {
+          "id": "https://s.xebia.com/articles/building-a-product-strategy-the-ai-first-way",
+          "title": "把产品战略变成持续更新的判断",
+          "originalTitle": "Building a product strategy the AI-first way",
+          "url": "https://s.xebia.com/articles/building-a-product-strategy-the-ai-first-way/",
+          "topic": "产品战略与证据管理",
+          "source": "Xebia",
+          "author": "Robbin Schuurman、Hamza El Uamari",
+          "publishedAt": "2026-12-16",
+          "readingMinutes": 16,
+          "summary": "作者以研究 Agent 和需求分流案例说明如何把产品战略从定期集中更新改为持续追踪信号。四步方法衔接战略驱动因素、战略画布、产品目标和路线图，并要求标记事实、假设与预期。文章没有对照研究，适合用来设计工作流程。",
+          "keyPoints": [
+            "持续研究可追踪市场与反馈",
+            "关键陈述保留证据或假设状态",
+            "产品负责人对资源取舍负责"
+          ],
+          "whyRead": "可将战略例会改为围绕新增证据、受影响判断和下一步验证展开。"
+        },
+        {
+          "id": "https://www.kzsoftworks.com/blog/how-ai-agents-changed-our-design-workflow",
+          "title": "从 Figma 到代码库，设计决定如何交给 Agent？",
+          "originalTitle": "AI agents in product design, from Figma to code",
+          "url": "https://www.kzsoftworks.com/blog/how-ai-agents-changed-our-design-workflow",
+          "topic": "设计交付与协作",
+          "source": "Kaizen Softworks",
+          "author": "Pablo Manzoni",
+          "publishedAt": "2026-12-15",
+          "readingMinutes": 7,
+          "summary": "团队以 Agent 汇总需求背景和冲突来源，在代码库以 HTML 与结构化规则记录设计，结合分支审查及负责人裁决。团队自报平均交接由两周减至两天，反馈由五天减至五小时，迁移初期曾变慢。原站标注 5 分钟。",
+          "keyPoints": [
+            "设计规则与实现保持版本关联",
+            "保留来源冲突与最终裁决责任",
+            "交接时长与返工一并衡量"
+          ],
+          "whyRead": "案例覆盖设计交付迁移的收益、人员学习成本和验收条件。"
+        },
+        {
+          "id": "https://arxiv.org/abs/2612.27331",
+          "title": "模型升级有效，还是 Agent 运行框架有效？",
+          "originalTitle": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+          "url": "https://arxiv.org/abs/2612.27331",
+          "topic": "Agent 真实任务评测",
+          "source": "arXiv、Arena",
+          "author": "Arena Team、Anastasios N. Angelopoulos 等",
+          "publishedAt": "2026-12-18",
+          "readingMinutes": 20,
+          "summary": "研究在真实任务中随机分配 Agent 配置，通过因子回归估计模型、运行框架及其搭配的效果，并同时衡量完成、工具可靠性、满意度和对齐。论文报告累计约 1,500 万条轨迹，公开数据集包含 10,000 个会话。外推须留意任务和用户分布。",
+          "keyPoints": [
+            "随机分配降低用户自选带来的混杂",
+            "评估组件主效应和搭配效应",
+            "分开保留完成、满意度和约束遵循信号"
+          ],
+          "whyRead": "能指导模型与框架换代时的实验分组和上线验收。"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "intro": "从 Agent 记忆有效性、消费级 AI 能力可发现性和软件定价三个方向，讨论如何验证状态、交互与交付成本。",
