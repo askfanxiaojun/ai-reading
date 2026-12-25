@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-25T07:06:58+08:00",
+  "updatedAt": "2026-12-26T07:02:13+08:00",
   "days": [
+    {
+      "date": "2026-12-26",
+      "intro": "本期讨论 Agent 的离线改进、工作台信息架构与企业软件的竞争优势。",
+      "path": "archive/2026/12/2026-12-26.json",
+      "revision": "2026-12-26T07:02:13+08:00",
+      "articles": [
+        {
+          "id": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+          "title": "分析 Agent 怎样在两次请求之间学习？",
+          "originalTitle": "What if your data analytics agent can learn in between requests?",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "topic": "反馈闭环与知识维护",
+          "source": "The GitHub Blog",
+          "author": "Tobias Tschuemperlin",
+          "publishedAt": "2026-12-22",
+          "readingMinutes": 7,
+          "summary": "公开案例将历史查询整理和故障修订放在请求之间。夜间流程筛选查询并建立示例库，每周流程聚合重复故障并提出可审查的变更。离线难题准确率约提高 20 个百分点，周度修订暂无单独效果数据。",
+          "keyPoints": [
+            "离线沉淀查询示例",
+            "把重复故障提炼成可评审修订",
+            "区分首次成功和重试后成功"
+          ],
+          "whyRead": "适合设计从使用记录到知识修订、回归测试的闭环。"
+        },
+        {
+          "id": "https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system",
+          "title": "Agent 工作台需要哪些用户能理解的对象？",
+          "originalTitle": "Concepts in an Agentic Operating System",
+          "url": "https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system",
+          "topic": "信息架构与按需界面",
+          "source": "LukeW",
+          "author": "Luke Wroblewski",
+          "publishedAt": "2026-12-14",
+          "readingMinutes": 7,
+          "summary": "作者借操作系统类比，提出 Agent 协调工作、用户材料持续留存、界面按任务出现的设计设想。天气图例展示按需调出相关视图的做法。文章没有提供可用性对照实验。",
+          "keyPoints": [
+            "将调度复杂度留在系统层",
+            "为成果提供稳定入口",
+            "区分临时操作界面和持久工作对象"
+          ],
+          "whyRead": "可用于审查 Agent 工作台的对象命名、成果发现与任务接续。"
+        },
+        {
+          "id": "https://www.vistaequitypartners.com/insights/reflecting-on-2026-biggest-ai-storylines",
+          "title": "企业软件接入 Agent 后，哪些优势还能保留？",
+          "originalTitle": "From SaaS Recalibration to the Year of the Agent: Reflecting on 2026’s Biggest AI Storylines",
+          "url": "https://www.vistaequitypartners.com/insights/reflecting-on-2026-biggest-ai-storylines/",
+          "topic": "产品竞争与企业采用",
+          "source": "Vista Equity Partners",
+          "author": "作者未确认",
+          "publishedAt": "2026-12-17",
+          "readingMinutes": 10,
+          "summary": "Vista 将企业软件市场波动与 AI 采用趋势并置，认为流程上下文、治理机制和客户关系可能帮助现有软件吸收 AI 能力。市场价格变化无法直接说明产品效果，投资机构的立场和数据口径需要纳入解读。",
+          "keyPoints": [
+            "流程上下文与治理能力会影响采用",
+            "资本市场预期与业务价值分别衡量",
+            "用真实任务检验嵌入式助手的效果"
+          ],
+          "whyRead": "为评估企业软件的数据与流程优势提供可转化为试验的战略假设。"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "intro": "从产品战略、设计交付和真实任务评测三个方向，讨论怎样收集证据、记录设计约束，并验证模型与运行框架的贡献。",
