@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-26",
+  "intro": "本期讨论 Agent 的离线改进、工作台信息架构与企业软件的竞争优势。",
+  "articles": [
+    {
+      "id": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "title": "分析 Agent 怎样在两次请求之间学习？",
+      "originalTitle": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "topic": "反馈闭环与知识维护",
+      "source": "The GitHub Blog",
+      "author": "Tobias Tschuemperlin",
+      "publishedAt": "2026-12-22",
+      "readingMinutes": 7,
+      "summary": "公开案例将历史查询整理和故障修订放在请求之间。夜间流程筛选查询并建立示例库，每周流程聚合重复故障并提出可审查的变更。离线难题准确率约提高 20 个百分点，周度修订暂无单独效果数据。",
+      "keyPoints": [
+        "离线沉淀查询示例",
+        "把重复故障提炼成可评审修订",
+        "区分首次成功和重试后成功"
+      ],
+      "whyRead": "适合设计从使用记录到知识修订、回归测试的闭环。"
+    },
+    {
+      "id": "https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system",
+      "title": "Agent 工作台需要哪些用户能理解的对象？",
+      "originalTitle": "Concepts in an Agentic Operating System",
+      "url": "https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system",
+      "topic": "信息架构与按需界面",
+      "source": "LukeW",
+      "author": "Luke Wroblewski",
+      "publishedAt": "2026-12-14",
+      "readingMinutes": 7,
+      "summary": "作者借操作系统类比，提出 Agent 协调工作、用户材料持续留存、界面按任务出现的设计设想。天气图例展示按需调出相关视图的做法。文章没有提供可用性对照实验。",
+      "keyPoints": [
+        "将调度复杂度留在系统层",
+        "为成果提供稳定入口",
+        "区分临时操作界面和持久工作对象"
+      ],
+      "whyRead": "可用于审查 Agent 工作台的对象命名、成果发现与任务接续。"
+    },
+    {
+      "id": "https://www.vistaequitypartners.com/insights/reflecting-on-2026-biggest-ai-storylines",
+      "title": "企业软件接入 Agent 后，哪些优势还能保留？",
+      "originalTitle": "From SaaS Recalibration to the Year of the Agent: Reflecting on 2026’s Biggest AI Storylines",
+      "url": "https://www.vistaequitypartners.com/insights/reflecting-on-2026-biggest-ai-storylines/",
+      "topic": "产品竞争与企业采用",
+      "source": "Vista Equity Partners",
+      "author": "作者未确认",
+      "publishedAt": "2026-12-17",
+      "readingMinutes": 10,
+      "summary": "Vista 将企业软件市场波动与 AI 采用趋势并置，认为流程上下文、治理机制和客户关系可能帮助现有软件吸收 AI 能力。市场价格变化无法直接说明产品效果，投资机构的立场和数据口径需要纳入解读。",
+      "keyPoints": [
+        "流程上下文与治理能力会影响采用",
+        "资本市场预期与业务价值分别衡量",
+        "用真实任务检验嵌入式助手的效果"
+      ],
+      "whyRead": "为评估企业软件的数据与流程优势提供可转化为试验的战略假设。"
+    }
+  ],
+  "fullText": "# AI 阅读札记｜2026-12-26\n\n## 本期导读\n\n这期从三个层面看 Agent 产品：系统怎样吸收使用经验，用户怎样找到并继续自己的工作，企业软件怎样把现有流程与数据转化为 AI 功能的优势。三篇分别来自工程案例、设计随笔和行业评论，证据强度各有不同。阅读时间含案例或图表细读。\n\n| 文章 | 方向 | 发布日期 | 预计阅读 |\n|---|---|---|---|\n| [分析 Agent 怎样在两次请求之间学习？](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/) | 反馈闭环与知识维护 | 2026-12-22 | 约 7 分钟 |\n| [Agent 工作台需要哪些用户能理解的对象？](https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system) | 信息架构与按需界面 | 2026-12-14 | 约 7 分钟 |\n| [企业软件接入 Agent 后，哪些优势还能保留？](https://www.vistaequitypartners.com/insights/reflecting-on-2026-biggest-ai-storylines/) | 产品竞争与企业采用 | 2026-12-17 | 约 10 分钟 |\n\n## ① 分析 Agent 怎样在两次请求之间学习？\n\nTobias Tschuemperlin｜The GitHub Blog｜2026-12-22｜原站标注 6 分钟，含案例细读约 7 分钟。[What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)\n\n**核心观点与方法。** GitHub 的分析 Agent Qubot 把改进工作安排在请求之间。一项夜间任务从历史查询中筛选成功且有分析价值的做法，对同类查询去重，按复用情况、新鲜度和成本排序，再把查询转成可按意图搜索的示例。另一项每周任务从运行记录中寻找重复失败，核对现有目录和技能说明，再通过拉取请求提出修订。两项任务分别沉淀可参考的例子和需要评审的规则变更。\n\n**数据、案例与局限。** 在功能开关对照的离线测试中，开启查询示例库后，难题准确率提高约 20 个百分点，响应时间没有明显增加。另一个公开案例是过期的表路径：Agent 每次都靠重试完成了任务，用户几乎察觉不到问题。汇总运行记录后，团队才发现目录说明需要更新。原文给出的是单一系统的难题分组结果，周度修订流程没有单独公布量化收益。查询被频繁复用，也可能只是组织惯例，仍需检查它是否符合当前定义。\n\n**为什么值得一读。** 产品评审可以把“最终成功”和“首次成功”分开。假设一个报表助手最终总能通过重试交付，同类重试仍会消耗时间与计算资源。可以先依据重复频率选出一类故障，将其转成固定回归用例，再由负责人核准规则变更。这样能检验系统是否减少了返工，而不是仅统计新增了多少知识条目。\n\n## ② Agent 工作台需要哪些用户能理解的对象？\n\nLuke Wroblewski｜LukeW｜2026-12-14｜约 7 分钟，含图例细读。[Concepts in an Agentic Operating System](https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system)\n\n**核心观点与方法。** 作者用传统操作系统的心智模型做类比。用户理解的是应用、文件与界面，底层调度可以由系统处理。面对 Agent 产品里的会话、项目、技能和连接器，他提出把用户常打交道的对象收敛为负责协调工作的 Agent、可以留存和共享的材料，以及根据任务出现的界面。\n\n**案例与局限。** 文中用天气查询说明按需界面的价值：用户问某个时点会不会下雨，系统可以调出对应图表并突出该时点。由此可区分两类设计对象。任务过程中的界面可以随当前步骤变化，用户日后还要查阅或分享的成果则需要稳定入口。文章以概念类比与产品示例为主，未提供可用性实验数据，也未验证实时生成界面的延迟、可访问性和错误恢复。\n\n**为什么值得一读。** 可以用这篇文章审查操作入口是否泄露了太多实现概念。假设用户委托助手比较三个供应商，完成后应当能够直接找到比较表、查看引用和接续编辑。可用性测试可以让参与者次日回访，记录他们找到成果的时间、选择的入口，以及是否误以为关闭对话会丢失结果。\n\n## ③ 企业软件接入 Agent 后，哪些优势还能保留？\n\n作者未确认｜Vista Equity Partners｜2026-12-17｜约 10 分钟。[From SaaS Recalibration to the Year of the Agent: Reflecting on 2026’s Biggest AI Storylines](https://www.vistaequitypartners.com/insights/reflecting-on-2026-biggest-ai-storylines/)\n\n**核心观点与方法。** 这篇年终评论将年初对 SaaS 被替代的预期，与后续市场和采用信号对读。Vista 认为，企业软件供应商拥有流程上下文、现成的治理边界和客户关系，能够把 AI 嵌入实际工作。它同时指出，缺少业务上下文和工作流集成的工具更难说明自己的长期价值。\n\n**数据、案例与局限。** 文中按其引用口径估算，公开企业 SaaS 公司在 2026 年第一季度约损失 1 万亿美元市值，到 9 月末软件股已收复约 94% 的跌幅。市场数据反映预期变化，不能据此推定 AI 功能改善了留存或利润。这是投资机构的行业判断，引用的市场数据、第三方预测及其所投企业的案例各有不同口径，且机构对企业软件板块有直接利益。\n\n**为什么值得一读。** 文章能帮助团队把“有行业数据”变成可检验的主张。以通用采购软件为例，可比较嵌入式助手和独立工具处理异常订单的效果，检查数据是否新鲜、权限能否正确继承、人工是否容易接手，并记录符合规则的处理比例和复核耗时。只有当这些条件改善了交付结果，现有工作流才构成可验证的产品优势。\n\n## 三篇对照\n\n| 层面 | 优先回答的问题 | 可观察的指标 |\n|---|---|---|\n| 系统改进 | 重复失败能否变成经过验证的修订？ | 首次成功率、同类问题复发率 |\n| 用户体验 | 用户能否找到、理解并继续已有工作？ | 成果重新定位耗时、任务接续成功率 |\n| 产品策略 | 嵌入现有流程能否持续改善交付？ | 合规处理比例、人工复核耗时 |\n\n## 综合总结\n\n选一个高频任务，先检查 Agent 遇到重复故障后是否更稳定，再让用户隔天找回成果并继续处理，最后用现有人工流程作对照，衡量获得合格结果的总投入。三个环节分别回答系统是否在改进、用户能否使用这种改进，以及改进是否值得投入。\n\n站内跨日期搜索涵盖文章元数据与摘要，完整解读按日期加载。"
+}
