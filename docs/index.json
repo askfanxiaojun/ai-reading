@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-26T07:02:13+08:00",
+  "updatedAt": "2026-12-27T07:01:58+08:00",
   "days": [
+    {
+      "date": "2026-12-27",
+      "intro": "模型测得更强，用户仍可能不愿分享足够的上下文，企业也未必因此获得更快的交付。本期三篇分别讨论模型选型、隐私交互和企业采用。",
+      "path": "archive/2026/12/2026-12-27.json",
+      "revision": "2026-12-27T07:01:58+08:00",
+      "articles": [
+        {
+          "id": "https://www.uber.com/us/en/blog/uber-swe-benchmark",
+          "title": "用真实任务选模型：Uber 如何评测编码 Agent",
+          "originalTitle": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
+          "url": "https://www.uber.com/us/en/blog/uber-swe-benchmark/",
+          "topic": "模型选型与评测",
+          "source": "Uber Engineering",
+          "author": "Uday Kiran Medisetty、Johannes Gehrke、Qiushen Wang、Peng Liu、Zheng Tang、Daniel Yao",
+          "publishedAt": "2026-12-16",
+          "readingMinutes": 17,
+          "summary": "Uber 从三套代码仓库中已合并的变更提取 1,075 道任务，在固定环境中评测 19 个模型。先检查构建、功能、回归和改动范围，再给通过的补丁评质量分，同时实测每次任务成本。相近的分数可能对应明显不同的成本，测试结果也随仓库变化。",
+          "keyPoints": [
+            "用真实历史任务和固定环境做对照",
+            "同时报告通过率、通过后的质量及实际成本",
+            "将结果限定在评测任务和运行条件内"
+          ],
+          "whyRead": "提供一套可以迁移到文档处理或客服场景的模型采购评测方法，可以避免用平均榜单分数或标价替代业务结果。"
+        },
+        {
+          "id": "https://www.sciencedirect.com/science/article/pii/S3050741326000613",
+          "title": "在发送之前，让用户调整 AI 能看到哪些信息",
+          "originalTitle": "User-centric Privacy-Utility Trade-off Control via a 2D Palette for Web-based LLM Interactions",
+          "url": "https://www.sciencedirect.com/science/article/pii/S3050741326000613",
+          "topic": "隐私交互设计",
+          "source": "Design and Artificial Intelligence",
+          "author": "Shuning Zhang、Xin Yi、Haobin Xing、Lyumanshan Ye、Yongquan Hu、Hewu Li",
+          "publishedAt": "2026-12-17",
+          "readingMinutes": 18,
+          "summary": "研究团队用 212 份有效问卷了解用户对不同信息的敏感度和效用判断，再用二维面板让用户在发送前选择隐私与效用的取舍。36 人对照实验显示，原型缩短修改时间，提高感知回答质量和偏好。实验评价的是特定任务中的交互体验。",
+          "keyPoints": [
+            "信息敏感度与任务效用随情境改变",
+            "发送前展示处理结果并允许用户调整",
+            "分别测量交互体验和实际披露风险"
+          ],
+          "whyRead": "适合用于讨论如何把抽象权限做成可理解的发送前预览，并设计可验证的可用性任务。"
+        },
+        {
+          "id": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+          "title": "AI 越来越便宜，为什么企业仍难以深度采用？",
+          "originalTitle": "If AI is so good, why is no one using it?",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+          "topic": "采用策略与流程改造",
+          "source": "The Guardian",
+          "author": "Eduardo Porter",
+          "publishedAt": "2026-12-26",
+          "readingMinutes": 8,
+          "summary": "Porter 对照 OECD 的质量调整后任务成本与美国企业调查，指出能力和价格进步与企业深度采用之间仍有距离。数据治理、产出复核与职责调整会影响局部提速能否传导到整体业务。调查揭示采用的分布，具体机制仍要在流程里验证。",
+          "keyPoints": [
+            "区分试用、经常使用和嵌入核心流程",
+            "局部提速可能被下游瓶颈抵消",
+            "用端到端结果验证采用价值"
+          ],
+          "whyRead": "能帮助团队把试点目标从上线数量和使用次数改成合格交付耗时及复核负担。"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "intro": "本期讨论 Agent 的离线改进、工作台信息架构与企业软件的竞争优势。",
