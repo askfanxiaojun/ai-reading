@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "intro": "模型测得更强，用户仍可能不愿分享足够的上下文，企业也未必因此获得更快的交付。本期三篇分别讨论模型选型、隐私交互和企业采用。",
+  "articles": [
+    {
+      "id": "https://www.uber.com/us/en/blog/uber-swe-benchmark",
+      "title": "用真实任务选模型：Uber 如何评测编码 Agent",
+      "originalTitle": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
+      "url": "https://www.uber.com/us/en/blog/uber-swe-benchmark/",
+      "topic": "模型选型与评测",
+      "source": "Uber Engineering",
+      "author": "Uday Kiran Medisetty、Johannes Gehrke、Qiushen Wang、Peng Liu、Zheng Tang、Daniel Yao",
+      "publishedAt": "2026-12-16",
+      "readingMinutes": 17,
+      "summary": "Uber 从三套代码仓库中已合并的变更提取 1,075 道任务，在固定环境中评测 19 个模型。先检查构建、功能、回归和改动范围，再给通过的补丁评质量分，同时实测每次任务成本。相近的分数可能对应明显不同的成本，测试结果也随仓库变化。",
+      "keyPoints": [
+        "用真实历史任务和固定环境做对照",
+        "同时报告通过率、通过后的质量及实际成本",
+        "将结果限定在评测任务和运行条件内"
+      ],
+      "whyRead": "提供一套可以迁移到文档处理或客服场景的模型采购评测方法，可以避免用平均榜单分数或标价替代业务结果。"
+    },
+    {
+      "id": "https://www.sciencedirect.com/science/article/pii/S3050741326000613",
+      "title": "在发送之前，让用户调整 AI 能看到哪些信息",
+      "originalTitle": "User-centric Privacy-Utility Trade-off Control via a 2D Palette for Web-based LLM Interactions",
+      "url": "https://www.sciencedirect.com/science/article/pii/S3050741326000613",
+      "topic": "隐私交互设计",
+      "source": "Design and Artificial Intelligence",
+      "author": "Shuning Zhang、Xin Yi、Haobin Xing、Lyumanshan Ye、Yongquan Hu、Hewu Li",
+      "publishedAt": "2026-12-17",
+      "readingMinutes": 18,
+      "summary": "研究团队用 212 份有效问卷了解用户对不同信息的敏感度和效用判断，再用二维面板让用户在发送前选择隐私与效用的取舍。36 人对照实验显示，原型缩短修改时间，提高感知回答质量和偏好。实验评价的是特定任务中的交互体验。",
+      "keyPoints": [
+        "信息敏感度与任务效用随情境改变",
+        "发送前展示处理结果并允许用户调整",
+        "分别测量交互体验和实际披露风险"
+      ],
+      "whyRead": "适合用于讨论如何把抽象权限做成可理解的发送前预览，并设计可验证的可用性任务。"
+    },
+    {
+      "id": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "title": "AI 越来越便宜，为什么企业仍难以深度采用？",
+      "originalTitle": "If AI is so good, why is no one using it?",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "topic": "采用策略与流程改造",
+      "source": "The Guardian",
+      "author": "Eduardo Porter",
+      "publishedAt": "2026-12-26",
+      "readingMinutes": 8,
+      "summary": "Porter 对照 OECD 的质量调整后任务成本与美国企业调查，指出能力和价格进步与企业深度采用之间仍有距离。数据治理、产出复核与职责调整会影响局部提速能否传导到整体业务。调查揭示采用的分布，具体机制仍要在流程里验证。",
+      "keyPoints": [
+        "区分试用、经常使用和嵌入核心流程",
+        "局部提速可能被下游瓶颈抵消",
+        "用端到端结果验证采用价值"
+      ],
+      "whyRead": "能帮助团队把试点目标从上线数量和使用次数改成合格交付耗时及复核负担。"
+    }
+  ],
+  "fullText": "# AI 阅读札记｜2026-12-27\n\n## 本期导读\n\n模型测得更强，用户仍可能不愿分享足够的上下文，企业也未必因此获得更快的交付。本期三篇分别讨论模型选型、隐私交互和企业采用。阅读时间为估算，第二篇按选读章节计算。\n\n| 文章 | 方向 | 发布日期 | 预计阅读 |\n|---|---|---|---|\n| [用真实任务选模型：Uber 如何评测编码 Agent](https://www.uber.com/us/en/blog/uber-swe-benchmark/) | 模型选型与评测 | 2026-12-16 | 约 17 分钟 |\n| [在发送之前，让用户调整 AI 能看到哪些信息](https://www.sciencedirect.com/science/article/pii/S3050741326000613) | 隐私交互设计 | 2026-12-17 | 约 18 分钟，选读 |\n| [AI 越来越便宜，为什么企业仍难以深度采用？](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy) | 采用策略与流程改造 | 2026-12-26 | 约 8 分钟 |\n\n## ① 用真实任务选模型：Uber 如何评测编码 Agent\n\n**作者与来源**　Uday Kiran Medisetty、Johannes Gehrke、Qiushen Wang、Peng Liu、Zheng Tang、Daniel Yao｜Uber Engineering｜2026-12-16｜约 17 分钟。[阅读原文](https://www.uber.com/us/en/blog/uber-swe-benchmark/)\n\n### 核心观点与方法\n\nUber 工程团队从三个代码仓库的已合并变更中提取 1,075 道任务，用同一套流程评测五家供应商的 19 个模型。每道题回到改动前的代码状态，把变更描述改写成任务目标，并校验测试能否区分改动前后的行为。评分先检查构建、功能测试、既有测试与改动范围，再评价通过补丁的质量。这样可以分别看到模型完成了多少任务，以及完成的任务做得有多好。\n\n### 公开案例、数据与局限\n\n一项试测中，补丁功能正确，但改动了 15 个文件，超过该任务的 10 个文件上限，因此没有通过。另一项结果显示，在 Go 仓库里，11 个模型按该评测的置信区间规则并列首位，实际任务成本在得分难以区分的情况下相差超过五倍。结果依赖任务范围、测试覆盖、运行配置与价格口径。评审模型也可能偏好某种写法，所以更换任务分布或评分规则后，应重新比较。\n\n### 为什么值得读\n\n假设一款账单归类助手要更换模型，可以让候选模型处理同一批已完成且可合法复用的任务。先检查金额、归类和重复记录，再评估解释是否便于复核。把失败重试和人工纠错也计入每件合格交付的成本。这样即使两个模型通过率接近，仍能发现哪个方案在日常运行中更省人力。\n\n## ② 在发送之前，让用户调整 AI 能看到哪些信息\n\n**作者与来源**　Shuning Zhang、Xin Yi、Haobin Xing、Lyumanshan Ye、Yongquan Hu、Hewu Li｜Design and Artificial Intelligence｜2026-12-17｜约 18 分钟，建议读摘要及第 4、6、8 节。[阅读原文](https://www.sciencedirect.com/science/article/pii/S3050741326000613)\n\n### 核心观点与方法\n\n研究团队先用 212 份有效问卷了解用户如何判断不同个人信息的敏感度与潜在任务价值，再把两类判断做成可交互的二维面板。用户选择可接受的取舍后，原型会替换相应敏感词，允许用户检查并手动调整发送文本。交互发生在提交前，具体披露哪些信息可以随任务变化。\n\n### 公开案例、数据与局限\n\n研究用工作、学习和生活咨询任务开展 36 人实验，对照滑杆、自动匿名化和另一种隐私保护方案。二维面板缩短了修改时间，用户对回答质量的主观评价和对界面的偏好也更高。样本偏向高校学生，任务集中在文字咨询。偏好和感知质量可以支持交互判断，替换词语后的文本仍需检查组合识别风险。\n\n### 为什么值得读\n\n假设一款写作助手帮助用户润色求职信。预览可以用占位符代替姓名和联系方式，保留与职位匹配有关的经验，并让用户检查整段文字是否依然容易指向具体个人。测试时可以让参与者解释哪些内容即将发送，并记录误披露率、修改用时和润色后的任务完成度。这比询问用户是否喜欢某个隐私控件更接近真实使用结果。\n\n## ③ AI 越来越便宜，为什么企业仍难以深度采用？\n\n**作者与来源**　Eduardo Porter｜The Guardian｜2026-12-26｜约 8 分钟。[阅读原文](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy)\n\n### 核心观点与方法\n\nPorter 把能力和成本趋势与企业采用调查放在一起看，再用技术扩散史解释中间的时间差。即使 AI 缩短了一个步骤，只要输出仍在等待审批或被下游重做，整体交付时间就可能基本不变。流程改造、数据管理与复核成本都会影响采用。\n\n### 公开数据与局限\n\n报道引用 OECD 数据称，按质量调整后的平均任务成本在约 18 个月内下降超过一半。同一篇报道引用的美国企业调查显示，在已部署 AI 的企业中，约 37% 仅少量使用，约 4% 已广泛覆盖业务职能。成本与采用来自不同数据源，口径各异。它们能说明为什么值得进一步调查，单个团队的采用障碍仍需实测。\n\n### 为什么值得读\n\n假设客服团队试点自动生成回复，生成时间从几分钟缩短到几秒，整单仍可能卡在政策复核。试点可以选择规则明确的工单类型，比较上线前后的端到端处理时间、每单复核时间、重开率和重复使用情况。如果下游复核成为瓶颈，下一轮就有依据优先改善证据展示和交接方式。\n\n## 三篇对照\n\n| 方向 | 要回答的问题 | 可以直接观察的结果 |\n|---|---|---|\n| 模型选型 | 在真实任务和既定约束下，哪个方案更划算？ | 验收通过率、通过后的质量、每件合格交付成本 |\n| 隐私交互 | 用户能否理解并调整实际发送的信息？ | 误披露率、修改时间、任务完成度 |\n| 企业采用 | 单步提速能否传导到整条流程？ | 合格交付耗时、人工复核时间、重复使用率 |\n\n## 综合总结\n\n可以用同一条高频工作流串起三篇文章的方法。先用完整任务和统一标准选模型，再观察用户是否能理解并控制数据披露，最后对照既有流程，看复核和返工计入后还省多少时间。三个结果分别支撑模型切换、交互上线和扩大部署的决策。\n\n站内跨日期搜索涵盖文章元数据与摘要，完整解读按日期加载。"
+}
