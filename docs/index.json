@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-27T07:01:58+08:00",
+  "updatedAt": "2026-12-28T06:58:21+08:00",
   "days": [
+    {
+      "date": "2026-12-28",
+      "intro": "本期讨论三种容易被单一指标掩盖的问题：任务成功后有没有留下正确的系统状态，创作时需要看见 AI 的哪些动作，购物推荐有没有偏离用户的硬约束。",
+      "path": "archive/2026/12/2026-12-28.json",
+      "revision": "2026-12-28T06:58:21+08:00",
+      "articles": [
+        {
+          "id": "https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop",
+          "title": "Agent 发布前，该验证哪些真实动作？",
+          "originalTitle": "The hidden bottleneck in agent development: The quality of your feedback loop",
+          "url": "https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop",
+          "topic": "Agent 发布评测",
+          "source": "Box Blog",
+          "author": "Shubhro Roy",
+          "publishedAt": "2026-12-18",
+          "readingMinutes": 10,
+          "summary": "Box 将结果、关键工具行为、实际系统状态和执行开销拆开评测，并用三类测试分别保护稳定能力、探索难题和检验泛化。",
+          "keyPoints": [
+            "核验外部系统最终状态",
+            "对不同用途的测试采用不同规则",
+            "对执行成本与任务成功率并行观察"
+          ],
+          "whyRead": "适合制定 Agent 的上线验收条件，尤其是识别口头完成与实际完成之间的差异。"
+        },
+        {
+          "id": "https://www.sciencedirect.com/science/article/pii/S3050741326000601",
+          "title": "和 AI 一起创作时，哪些进度应该让人看见？",
+          "originalTitle": "Now You Know Me: Exploring Workspace Awareness Information Leveraged and Maintained in Human-AI Creative Collaboration",
+          "url": "https://www.sciencedirect.com/science/article/pii/S3050741326000601",
+          "topic": "人机协作体验",
+          "source": "Design and Artificial Intelligence",
+          "author": "Zhuoyi Cheng、Jiayi Yao、Pei Chen",
+          "publishedAt": "2026-12-15",
+          "readingMinutes": 17,
+          "summary": "研究从现有工具和焦点小组中提取协作信息，再用情境问卷排序。参与者普遍希望了解 AI 正在做什么、准备做什么，对基于推断意图的主动反馈则有分歧。",
+          "keyPoints": [
+            "展示当前操作及下一步计划",
+            "用操作历史辅助理解当前任务",
+            "分别测试主动提示的价值和打断成本"
+          ],
+          "whyRead": "可把抽象的透明度拆成可测试的协作界面元素，比较状态提示和主动建议的实际作用。"
+        },
+        {
+          "id": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935",
+          "title": "购物 Agent 在为谁优化？",
+          "originalTitle": "Your AI Agent Isn’t Working for You",
+          "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+          "topic": "推荐商业激励",
+          "source": "The Atlantic",
+          "author": "Lindsay Owens、Alex Jacquez",
+          "publishedAt": "2026-12-26",
+          "readingMinutes": 9,
+          "summary": "评论讨论成交佣金、赞助推荐与消费者目标可能产生的冲突，并引用购物数据和受控实验区分实际支出差异与推荐偏移。",
+          "keyPoints": [
+            "把商品推荐和平台收益目标分开观察",
+            "区分推荐更贵选项与对同一商品差别定价",
+            "保持用户预算等硬约束可审计"
+          ],
+          "whyRead": "可用于购物与订阅类产品的排序评审，检查商业指标提升有没有伴随用户预算或商品匹配度退化。"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "intro": "模型测得更强，用户仍可能不愿分享足够的上下文，企业也未必因此获得更快的交付。本期三篇分别讨论模型选型、隐私交互和企业采用。",
