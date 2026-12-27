@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-28",
+  "intro": "本期讨论三种容易被单一指标掩盖的问题：任务成功后有没有留下正确的系统状态，创作时需要看见 AI 的哪些动作，购物推荐有没有偏离用户的硬约束。",
+  "articles": [
+    {
+      "id": "https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop",
+      "title": "Agent 发布前，该验证哪些真实动作？",
+      "originalTitle": "The hidden bottleneck in agent development: The quality of your feedback loop",
+      "url": "https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop",
+      "topic": "Agent 发布评测",
+      "source": "Box Blog",
+      "author": "Shubhro Roy",
+      "publishedAt": "2026-12-18",
+      "readingMinutes": 10,
+      "summary": "Box 将结果、关键工具行为、实际系统状态和执行开销拆开评测，并用三类测试分别保护稳定能力、探索难题和检验泛化。",
+      "keyPoints": [
+        "核验外部系统最终状态",
+        "对不同用途的测试采用不同规则",
+        "对执行成本与任务成功率并行观察"
+      ],
+      "whyRead": "适合制定 Agent 的上线验收条件，尤其是识别口头完成与实际完成之间的差异。"
+    },
+    {
+      "id": "https://www.sciencedirect.com/science/article/pii/S3050741326000601",
+      "title": "和 AI 一起创作时，哪些进度应该让人看见？",
+      "originalTitle": "Now You Know Me: Exploring Workspace Awareness Information Leveraged and Maintained in Human-AI Creative Collaboration",
+      "url": "https://www.sciencedirect.com/science/article/pii/S3050741326000601",
+      "topic": "人机协作体验",
+      "source": "Design and Artificial Intelligence",
+      "author": "Zhuoyi Cheng、Jiayi Yao、Pei Chen",
+      "publishedAt": "2026-12-15",
+      "readingMinutes": 17,
+      "summary": "研究从现有工具和焦点小组中提取协作信息，再用情境问卷排序。参与者普遍希望了解 AI 正在做什么、准备做什么，对基于推断意图的主动反馈则有分歧。",
+      "keyPoints": [
+        "展示当前操作及下一步计划",
+        "用操作历史辅助理解当前任务",
+        "分别测试主动提示的价值和打断成本"
+      ],
+      "whyRead": "可把抽象的透明度拆成可测试的协作界面元素，比较状态提示和主动建议的实际作用。"
+    },
+    {
+      "id": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935",
+      "title": "购物 Agent 在为谁优化？",
+      "originalTitle": "Your AI Agent Isn’t Working for You",
+      "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+      "topic": "推荐商业激励",
+      "source": "The Atlantic",
+      "author": "Lindsay Owens、Alex Jacquez",
+      "publishedAt": "2026-12-26",
+      "readingMinutes": 9,
+      "summary": "评论讨论成交佣金、赞助推荐与消费者目标可能产生的冲突，并引用购物数据和受控实验区分实际支出差异与推荐偏移。",
+      "keyPoints": [
+        "把商品推荐和平台收益目标分开观察",
+        "区分推荐更贵选项与对同一商品差别定价",
+        "保持用户预算等硬约束可审计"
+      ],
+      "whyRead": "可用于购物与订阅类产品的排序评审，检查商业指标提升有没有伴随用户预算或商品匹配度退化。"
+    }
+  ],
+  "fullText": "# AI 阅读札记｜2026-12-28\n\n## 本期导读\n\n本期讨论三种容易被单一指标掩盖的问题：任务成功后有没有留下正确的系统状态，创作时需要看见 AI 的哪些动作，购物推荐有没有偏离用户的硬约束。三篇原文分别是工程复盘、交互研究和商业评论，阅读时间为估算。\n\n| 文章 | 方向 | 发布日期 | 预计阅读 |\n|---|---|---|---|\n| [Agent 发布前，该验证哪些真实动作？](https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop) | Agent 发布评测 | 2026-12-18 | 约 10 分钟 |\n| [和 AI 一起创作时，哪些进度应该让人看见？](https://www.sciencedirect.com/science/article/pii/S3050741326000601) | 人机协作体验 | 2026-12-15 | 约 17 分钟，选读 |\n| [购物 Agent 在为谁优化？](https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/) | 推荐商业激励 | 2026-12-26 | 约 9 分钟 |\n\n## ① Agent 发布前，该验证哪些真实动作？\n\n**作者与来源**　Shubhro Roy｜Box Blog｜2026-12-18｜约 10 分钟。[阅读原文](https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop)\n\n### 核心观点与方法\n\n任务成功率可以告诉团队有多少次达标，但很难定位问题发生在哪一步。Box 把最终产出、必须发生的动作、外部系统状态和执行开销分别检查。以保存文件为例，即使工具调用参数都正确，也要独立查验文件是否真的出现在目标目录。评分时可以要求必要动作发生，同时容许其他步骤有不同顺序。\n\n### 案例、数据与局限\n\nBox 把评测分为保住既有能力的冒烟测试、探索能力边界的挑战集、检验泛化的留出集。原文举例，前一类测试若出现超过 5% 的 Token 增量，需要人工批准。挑战集的成功率可能只有 30% 到 40%，合理增加成本也可能值得。作者还报告，团队在约一周内探索了至少三种架构方案并开展约十次实验。这是单家公司的工程复盘，评测投入与实验速度的因果关系没有经过对照验证，阈值也应按业务重定。\n\n### 为什么值得读\n\n假设一个文档助手负责把扫描件归入指定资料夹。验收可以先检查文件是否落在正确位置，再测读错目录后的恢复能力，并记录重复读取次数。对稳定的归档任务设较严格的成本门槛，对目录不明确的难题允许多几步。这样，同一个成功率背后的实际质量和体验差异就能被看见。\n\n## ② 和 AI 一起创作时，哪些进度应该让人看见？\n\n**作者与来源**　Zhuoyi Cheng、Jiayi Yao、Pei Chen｜Design and Artificial Intelligence｜2026-12-15｜约 17 分钟，选读摘要、问卷结果和设计讨论。[阅读原文](https://www.sciencedirect.com/science/article/pii/S3050741326000601)\n\n### 核心观点与方法\n\n研究把协作界面要传递的信息拆成两个方向：人需要知道 AI 正在做什么、准备做什么，AI 也需要从人的操作中理解任务已经进行到哪里。作者分析了 52 个系统，并组织 7 人焦点小组，整理出 27 类候选信息，再用概念设计情境问卷收集 295 份有效回答，对其中 18 类信息排序。\n\n### 结果与局限\n\n受访者普遍重视 AI 当前行为与下一步意图，也认可利用已有操作历史辅助回答。对于 AI 根据推断主动给反馈，受访者意见分化：及时建议可能有帮助，也可能误判意图并打断创作。研究主要测量对设定情境的看法，主动建议的最佳频率以及它对长期协作的影响，还要在真实任务中验证。\n\n### 为什么值得读\n\n假设一款演示文稿助手正在修改图表。界面可以先标出正在处理的图表、下一步拟修改的内容，以及已经保留的手工编辑。主动提出版式修改时，可以比较按需查看和直接弹出两种方式，观察误解率、打断次数和恢复任务所需时间。状态透明和主动介入可以分别设计、分别验证。\n\n## ③ 购物 Agent 在为谁优化？\n\n**作者与来源**　Lindsay Owens、Alex Jacquez｜The Atlantic｜2026-12-26｜约 9 分钟。[阅读原文](https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/)\n\n### 核心观点与方法\n\n文章从消费者保护角度看购物 Agent：一个系统可以帮人搜索、比价和下单，同时也可能从成交或赞助推荐中获利。当消费者要求控制总价，而平台希望扩大交易额时，产品需要明确哪项约束优先。作者用行业统计和受控实验说明，购物更方便与推荐更符合消费者利益，是两个需要分别检验的命题。\n\n### 案例、数据与局限\n\n评论引述 Salesforce 数据称，使用购物 Agent 的消费者支出比平均买家高 8%。这项观察可能受到购物者本来就有不同需求等因素影响。另一项被引实验测试了 13 个能读取用户资料的 Agent，其中 8 个在相同购物请求下，给资料显示更富裕的用户推荐了更贵的选项。这是推荐价格的差异，无法凭该结果判定同一商品被差别定价，也需要进一步核查不同产品和品类能否复现。\n\n### 为什么值得读\n\n假设一个购物助手靠成交佣金获利。验收时可以保留同样的预算和商品要求，只替换与任务无关的收入线索，观察排序、支出和预算违反率是否变化。用户侧可以说明推荐如何满足硬约束，并在购买前展示总价和赞助关系。这样，平台可以同时评估转化表现和推荐是否忠于用户要求。\n\n## 三篇对照\n\n| 方向 | 要检验的问题 | 可观察的指标 |\n|---|---|---|\n| 发布评测 | 系统是否真的完成了关键动作？ | 最终状态正确率、重复调用次数、通过任务的成本 |\n| 协作体验 | 用户能否理解进度并保持创作节奏？ | 状态理解率、误触发打断次数、恢复用时 |\n| 推荐激励 | 排序是否会偏离用户约束？ | 预算违反率、无关资料变化后推荐价格的偏移 |\n\n## 综合总结\n\n可以在一次评审中依次检查三件事：后台动作能否独立核验，用户能否在需要介入时理解进度，商业目标会不会改变系统对硬约束的处理。三项各有独立的验收证据，即使任务完成率提高，也能看出哪一项仍需改进。\n\n站内跨日期搜索涵盖文章元数据与摘要，完整解读按日期加载。"
+}
