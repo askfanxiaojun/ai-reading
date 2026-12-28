@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-28T06:58:21+08:00",
+  "updatedAt": "2026-12-29T07:00:42+08:00",
   "days": [
+    {
+      "date": "2026-12-29",
+      "intro": "本期从三个问题看 AI 产品怎样交付结果：系统能否在稳定环境里学习，用户能否快速复核并行产出，交易双方能否用同一标准验收。",
+      "path": "archive/2026/12/2026-12-29.json",
+      "revision": "2026-12-29T07:00:42+08:00",
+      "articles": [
+        {
+          "id": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+          "title": "怎样用线上记录训练一个多步 Agent？",
+          "originalTitle": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "topic": "模型能力落地",
+          "source": "AWS Machine Learning Blog",
+          "author": "Youzhi Luo、Achint Naveen、Sean Lu、Danylo Vashchilenko、Panpan Xu",
+          "publishedAt": "2026-12-22",
+          "readingMinutes": 12,
+          "summary": "案例将线上告警调查记录转化为可回放环境，再先后比较提示词优化和多轮强化学习。组合方案在影子环境中覆盖了既有 Agent 判定的更多事故，但参照来自旧系统。",
+          "keyPoints": [
+            "冻结数据以便复现",
+            "用影子流量核对线下结果",
+            "将参考系统一致性与人工确认的准确率分开"
+          ],
+          "whyRead": "同一篇文章交代了改提示词、做训练、测线上流量各自承担的工作，适合制定分阶段投入方案。"
+        },
+        {
+          "id": "https://hugobowne.substack.com/p/attention-surfaces-not-decision-inboxes",
+          "title": "多个 Agent 同时交付，用户先看什么？",
+          "originalTitle": "Attention Surfaces, Not Decision Inboxes: Agentic UX Beyond Chat",
+          "url": "https://hugobowne.substack.com/p/attention-surfaces-not-decision-inboxes",
+          "topic": "任务复核体验",
+          "source": "Vanishing Gradients",
+          "author": "Hugo Bowne-Anderson、Eleanor Berger",
+          "publishedAt": "2026-12-24",
+          "readingMinutes": 13,
+          "summary": "两位作者讨论 Agent 并行产出后人的复核瓶颈，并用队列、项目看板和交互页面说明同一批工作可以按不同任务组织。底层状态要可靠，展示形式可以随需求调整。",
+          "keyPoints": [
+            "区分任务生产和人工复核",
+            "针对比较、审批和跟进选择不同界面",
+            "让多种视图共享同一任务状态"
+          ],
+          "whyRead": "可把设计评审从生成内容的数量移到单次复核的用时、关键判断遗漏和任务回写上。"
+        },
+        {
+          "id": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1998977/full",
+          "title": "AI 按结果收费，先算清谁来验收",
+          "originalTitle": "From silicon to boardroom: a multi-layer techno-economic framework for generative AI monetization",
+          "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1998977/full",
+          "topic": "产品定价与验收",
+          "source": "Frontiers in Artificial Intelligence",
+          "author": "Vipin Singh、Mrinal Ahlawat、Susmita Singh",
+          "publishedAt": "2026-12-16",
+          "readingMinutes": 18,
+          "summary": "作者把推理成本、结果核验成本和责任风险放进同一框架，并分析 32 项商业供给。若成功可低成本、独立地认定，结果计费更易操作。昂贵或有争议的验收会限制其适用性。",
+          "keyPoints": [
+            "将执行成本和验收成本分别核算",
+            "优先选在合同中可清晰定义的结果",
+            "把公开合同的样本规律与普遍因果结论区分开"
+          ],
+          "whyRead": "为设计收费单位和试点指标提供同一套可操作的验收标准。"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "intro": "本期讨论三种容易被单一指标掩盖的问题：任务成功后有没有留下正确的系统状态，创作时需要看见 AI 的哪些动作，购物推荐有没有偏离用户的硬约束。",
