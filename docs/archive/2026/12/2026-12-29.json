@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-29",
+  "intro": "本期从三个问题看 AI 产品怎样交付结果：系统能否在稳定环境里学习，用户能否快速复核并行产出，交易双方能否用同一标准验收。",
+  "articles": [
+    {
+      "id": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "title": "怎样用线上记录训练一个多步 Agent？",
+      "originalTitle": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "topic": "模型能力落地",
+      "source": "AWS Machine Learning Blog",
+      "author": "Youzhi Luo、Achint Naveen、Sean Lu、Danylo Vashchilenko、Panpan Xu",
+      "publishedAt": "2026-12-22",
+      "readingMinutes": 12,
+      "summary": "案例将线上告警调查记录转化为可回放环境，再先后比较提示词优化和多轮强化学习。组合方案在影子环境中覆盖了既有 Agent 判定的更多事故，但参照来自旧系统。",
+      "keyPoints": [
+        "冻结数据以便复现",
+        "用影子流量核对线下结果",
+        "将参考系统一致性与人工确认的准确率分开"
+      ],
+      "whyRead": "同一篇文章交代了改提示词、做训练、测线上流量各自承担的工作，适合制定分阶段投入方案。"
+    },
+    {
+      "id": "https://hugobowne.substack.com/p/attention-surfaces-not-decision-inboxes",
+      "title": "多个 Agent 同时交付，用户先看什么？",
+      "originalTitle": "Attention Surfaces, Not Decision Inboxes: Agentic UX Beyond Chat",
+      "url": "https://hugobowne.substack.com/p/attention-surfaces-not-decision-inboxes",
+      "topic": "任务复核体验",
+      "source": "Vanishing Gradients",
+      "author": "Hugo Bowne-Anderson、Eleanor Berger",
+      "publishedAt": "2026-12-24",
+      "readingMinutes": 13,
+      "summary": "两位作者讨论 Agent 并行产出后人的复核瓶颈，并用队列、项目看板和交互页面说明同一批工作可以按不同任务组织。底层状态要可靠，展示形式可以随需求调整。",
+      "keyPoints": [
+        "区分任务生产和人工复核",
+        "针对比较、审批和跟进选择不同界面",
+        "让多种视图共享同一任务状态"
+      ],
+      "whyRead": "可把设计评审从生成内容的数量移到单次复核的用时、关键判断遗漏和任务回写上。"
+    },
+    {
+      "id": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1998977/full",
+      "title": "AI 按结果收费，先算清谁来验收",
+      "originalTitle": "From silicon to boardroom: a multi-layer techno-economic framework for generative AI monetization",
+      "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1998977/full",
+      "topic": "产品定价与验收",
+      "source": "Frontiers in Artificial Intelligence",
+      "author": "Vipin Singh、Mrinal Ahlawat、Susmita Singh",
+      "publishedAt": "2026-12-16",
+      "readingMinutes": 18,
+      "summary": "作者把推理成本、结果核验成本和责任风险放进同一框架，并分析 32 项商业供给。若成功可低成本、独立地认定，结果计费更易操作。昂贵或有争议的验收会限制其适用性。",
+      "keyPoints": [
+        "将执行成本和验收成本分别核算",
+        "优先选在合同中可清晰定义的结果",
+        "把公开合同的样本规律与普遍因果结论区分开"
+      ],
+      "whyRead": "为设计收费单位和试点指标提供同一套可操作的验收标准。"
+    }
+  ],
+  "fullText": "# AI 阅读札记｜2026-12-29\n\n## 本期导读\n\n本期从三个问题看 AI 产品怎样交付结果：系统能否在稳定环境里学习，用户能否快速复核并行产出，交易双方能否用同一标准验收。阅读时间为估算，第三篇按选读章节计算。\n\n| 文章 | 方向 | 发布日期 | 预计阅读 |\n|---|---|---|---|\n| [怎样用线上记录训练一个多步 Agent？](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/) | 模型能力落地 | 2026-12-22 | 约 12 分钟 |\n| [多个 Agent 同时交付，用户先看什么？](https://hugobowne.substack.com/p/attention-surfaces-not-decision-inboxes) | 任务复核体验 | 2026-12-24 | 约 13 分钟 |\n| [AI 按结果收费，先算清谁来验收](https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1998977/full) | 产品定价与验收 | 2026-12-16 | 约 18 分钟，选读 |\n\n## ① 怎样用线上记录训练一个多步 Agent？\n\n**作者与来源**　Youzhi Luo、Achint Naveen、Sean Lu、Danylo Vashchilenko、Panpan Xu｜AWS Machine Learning Blog｜2026-12-22｜约 12 分钟。[阅读原文](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/)\n\n### 核心观点与方法\n\nZuora 的告警调查 Agent 要在不断变化的数据库里多次取数。团队给历史会话制作数据快照，重放这些任务时，候选配置面对的是同一批输入。先根据运行记录优化系统提示词，再用可回放环境做多轮强化学习，最后在影子环境接收真实请求。影子结果用于比较，值班人员仍使用原系统的输出。\n\n### 数据与局限\n\n在在线影子测试中，基线模型标出的事件覆盖了原系统所判 P2 事件的 45.3%。仅优化提示词时是 60.0%，仅做多轮强化学习时是 89.7%，两者并用是 93.3%。这个口径允许候选模型将原 P2 事件标成 P3 或 P4，衡量的是有没有发现它。原系统判断充当参照，缺少大规模人工真值，因此这组结果无法直接回答真实事故召回率、严重级别的准确率或误报成本。文章是厂商与客户的联合案例。\n\n### 为什么值得读\n\n假设库存异常助手需要更换底层模型，可以先固定历史库存和日志，让新旧配置面对相同的数据，再用少量人工复核样本校准旧系统的判断。试点可同时记录漏报、误报和每条告警的复核时间。若提示词修改已经达到业务门槛，就有了评估训练投入是否划算的依据。\n\n## ② 多个 Agent 同时交付，用户先看什么？\n\n**作者与来源**　Hugo Bowne-Anderson、Eleanor Berger｜Vanishing Gradients｜2026-12-24｜约 13 分钟，阅读正文，不含附录提示词。[阅读原文](https://hugobowne.substack.com/p/attention-surfaces-not-decision-inboxes)\n\n### 核心观点与方法\n\n后台 Agent 可以并行产出，人却仍需逐项阅读、判断和复核。作者列出优先队列、项目看板、交互式对照页面等形式，并主张让展示随当前判断变化。遇到跨项目取舍时可以看全局，遇到细节审阅时可以就地操作。不同视图应引用同一份任务记录，保存决定和状态的地方需要稳定。\n\n### 案例与局限\n\n一位作者把其他应用里的待办汇总成单一列表，另一位更偏好能直接编辑的画布。文章还给出一个思想实验：两套系统的成功率都是 70%，一个稳定在同一批任务上表现良好，另一个的失败散布在各类任务中。后者的输出更难事先划分为可放行与需复核。这里的比例用于说明概念，文中示例主要来自实践经验，界面形态对复核效率的影响仍有待对照实验。文章附有作者自己的课程推广。\n\n### 为什么值得读\n\n假设文档助手同时整理多份访谈，可以把证据冲突集中到一个对照页，把资料缺失放入待办，并在原文旁接受或退回结论。测试时用同一批输出对照普通聊天记录，比较找到冲突、作出判断和回写结果所需的时间，再记录有多少冲突被遗漏。\n\n## ③ AI 按结果收费，先算清谁来验收\n\n**作者与来源**　Vipin Singh、Mrinal Ahlawat、Susmita Singh｜Frontiers in Artificial Intelligence｜2026-12-16｜约 18 分钟，选读摘要、第 7 节和表 10。[阅读原文](https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1998977/full)\n\n### 核心观点与方法\n\n论文把算力、模型架构、推理方式、结果核验和责任风险放在同一框架里。为一件合格结果收费之前，双方要能定义成功，还要算清生成、失败尝试和验收的成本。若结果容易被独立确认，按结果结算更可行。验收依赖昂贵的人工判断时，用量或混合计费可能更易执行。\n\n### 数据与局限\n\n作者依据公开商业材料整理了 32 项生成式 AI 产品或服务。其样本中的纯结果付费方案出现在具备外部自动核验条件的场景。第 7 节还用假设的生成成本、成功率和售价比较不同验收条件。样本能说明公开合同中可观察到的模式，不能据此估计全行业的利润，也无法排除私下合同采用其他模式。\n\n### 为什么值得读\n\n假设企业采购一款票据结构化工具，合同可以定义一张合格票据必须通过金额校验、字段核对和去重。试点同时记录每张票的处理成本、人工抽检时间和拒付争议。若最贵的环节是人工确认，应先完善验收规则，再决定按张、按量或按合格结果收费。\n\n## 三篇对照\n\n| 方向 | 要回答的问题 | 可以观察的指标 |\n|---|---|---|\n| 模型能力 | 改变哪一环能稳定改善任务表现？ | 影子测试表现、人工核实的漏报与误报 |\n| 复核体验 | 人能否快速找到需要判断的内容？ | 复核耗时、关键冲突遗漏率 |\n| 产品定价 | 合格结果能否被低成本地独立认定？ | 单件验收成本、争议率 |\n\n## 综合总结\n\n在一个小范围试点中，可以沿用同一份合格标准：先据此比较模型，再用它标记需要人工复核的任务，最后检查双方能否据此结算。如果团队连失败样本都无法稳定重放，先补可回放环境。如果复核仍占去大部分时间，就先改善证据呈现和验收规则。\n\n站内跨日期搜索涵盖文章元数据与摘要，完整解读按日期加载。"
+}
