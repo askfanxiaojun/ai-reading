@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-29T07:00:42+08:00",
+  "updatedAt": "2026-12-30T07:02:36+08:00",
   "days": [
+    {
+      "date": "2026-12-30",
+      "intro": "本期看三个产品决策：怎样验证 Agent 的改动经得起后续运行，怎样让模型在界面里提出一个清楚的选择，以及采购 AI 平台时应当保留哪些可迁移的资产。",
+      "path": "archive/2026/12/2026-12-30.json",
+      "revision": "2026-12-30T07:02:36+08:00",
+      "articles": [
+        {
+          "id": "https://arxiv.org/html/2612.37838v1",
+          "title": "Agent 说已完成，系统重启后还算完成吗？",
+          "originalTitle": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+          "url": "https://arxiv.org/html/2612.37838v1",
+          "topic": "生产环境评测",
+          "source": "arXiv",
+          "author": "Shrey Dubey、Moida Praneeth Jain、Kate M. Lubrano、Naman Bhalla、Aishvarya Vishvesh Singh、Manish Shukla、Mark E. Whiting",
+          "publishedAt": "2026-12-22",
+          "readingMinutes": 18,
+          "summary": "PEB 把 41 项工程任务放到持续运行的模拟环境，要求候选 Agent 遵循发布流程，再用重启、定时任务和迟到数据检验结果，并单独计量副作用。自报完成与后续状态存在显著落差。",
+          "keyPoints": [
+            "评测应继续运行到交付之后",
+            "单独记录有害副作用",
+            "允许证据不足时暂缓发布"
+          ],
+          "whyRead": "可用来设计异步任务的验收场景，检验交付能否持续生效。"
+        },
+        {
+          "id": "https://kosuke.ai/blog/generative-ui-for-ai-agents",
+          "title": "给 Agent 一套组件，让它按任务组装操作卡片",
+          "originalTitle": "Generative UI for Agent Decisions",
+          "url": "https://kosuke.ai/blog/generative-ui-for-ai-agents",
+          "topic": "生成式交互设计",
+          "source": "Kosuke Blog",
+          "author": "Luca Scannapieco",
+          "publishedAt": "2026-12-16",
+          "readingMinutes": 12,
+          "summary": "Kosuke 让模型输出符合约定的结构化数据，选择布局、内容块和下一步，由应用完成渲染。公开样例展示了如何把一次任务中断变成一个明确的选择。",
+          "keyPoints": [
+            "把内容选择和界面渲染拆开",
+            "用结构规则约束和校验模型输出",
+            "用任务完成指标检验操作卡片"
+          ],
+          "whyRead": "提供了从业务事件到可操作界面的具体设计，可据此制定组件和动作的边界。"
+        },
+        {
+          "id": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html",
+          "title": "采购 AI 平台时，哪些决策资产要留在自己手里？",
+          "originalTitle": "Rent the AI. Own the Decisions",
+          "url": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html",
+          "topic": "产品采购与迁移",
+          "source": "CIO",
+          "author": "Corey Bakhtiary",
+          "publishedAt": "2026-12-18",
+          "readingMinutes": 12,
+          "summary": "作者通过合成的迁移案例区分通用技术和业务决策资产。原始数据与提示词可导出，并不能保证业务例外、审核依据和评测集可以在另一平台重放。",
+          "keyPoints": [
+            "盘点流程规则、评测与历史决策",
+            "用同一任务验证导出与重放",
+            "把可迁移性纳入采购验收"
+          ],
+          "whyRead": "把平台可替代性从合同表述转化为可演练、可度量的产品要求。"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "intro": "本期从三个问题看 AI 产品怎样交付结果：系统能否在稳定环境里学习，用户能否快速复核并行产出，交易双方能否用同一标准验收。",
