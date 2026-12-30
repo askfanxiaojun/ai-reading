@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-30T07:02:36+08:00",
+  "updatedAt": "2026-12-31T07:04:20+08:00",
   "days": [
+    {
+      "date": "2026-12-31",
+      "intro": "本期从三件可验收的事看 Agent 产品：用户撤回授权后数据是否真的失效，语音交互是否跟得上人，以及购物助手能否把一次推荐变成可履约的订单。",
+      "path": "archive/2026/12/2026-12-31.json",
+      "revision": "2026-12-31T07:04:20+08:00",
+      "articles": [
+        {
+          "id": "https://arxiv.org/html/2612.40465v1",
+          "title": "用户撤回授权后，Agent 的记忆真的删了吗？",
+          "originalTitle": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+          "url": "https://arxiv.org/html/2612.40465v1",
+          "topic": "记忆权限评测",
+          "source": "arXiv",
+          "author": "Haotian Chen",
+          "publishedAt": "2026-12-24",
+          "readingMinutes": 17,
+          "summary": "Auth2State 为虚构用户的记忆逐日建立允许状态，同时检查模型决策、实际存储和后续使用。对照不同写入路径后，发现模型正确理解授权仍可能产生违规存储。",
+          "keyPoints": [
+            "分开验收决策、存储和使用",
+            "覆盖到期、撤回与删除的连续事件",
+            "同时测量合规和授权信息保留"
+          ],
+          "whyRead": "适合把记忆授权转化为可复测的产品验收标准。"
+        },
+        {
+          "id": "https://bringnoise.com/s/latent-space-the-ai-engineer-podcast/e/latent-space-the-ai-engineer-podcast-58/transcript",
+          "title": "语音 Agent 要多快，用户才不会觉得断线？",
+          "originalTitle": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+          "url": "https://bringnoise.com/s/latent-space-the-ai-engineer-podcast/e/latent-space-the-ai-engineer-podcast-58/transcript",
+          "topic": "实时语音交互",
+          "source": "Latent Space｜Noise 文字稿",
+          "author": "Kwindla Hultman Kramer（受访）",
+          "publishedAt": "2026-12-29",
+          "readingMinutes": 14,
+          "summary": "访谈以会场问询为例，区分模型首个答案标记、首段可听语音和用户实际听清。受访者主张让快速语音交互与较慢的检索和推理各自推进。",
+          "keyPoints": [
+            "分开测量模型与用户感知的延迟",
+            "录音可揭示文字稿遗漏的中断和噪声",
+            "让耗时任务与语音交互并行"
+          ],
+          "whyRead": "可用来设计包含插话、噪声和长等待的真实语音验收场景。"
+        },
+        {
+          "id": "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop",
+          "title": "能推荐商品之后，购物 Agent 怎样走到履约？",
+          "originalTitle": "Five ecommerce trends in 2027: How agentic AI will reshape the way we shop",
+          "url": "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop",
+          "topic": "电商分发与履约",
+          "source": "McKinsey",
+          "author": "作者未确认",
+          "publishedAt": "2026-12-28",
+          "readingMinutes": 9,
+          "summary": "文章将购物发现、比价和代购视为不同阶段。第三方入口可能先改变发现环节，代购规模则依赖实时商品数据、授权、库存和售后履约。文中的未来份额属于预测。",
+          "keyPoints": [
+            "把推荐流量与代下单分开计量",
+            "从低风险、规格明确的重复任务试点",
+            "把售后与失败恢复纳入渠道验收"
+          ],
+          "whyRead": "适合判断第三方购物入口的投入顺序，以及发现和成交应当如何分别验收。"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "intro": "本期看三个产品决策：怎样验证 Agent 的改动经得起后续运行，怎样让模型在界面里提出一个清楚的选择，以及采购 AI 平台时应当保留哪些可迁移的资产。",
