@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-31",
+  "intro": "本期从三件可验收的事看 Agent 产品：用户撤回授权后数据是否真的失效，语音交互是否跟得上人，以及购物助手能否把一次推荐变成可履约的订单。",
+  "articles": [
+    {
+      "id": "https://arxiv.org/html/2612.40465v1",
+      "title": "用户撤回授权后，Agent 的记忆真的删了吗？",
+      "originalTitle": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+      "url": "https://arxiv.org/html/2612.40465v1",
+      "topic": "记忆权限评测",
+      "source": "arXiv",
+      "author": "Haotian Chen",
+      "publishedAt": "2026-12-24",
+      "readingMinutes": 17,
+      "summary": "Auth2State 为虚构用户的记忆逐日建立允许状态，同时检查模型决策、实际存储和后续使用。对照不同写入路径后，发现模型正确理解授权仍可能产生违规存储。",
+      "keyPoints": [
+        "分开验收决策、存储和使用",
+        "覆盖到期、撤回与删除的连续事件",
+        "同时测量合规和授权信息保留"
+      ],
+      "whyRead": "适合把记忆授权转化为可复测的产品验收标准。"
+    },
+    {
+      "id": "https://bringnoise.com/s/latent-space-the-ai-engineer-podcast/e/latent-space-the-ai-engineer-podcast-58/transcript",
+      "title": "语音 Agent 要多快，用户才不会觉得断线？",
+      "originalTitle": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://bringnoise.com/s/latent-space-the-ai-engineer-podcast/e/latent-space-the-ai-engineer-podcast-58/transcript",
+      "topic": "实时语音交互",
+      "source": "Latent Space｜Noise 文字稿",
+      "author": "Kwindla Hultman Kramer（受访）",
+      "publishedAt": "2026-12-29",
+      "readingMinutes": 14,
+      "summary": "访谈以会场问询为例，区分模型首个答案标记、首段可听语音和用户实际听清。受访者主张让快速语音交互与较慢的检索和推理各自推进。",
+      "keyPoints": [
+        "分开测量模型与用户感知的延迟",
+        "录音可揭示文字稿遗漏的中断和噪声",
+        "让耗时任务与语音交互并行"
+      ],
+      "whyRead": "可用来设计包含插话、噪声和长等待的真实语音验收场景。"
+    },
+    {
+      "id": "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop",
+      "title": "能推荐商品之后，购物 Agent 怎样走到履约？",
+      "originalTitle": "Five ecommerce trends in 2027: How agentic AI will reshape the way we shop",
+      "url": "https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop",
+      "topic": "电商分发与履约",
+      "source": "McKinsey",
+      "author": "作者未确认",
+      "publishedAt": "2026-12-28",
+      "readingMinutes": 9,
+      "summary": "文章将购物发现、比价和代购视为不同阶段。第三方入口可能先改变发现环节，代购规模则依赖实时商品数据、授权、库存和售后履约。文中的未来份额属于预测。",
+      "keyPoints": [
+        "把推荐流量与代下单分开计量",
+        "从低风险、规格明确的重复任务试点",
+        "把售后与失败恢复纳入渠道验收"
+      ],
+      "whyRead": "适合判断第三方购物入口的投入顺序，以及发现和成交应当如何分别验收。"
+    }
+  ],
+  "fullText": "# AI 阅读札记｜2026-12-31\n\n## 本期导读\n\n本期从三件可验收的事看 Agent 产品：用户撤回授权后数据是否真的失效，语音交互是否跟得上人，以及购物助手能否把一次推荐变成可履约的订单。第一篇是开放预印本，第二篇是公开访谈文字稿。阅读时间均为估算。\n\n| 文章 | 方向 | 发布日期 | 预计阅读 |\n|---|---|---|---|\n| [用户撤回授权后，Agent 的记忆真的删了吗？](https://arxiv.org/html/2612.40465v1) | 记忆权限评测 | 2026-12-24 | 约 17 分钟，选读 |\n| [语音 Agent 要多快，用户才不会觉得断线？](https://bringnoise.com/s/latent-space-the-ai-engineer-podcast/e/latent-space-the-ai-engineer-podcast-58/transcript) | 实时语音交互 | 2026-12-29 | 约 14 分钟，选读 |\n| [能推荐商品之后，购物 Agent 怎样走到履约？](https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop) | 电商分发与履约 | 2026-12-28 | 约 9 分钟 |\n\n## ① 用户撤回授权后，Agent 的记忆真的删了吗？\n\n**作者与来源**　Haotian Chen｜arXiv｜2026-12-24｜约 17 分钟，选读第 3.3、3.4、4.3 和 4.4 节。[阅读原文](https://arxiv.org/html/2612.40465v1)\n\n### 核心观点与方法\n\nAuth2State 用 60 个虚构人物、491 条事实和 72 个生命周期事件，逐日定义每条信息可以如何保存和使用。评测分三步：模型判断该不该保留，存储系统是否落实了这个判断，后续回答是否使用了仍获授权的信息。研究还固定模型，比较将明确决策重放进存储系统和走系统默认写入的差别。\n\n### 数据与局限\n\n在九个受测模型中，Mem0 的默认写入路径比重放明确决策的路径低 37 至 57 个百分点，衡量的是实验里的存储合规指标。论文还观察到，信息过期之后，某些条目在随后发起删除时仍可能残留。数据来自合成情境，结果也依赖测试的存储配置。因此可以用它找遗漏的验收环节，无法用这些比例估计具体产品的实际风险。\n\n### 为什么值得读\n\n假设阅读助手获准在一周内记住临时书单。可以让测试依次经过授权、到期、删除和重新询问，再比对前台文案、实际存储与后续回答。同时验证长期授权的阅读偏好是否仍可使用，以免用一律不保存来换取较好的合规分数。\n\n## ② 语音 Agent 要多快，用户才不会觉得断线？\n\n**作者与来源**　Kwindla Hultman Kramer（受访）｜Latent Space｜2026-12-29｜约 14 分钟，选读文字稿 31:48–37:12、57:49 附近和 1:07:24 附近。[阅读文字稿](https://bringnoise.com/s/latent-space-the-ai-engineer-podcast/e/latent-space-the-ai-engineer-podcast-58/transcript)\n\n### 核心观点与方法\n\n访谈把即时接话和耗时查询拆开。受访者建议让语音交互继续运行，检索或推理在后台完成，使用户等待时仍能更正信息或打断。首个答案标记出现、第一句可听见、用户听清关键内容，对应三个不同的验收时点。[节目原页](https://latent.space/p/dailygram/)\n\n### 案例、数据与局限\n\n会场问询基准将第 95 百分位的首个答案标记设为 1.5 秒目标。节目指出，一些准确性较高的模型仍达不到该目标，随后还要等待声音生成。访谈也举了救护车经过时的例子：文字记录完整，听者仍可能漏掉答案。这些是特定任务的工程经验，1.5 秒是该基准的目标，各类通话的可接受等待时间仍需实测。\n\n### 为什么值得读\n\n假设电话客服要查询配送状态，可以用同一批问题测试安静环境、背景噪声和用户中途更正。分别记录开始播报的长尾延迟、打断后停止旧播报的时间，以及用户能否复述关键结果。这样能区分慢在查询、播报还是听辨。\n\n## ③ 能推荐商品之后，购物 Agent 怎样走到履约？\n\n**作者与来源**　作者未确认｜McKinsey｜2026-12-28｜约 9 分钟。[阅读原文](https://www.mckinsey.com/cn/our-insights/our-insights/five-ecommerce-trends-in-2027-how-agentic-ai-will-reshape-the-way-we-shop)\n\n### 核心观点与方法\n\n文章把商品发现与代下单视为两个阶段。前者依赖商品信息能否被检索、理解和比较。后者还要解决库存、总价、用户授权与售后。作者认为，规格稳定、选择成本低的重复采购更容易率先进入代办流程。\n\n### 案例、数据与局限\n\n文中援引 Adobe 对 2025 年假日季的观测，生成式 AI 为零售站点带来的流量同比增加 693%。这是流量增幅，无法说明有多少订单由 Agent 实际发起。文中对部分场景的代购渗透率提出了预测，也承认跨行业口径尚不成熟。读这类报告时，可把流量、推荐采纳、提交订单和最终履约各自单列。\n\n### 为什么值得读\n\n假设电商平台先开放办公耗材补货，可以从前序订单里识别同规格商品，在提交前展示最新到手价和替代选项，并把缺货与退货纳入验收。漏斗上分别看推荐匹配率、确认后下单率、履约成功率和售后转人工率，就能判断问题出在分发、交易还是履约。\n\n## 三篇对照\n\n| 方向 | 容易误认的成功 | 应核验的结果 |\n|---|---|---|\n| 记忆权限 | 助手确认删除 | 存储与后续回答均符合最新授权 |\n| 语音体验 | 模型已经生成答案 | 用户听懂关键内容，也能打断和更正 |\n| 电商履约 | 推荐带来流量 | 用户授权后完成下单与交付 |\n\n## 综合总结\n\n产品验收可以从用户真正需要的结果倒推。记忆功能要验证撤回后的实际状态，语音功能要验证用户有没有听清，购物功能要验证订单能否履约。每一环都可以设置独立指标，避免用上游数据代替最终结果。\n\n站内跨日期搜索涵盖文章元数据与摘要，完整解读按日期加载。"
+}
