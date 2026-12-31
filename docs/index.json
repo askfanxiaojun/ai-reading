@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2026-12-31T07:04:20+08:00",
+  "updatedAt": "2027-01-01T07:05:10+08:00",
   "days": [
+    {
+      "date": "2027-01-01",
+      "intro": "本期讨论三个产品选择：何时值得为任务做专用 Agent，哪些操作需要人来确认，以及上线后怎样看出功能带来了实际收益。",
+      "path": "archive/2027/01/2027-01-01.json",
+      "revision": "2027-01-01T07:05:10+08:00",
+      "articles": [
+        {
+          "id": "https://arxiv.org/abs/2612.33016",
+          "title": "通用编码 Agent 能替代多少专用工作流？",
+          "originalTitle": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+          "url": "https://arxiv.org/abs/2612.33016",
+          "topic": "Agent 架构选型",
+          "source": "arXiv",
+          "author": "Jiacheng Sang、Shicheng Liu、Marquita Ellis、Monica S. Lam",
+          "publishedAt": "2026-12-20",
+          "readingMinutes": 18,
+          "summary": "在对齐基础模型和评测协议的比较中，Codex 在 20 项非编码基准中有 5 项显著领先、12 项差异未达显著、3 项显著落后。研究适合用来建立通用 Agent 的对照基线，再识别真正需要专用工具或流程的任务。",
+          "keyPoints": [
+            "对齐模型与评分协议",
+            "用任务分组解释胜负",
+            "把生产约束纳入后续验收"
+          ],
+          "whyRead": "能把架构争论转化为一组可复测的产品实验。"
+        },
+        {
+          "id": "https://www.techfun.co.jp/services/magazine/generative-ai/generative-ai-2026-year-in-review.html",
+          "title": "把工作交给 Agent 后，确认弹窗该出现在哪里？",
+          "originalTitle": "激動の2026年、生成AIは「任せる相手」になった ― それでも変わらなかった、権限と人の判断",
+          "url": "https://www.techfun.co.jp/services/magazine/generative-ai/generative-ai-2026-year-in-review.html",
+          "topic": "委托与审批设计",
+          "source": "Tech Fun Magazine",
+          "author": "作者未确认",
+          "publishedAt": "2026-12-25",
+          "readingMinutes": 14,
+          "summary": "文章通过年度案例区分可自动执行、需人工复核和不授予权限的操作，并引用实验讨论重复确认对注意力的影响。",
+          "keyPoints": [
+            "先划清授权范围",
+            "审批时展示动作和影响",
+            "把重复确认造成的漏审纳入测试"
+          ],
+          "whyRead": "可用来审查审批设计是否真的让人作出有效判断。"
+        },
+        {
+          "id": "https://www.decasonic.com/perspectives/ai-ship-day-december-2026",
+          "title": "AI 功能做得更快之后，怎样判断值不值得做？",
+          "originalTitle": "AI Ship Day Recap: December 2026",
+          "url": "https://www.decasonic.com/perspectives/ai-ship-day-december-2026",
+          "topic": "产品投入与反馈",
+          "source": "Decasonic",
+          "author": "Abdul Al Ali、Paul Hsu",
+          "publishedAt": "2026-12-31",
+          "readingMinutes": 7,
+          "summary": "团队复盘介绍了以首个可用产出的时间衡量价值、分别保留 AI 建议和人工修订，以及上线前回放反馈对历史案例的影响。",
+          "keyPoints": [
+            "用可用产出衡量交付速度",
+            "保留原建议与人工修订",
+            "反馈先回放再推广"
+          ],
+          "whyRead": "适合将交付后的反馈变成下一轮产品取舍的依据。"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "intro": "本期从三件可验收的事看 Agent 产品：用户撤回授权后数据是否真的失效，语音交互是否跟得上人，以及购物助手能否把一次推荐变成可履约的订单。",
