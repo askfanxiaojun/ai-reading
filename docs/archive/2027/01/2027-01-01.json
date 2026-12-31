@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "intro": "本期讨论三个产品选择：何时值得为任务做专用 Agent，哪些操作需要人来确认，以及上线后怎样看出功能带来了实际收益。",
+  "articles": [
+    {
+      "id": "https://arxiv.org/abs/2612.33016",
+      "title": "通用编码 Agent 能替代多少专用工作流？",
+      "originalTitle": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+      "url": "https://arxiv.org/abs/2612.33016",
+      "topic": "Agent 架构选型",
+      "source": "arXiv",
+      "author": "Jiacheng Sang、Shicheng Liu、Marquita Ellis、Monica S. Lam",
+      "publishedAt": "2026-12-20",
+      "readingMinutes": 18,
+      "summary": "在对齐基础模型和评测协议的比较中，Codex 在 20 项非编码基准中有 5 项显著领先、12 项差异未达显著、3 项显著落后。研究适合用来建立通用 Agent 的对照基线，再识别真正需要专用工具或流程的任务。",
+      "keyPoints": [
+        "对齐模型与评分协议",
+        "用任务分组解释胜负",
+        "把生产约束纳入后续验收"
+      ],
+      "whyRead": "能把架构争论转化为一组可复测的产品实验。"
+    },
+    {
+      "id": "https://www.techfun.co.jp/services/magazine/generative-ai/generative-ai-2026-year-in-review.html",
+      "title": "把工作交给 Agent 后，确认弹窗该出现在哪里？",
+      "originalTitle": "激動の2026年、生成AIは「任せる相手」になった ― それでも変わらなかった、権限と人の判断",
+      "url": "https://www.techfun.co.jp/services/magazine/generative-ai/generative-ai-2026-year-in-review.html",
+      "topic": "委托与审批设计",
+      "source": "Tech Fun Magazine",
+      "author": "作者未确认",
+      "publishedAt": "2026-12-25",
+      "readingMinutes": 14,
+      "summary": "文章通过年度案例区分可自动执行、需人工复核和不授予权限的操作，并引用实验讨论重复确认对注意力的影响。",
+      "keyPoints": [
+        "先划清授权范围",
+        "审批时展示动作和影响",
+        "把重复确认造成的漏审纳入测试"
+      ],
+      "whyRead": "可用来审查审批设计是否真的让人作出有效判断。"
+    },
+    {
+      "id": "https://www.decasonic.com/perspectives/ai-ship-day-december-2026",
+      "title": "AI 功能做得更快之后，怎样判断值不值得做？",
+      "originalTitle": "AI Ship Day Recap: December 2026",
+      "url": "https://www.decasonic.com/perspectives/ai-ship-day-december-2026",
+      "topic": "产品投入与反馈",
+      "source": "Decasonic",
+      "author": "Abdul Al Ali、Paul Hsu",
+      "publishedAt": "2026-12-31",
+      "readingMinutes": 7,
+      "summary": "团队复盘介绍了以首个可用产出的时间衡量价值、分别保留 AI 建议和人工修订，以及上线前回放反馈对历史案例的影响。",
+      "keyPoints": [
+        "用可用产出衡量交付速度",
+        "保留原建议与人工修订",
+        "反馈先回放再推广"
+      ],
+      "whyRead": "适合将交付后的反馈变成下一轮产品取舍的依据。"
+    }
+  ],
+  "fullText": "# AI 阅读札记｜2027-01-01\n\n## 本期导读\n\n本期讨论三个产品选择：何时值得为任务做专用 Agent，哪些操作需要人来确认，以及上线后怎样看出功能带来了实际收益。前两篇给出选读范围，第三篇原站标注 6 分钟，结合案例细读约 7 分钟。\n\n| 文章 | 方向 | 发布日期 | 预计阅读 |\n|---|---|---|---|\n| [通用编码 Agent 能替代多少专用工作流？](https://arxiv.org/abs/2612.33016) | Agent 架构选型 | 2026-12-20 | 约 18 分钟，选读 |\n| [把工作交给 Agent 后，确认弹窗该出现在哪里？](https://www.techfun.co.jp/services/magazine/generative-ai/generative-ai-2026-year-in-review.html) | 委托与审批设计 | 2026-12-25 | 约 14 分钟，选读 |\n| [AI 功能做得更快之后，怎样判断值不值得做？](https://www.decasonic.com/perspectives/ai-ship-day-december-2026) | 产品投入与反馈 | 2026-12-31 | 约 7 分钟 |\n\n## ① 通用编码 Agent 能替代多少专用工作流？\n\n**作者与来源**　Jiacheng Sang、Shicheng Liu、Marquita Ellis、Monica S. Lam｜arXiv｜2026-12-20｜约 18 分钟，选读摘要与第 4.1 至 4.4 节。[阅读原文](https://arxiv.org/abs/2612.33016)\n\n### 核心观点与方法\n\n研究把通用编码 Agent 用在非编码任务上，和按任务设计的专用 Agent 比较。作者先筛选和验证可复现的专用方案，再对齐基础模型与评分协议，尽量把模型差距和架构差距分开。比较覆盖数据分析、信息检索和科学研究等类型。\n\n### 数据与局限\n\n20 项基准里，Codex 有 5 项显著领先、12 项差异未达统计显著、3 项显著落后。作者还用 Claude Code 在 9 项基准上复测，观察到相似的总体格局。12 项的结果不足以证明两种方案等效。研究比较的是所选基准与配置，对实际部署时的权限、延迟、可审计性和维护成本还需要单独验证。\n\n### 为什么值得读\n\n假设文档产品要自动整理供应商提交的规格资料，可以先让通用 Agent 处理相同样本，再针对它经常漏掉的字段或核验步骤加专用工具。比较合格交付率、人工修订时间和单位成本。只有新增步骤在目标任务上反复带来收益，才有理由长期维护它。\n\n## ② 把工作交给 Agent 后，确认弹窗该出现在哪里？\n\n**作者与来源**　作者未确认｜Tech Fun Magazine｜2026-12-25｜日文原文，约 14 分钟，选读开头及人工确认部分。[阅读原文](https://www.techfun.co.jp/services/magazine/generative-ai/generative-ai-2026-year-in-review.html)\n\n### 核心观点与方法\n\n这篇年度回顾用定时处理文件、整理票据等例子说明，授权可以按操作拆分。归类可以自动执行，提交前可以要求复核，而删除原件可以根本不授权。这样一来，确认界面承担的任务更明确：当操作确实需要决策时，让人看到对象、影响与可选做法。\n\n### 案例、数据与局限\n\n文章引述一项有 1,053 人参与的测试，在重复出现的确认提示里加入一条需要拒绝的操作，只有 13.6% 的参与者发现异常。这是特定的编程实验，不能直接外推到其他审批流程。案例提出的产品问题仍然成立：若所有操作都用同一种提示，用户很难知道哪一次值得仔细看。\n\n### 为什么值得读\n\n假设一款会议助手会整理材料并发给参会者。可以允许它自动归档，发送前则展示收件人、附件和共享范围，永久删除功能另行限制。把测试设成一系列常规动作夹着一次需要认真复核的动作，记录误批准率与每次确认的用时。这样能看出哪些提示干扰了注意力，哪些信息帮助用户做对判断。\n\n## ③ AI 功能做得更快之后，怎样判断值不值得做？\n\n**作者与来源**　Abdul Al Ali、Paul Hsu｜Decasonic｜2026-12-31｜原站 6 分钟，含案例细读约 7 分钟。[阅读原文](https://www.decasonic.com/perspectives/ai-ship-day-december-2026)\n\n### 核心观点与方法\n\n这篇团队复盘建议从决策所需的结果倒推功能投入。作者关注人何时拿到第一份可用于判断的产出，并把 AI 原始建议与人工修订分别保留，方便事后分析差异。把人工反馈推广到更多任务前，可以让变更先在历史案例上运行，检查影响和回退条件。\n\n### 案例、数据与局限\n\n作者报告，当月约 90% 的团队代码提交有 AI 编码 Agent 参与。这说明开发工具已进入日常流程，文章没有给出这项比例与投资回报之间的量化关系。其复盘来自单个团队。可借鉴的是记录建议、修订与结果的方法，收益仍要根据实际任务验证。\n\n### 为什么值得读\n\n假设知识库助手自动给待更新文档排序。可以同时保留它的原排序、编辑调整的原因和之后的实际处理结果，再用旧案例回放新规则。试点比较首次得到可执行清单的时间、不同编辑之间的分歧，以及新规则是否增加了返工。这样能让反馈帮助改进，同时发现偏好被过度放大的情况。\n\n## 三篇对照\n\n| 方向 | 应该比较什么 | 可记录的指标 |\n|---|---|---|\n| 架构选型 | 通用基线与增加专用步骤后的表现 | 合格交付率、修订工时、单位成本 |\n| 委托审批 | 人能否识别真正需要判断的操作 | 误批准率、确认用时 |\n| 投入回报 | 功能和反馈规则是否减少了获取可用结果的时间 | 首个可用产出耗时、返工率 |\n\n## 综合总结\n\n可以选一项每周重复的任务来串起三种方法。先用通用 Agent 跑出可比较的基线，再确定哪些动作必须由人复核。试点时保留 AI 建议和人工修订，观察专用流程是否提高了合格交付率，以及这项收益能否抵消审批和维护成本。\n\n站内跨日期搜索涵盖文章元数据与摘要，完整解读按日期加载。"
+}
