@@ -1,8 +1,70 @@
 {
   "schemaVersion": 1,
   "storageMode": "daily-archive-v1",
-  "updatedAt": "2027-01-01T07:05:10+08:00",
+  "updatedAt": "2027-01-02T06:58:57+08:00",
   "days": [
+    {
+      "date": "2027-01-02",
+      "intro": "本期三篇分别讨论创作界面如何支持迭代、多轮 Agent 如何衡量中间返工，以及企业如何判断试点能否扩张。",
+      "path": "archive/2027/01/2027-01-02.json",
+      "revision": "2027-01-02T06:58:57+08:00",
+      "articles": [
+        {
+          "id": "https://www.mdpi.com/2073-431x/16/1/21",
+          "title": "AI 创作界面实验：第一印象和最终作品质量为何会分开",
+          "originalTitle": "The Role of Interface Design in Human–AI Interaction: Divergence Between Initial Perceptions and Creative Performance",
+          "url": "https://www.mdpi.com/2073-431x/16/1/21",
+          "topic": "AI 应用设计",
+          "source": "Computers",
+          "author": "Jiayao Yang、Liyuan Liu",
+          "publishedAt": "2027-01-01",
+          "readingMinutes": 17,
+          "summary": "同一模型下，45 名参与者用三种文生图界面完成海报构思。对话界面的第一印象优于基础表单，表单却带来了更多生成尝试和更高的入选作品专家评分。复杂表单也出现了初始感受与作品评分分开的现象。结果适用于该实验配置，特别要区分可见控件和真实接入后端的控件。",
+          "keyPoints": [
+            "首轮感知与后续创作产出应分别测量。",
+            "用同一模型对照界面，并结合行为与作品评价。",
+            "以不同任务验证复杂度是否帮助用户探索。"
+          ],
+          "whyRead": "适合用来设计生成工具的交互测试，同时衡量首轮耗时、迭代耗时与作品质量。"
+        },
+        {
+          "id": "https://arxiv.org/abs/2612.46964",
+          "title": "RealCodeBench：多轮 Agent 的最终高分掩盖了多少返工",
+          "originalTitle": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+          "url": "https://arxiv.org/abs/2612.46964",
+          "topic": "Agent 评测",
+          "source": "arXiv",
+          "author": "Mengjie Ren、Guozhao Mo、Xingyu Li、Jie Lou",
+          "publishedAt": "2026-12-29",
+          "readingMinutes": 18,
+          "summary": "研究从记录会话重建 100 个多轮编码场景，对 9 个 Agent 逐轮按有效要求评分。完成率最高的系统拿到 88.81 分的平均最终得分，但只有 22% 的场景满足所有要求。方法能暴露中途遗忘约束、沿用旧状态和引入回归的问题，监督耗时仍需实测。",
+          "keyPoints": [
+            "每轮只检查已披露且仍有效的要求。",
+            "区分漏守既有约束与用户主动修改目标。",
+            "并列记录最终结果、中间回归和用户干预。"
+          ],
+          "whyRead": "适合把静态 Agent 用例升级为覆盖用户变更、状态更新和中间回归的验收场景。"
+        },
+        {
+          "id": "https://diginomica.com/year-review-year-enterprise-buyer-agentic-reality-2026",
+          "title": "企业买家如何落地 Agent：预算、流程归属与扩张条件",
+          "originalTitle": "The Year in Review - the year in enterprise buyer agentic reality in 2026",
+          "url": "https://diginomica.com/year-review-year-enterprise-buyer-agentic-reality-2026",
+          "topic": "企业 AI 产品策略",
+          "source": "diginomica",
+          "author": "Derek du Preez",
+          "publishedAt": "2026-12-29",
+          "readingMinutes": 10,
+          "summary": "记者通过企业案例和采访回顾 Agent 采用。文章把流程价值与数据、预算、审批和异常责任联系起来，并给出服务台和支付工作流的公开案例。案例指标口径各异，适合作为设计试点和采购评审的线索。",
+          "keyPoints": [
+            "跨部门收益可能对应分散的预算与责任。",
+            "异常处理可以成为有边界的切入点。",
+            "扩张前需要验证质量、运营成本与人工接管能力。"
+          ],
+          "whyRead": "适合在试点前划定数据维护、异常接手和预算归属，并选择可持续追踪的服务结果。"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "intro": "本期讨论三个产品选择：何时值得为任务做专用 Agent，哪些操作需要人来确认，以及上线后怎样看出功能带来了实际收益。",
